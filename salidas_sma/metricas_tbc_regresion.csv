@@ -1,0 +1,4 @@
+Modelo,Tipo,MAE,MSE,RMSE,R2,CV_R2_KFold5
+Ridge Regression,Caja blanca,2971.19,355112362.87,18844.43,0.9733,0.9718
+Extra Trees Regressor,Caja negra,1993.86,118627148.57,10891.61,0.9911,0.9798
+AdaBoost Regressor,Caja negra,10044.95,558759723.0,23638.1,0.9579,0.9502

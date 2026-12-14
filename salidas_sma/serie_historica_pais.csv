@@ -1,0 +1,7567 @@
+Entity,Year,c_newinc
+Afghanistan,1980,71685.0
+Afghanistan,1981,71554.0
+Afghanistan,1982,41752.0
+Afghanistan,1983,52502.0
+Afghanistan,1984,18784.0
+Afghanistan,1985,10742.0
+Afghanistan,1986,14351.0
+Afghanistan,1987,18091.0
+Afghanistan,1988,16051.0
+Afghanistan,1989,14386.0
+Afghanistan,1990,4332.0
+Afghanistan,1991,23067.0
+Afghanistan,1997,1290.0
+Afghanistan,1998,3084.0
+Afghanistan,1999,3314.0
+Afghanistan,2000,7107.0
+Afghanistan,2001,10139.0
+Afghanistan,2002,13794.0
+Afghanistan,2003,13808.0
+Afghanistan,2004,18404.0
+Afghanistan,2005,21844.0
+Afghanistan,2006,25475.0
+Afghanistan,2007,28769.0
+Afghanistan,2008,28301.0
+Afghanistan,2009,26150.0
+Afghanistan,2010,28029.0
+Afghanistan,2011,27983.0
+Afghanistan,2012,28679.0
+Afghanistan,2013,30507.0
+Afghanistan,2014,31746.0
+Afghanistan,2015,35878.0
+Afghanistan,2016,41954.0
+Afghanistan,2017,46640.0
+Afghanistan,2018,48420.0
+Albania,1980,1050.0
+Albania,1981,954.0
+Albania,1982,978.0
+Albania,1983,891.0
+Albania,1984,975.0
+Albania,1985,916.0
+Albania,1986,989.0
+Albania,1987,915.0
+Albania,1988,759.0
+Albania,1989,695.0
+Albania,1990,653.0
+Albania,1991,628.0
+Albania,1994,707.0
+Albania,1995,641.0
+Albania,1996,738.0
+Albania,1997,655.0
+Albania,1998,694.0
+Albania,1999,733.0
+Albania,2000,604.0
+Albania,2001,555.0
+Albania,2002,594.0
+Albania,2003,555.0
+Albania,2004,547.0
+Albania,2005,506.0
+Albania,2006,469.0
+Albania,2007,438.0
+Albania,2008,427.0
+Albania,2009,445.0
+Albania,2010,431.0
+Albania,2011,422.0
+Albania,2012,408.0
+Albania,2013,474.0
+Albania,2014,408.0
+Albania,2015,415.0
+Albania,2016,415.0
+Albania,2017,503.0
+Albania,2018,440.0
+Algeria,1980,2702.0
+Algeria,1982,13916.0
+Algeria,1983,13681.0
+Algeria,1984,13133.0
+Algeria,1985,13832.0
+Algeria,1986,12917.0
+Algeria,1987,11212.0
+Algeria,1988,11325.0
+Algeria,1989,11039.0
+Algeria,1990,11607.0
+Algeria,1991,11332.0
+Algeria,1992,11428.0
+Algeria,1993,13345.0
+Algeria,1994,13345.0
+Algeria,1995,13507.0
+Algeria,1996,15329.0
+Algeria,1997,16522.0
+Algeria,1998,15324.0
+Algeria,1999,16647.0
+Algeria,2000,18572.0
+Algeria,2001,18250.0
+Algeria,2002,18934.0
+Algeria,2003,19730.0
+Algeria,2004,19929.0
+Algeria,2005,21336.0
+Algeria,2006,21143.0
+Algeria,2007,21369.0
+Algeria,2008,20588.0
+Algeria,2009,21701.0
+Algeria,2010,22336.0
+Algeria,2011,21429.0
+Algeria,2012,21880.0
+Algeria,2013,20701.0
+Algeria,2014,22517.0
+Algeria,2015,23705.0
+Algeria,2016,22801.0
+Algeria,2017,23077.0
+Algeria,2018,23465.0
+American Samoa,1980,2.0
+American Samoa,1981,6.0
+American Samoa,1982,6.0
+American Samoa,1983,8.0
+American Samoa,1984,12.0
+American Samoa,1985,5.0
+American Samoa,1986,8.0
+American Samoa,1987,9.0
+American Samoa,1988,13.0
+American Samoa,1989,5.0
+American Samoa,1990,9.0
+American Samoa,1991,3.0
+American Samoa,1992,1.0
+American Samoa,1993,4.0
+American Samoa,1994,4.0
+American Samoa,1997,6.0
+American Samoa,1998,3.0
+American Samoa,1999,4.0
+American Samoa,2000,3.0
+American Samoa,2001,3.0
+American Samoa,2002,2.0
+American Samoa,2003,3.0
+American Samoa,2004,5.0
+American Samoa,2005,6.0
+American Samoa,2006,4.0
+American Samoa,2007,3.0
+American Samoa,2008,3.0
+American Samoa,2009,4.0
+American Samoa,2010,4.0
+American Samoa,2011,3.0
+American Samoa,2015,4.0
+American Samoa,2017,5.0
+Andorra,1989,12.0
+Andorra,1990,23.0
+Andorra,1991,24.0
+Andorra,1992,21.0
+Andorra,1993,15.0
+Andorra,1994,24.0
+Andorra,1996,17.0
+Andorra,1997,19.0
+Andorra,1998,8.0
+Andorra,1999,10.0
+Andorra,2000,12.0
+Andorra,2001,10.0
+Andorra,2002,5.0
+Andorra,2003,11.0
+Andorra,2004,7.0
+Andorra,2005,10.0
+Andorra,2006,12.0
+Andorra,2007,5.0
+Andorra,2008,4.0
+Andorra,2009,8.0
+Andorra,2010,7.0
+Andorra,2011,3.0
+Andorra,2012,9.0
+Andorra,2013,5.0
+Andorra,2014,6.0
+Andorra,2015,4.0
+Andorra,2016,4.0
+Andorra,2017,1.0
+Andorra,2018,2.0
+Angola,1980,10117.0
+Angola,1981,7501.0
+Angola,1982,7911.0
+Angola,1983,6625.0
+Angola,1984,10153.0
+Angola,1985,8653.0
+Angola,1986,9363.0
+Angola,1987,8510.0
+Angola,1988,8184.0
+Angola,1989,9587.0
+Angola,1990,10271.0
+Angola,1991,11134.0
+Angola,1992,11272.0
+Angola,1993,8269.0
+Angola,1994,7157.0
+Angola,1995,5143.0
+Angola,1996,15424.0
+Angola,1997,15066.0
+Angola,1998,14296.0
+Angola,1999,14235.0
+Angola,2000,16062.0
+Angola,2001,21713.0
+Angola,2002,29996.0
+Angola,2003,36079.0
+Angola,2004,35437.0
+Angola,2005,37175.0
+Angola,2006,50419.0
+Angola,2007,41292.0
+Angola,2008,44576.0
+Angola,2009,41221.0
+Angola,2010,44655.0
+Angola,2011,47240.0
+Angola,2012,51819.0
+Angola,2013,58607.0
+Angola,2014,53552.0
+Angola,2015,59705.0
+Angola,2016,59513.0
+Angola,2017,54401.0
+Angola,2018,66189.0
+Anguilla,1982,4.0
+Anguilla,1985,1.0
+Anguilla,1995,2.0
+Anguilla,2010,1.0
+Anguilla,2014,1.0
+Antigua and Barbuda,1980,8.0
+Antigua and Barbuda,1981,3.0
+Antigua and Barbuda,1983,1.0
+Antigua and Barbuda,1984,3.0
+Antigua and Barbuda,1985,2.0
+Antigua and Barbuda,1986,7.0
+Antigua and Barbuda,1988,3.0
+Antigua and Barbuda,1989,3.0
+Antigua and Barbuda,1990,1.0
+Antigua and Barbuda,1992,6.0
+Antigua and Barbuda,1996,3.0
+Antigua and Barbuda,1997,4.0
+Antigua and Barbuda,1998,4.0
+Antigua and Barbuda,1999,3.0
+Antigua and Barbuda,2000,4.0
+Antigua and Barbuda,2001,1.0
+Antigua and Barbuda,2002,4.0
+Antigua and Barbuda,2003,1.0
+Antigua and Barbuda,2005,6.0
+Antigua and Barbuda,2006,4.0
+Antigua and Barbuda,2007,2.0
+Antigua and Barbuda,2008,1.0
+Antigua and Barbuda,2009,3.0
+Antigua and Barbuda,2010,7.0
+Antigua and Barbuda,2011,6.0
+Antigua and Barbuda,2012,3.0
+Antigua and Barbuda,2013,10.0
+Antigua and Barbuda,2014,3.0
+Antigua and Barbuda,2016,3.0
+Antigua and Barbuda,2017,1.0
+Antigua and Barbuda,2018,5.0
+Argentina,1980,16406.0
+Argentina,1981,16693.0
+Argentina,1982,17292.0
+Argentina,1983,17305.0
+Argentina,1984,16359.0
+Argentina,1985,15987.0
+Argentina,1986,14681.0
+Argentina,1987,13368.0
+Argentina,1988,13267.0
+Argentina,1989,12636.0
+Argentina,1990,12309.0
+Argentina,1991,12185.0
+Argentina,1992,12606.0
+Argentina,1993,13887.0
+Argentina,1994,13683.0
+Argentina,1995,13450.0
+Argentina,1996,13397.0
+Argentina,1997,12621.0
+Argentina,1998,12276.0
+Argentina,1999,11871.0
+Argentina,2000,11767.0
+Argentina,2001,11456.0
+Argentina,2002,11548.0
+Argentina,2003,10844.0
+Argentina,2004,11413.0
+Argentina,2005,10576.0
+Argentina,2006,9675.0
+Argentina,2007,10227.0
+Argentina,2008,9196.0
+Argentina,2009,7701.0
+Argentina,2010,7336.0
+Argentina,2011,9733.0
+Argentina,2012,8758.0
+Argentina,2013,8933.0
+Argentina,2014,9195.0
+Argentina,2015,9601.0
+Argentina,2016,10347.0
+Argentina,2017,10170.0
+Argentina,2018,10320.0
+Armenia,1980,756.0
+Armenia,1981,924.0
+Armenia,1982,759.0
+Armenia,1983,702.0
+Armenia,1984,774.0
+Armenia,1985,768.0
+Armenia,1986,832.0
+Armenia,1987,766.0
+Armenia,1988,651.0
+Armenia,1989,649.0
+Armenia,1990,590.0
+Armenia,1991,741.0
+Armenia,1992,235.0
+Armenia,1993,590.0
+Armenia,1994,753.0
+Armenia,1995,1000.0
+Armenia,1996,928.0
+Armenia,1997,1051.0
+Armenia,1998,1381.0
+Armenia,1999,1488.0
+Armenia,2000,1333.0
+Armenia,2001,1389.0
+Armenia,2002,1433.0
+Armenia,2003,1538.0
+Armenia,2004,1660.0
+Armenia,2005,2206.0
+Armenia,2006,1767.0
+Armenia,2007,1682.0
+Armenia,2008,1655.0
+Armenia,2009,1560.0
+Armenia,2010,1410.0
+Armenia,2011,1261.0
+Armenia,2012,1213.0
+Armenia,2013,1397.0
+Armenia,2014,1329.0
+Armenia,2015,1171.0
+Armenia,2016,1027.0
+Armenia,2017,841.0
+Armenia,2018,734.0
+Aruba,2010,6.0
+Aruba,2011,8.0
+Aruba,2012,28.0
+Aruba,2013,11.0
+Aruba,2014,2.0
+Aruba,2016,14.0
+Aruba,2017,8.0
+Aruba,2018,5.0
+Australia,1980,1457.0
+Australia,1981,1386.0
+Australia,1982,1270.0
+Australia,1983,1219.0
+Australia,1984,1299.0
+Australia,1985,1088.0
+Australia,1986,906.0
+Australia,1987,907.0
+Australia,1988,954.0
+Australia,1989,952.0
+Australia,1990,1016.0
+Australia,1991,950.0
+Australia,1992,1011.0
+Australia,1993,991.0
+Australia,1994,1057.0
+Australia,1995,1073.0
+Australia,1997,1145.0
+Australia,1998,899.0
+Australia,1999,1073.0
+Australia,2000,1043.0
+Australia,2001,980.0
+Australia,2002,1013.0
+Australia,2003,949.0
+Australia,2004,1071.0
+Australia,2005,1046.0
+Australia,2006,1163.0
+Australia,2007,1120.0
+Australia,2008,1215.0
+Australia,2009,1294.0
+Australia,2010,1257.0
+Australia,2011,1239.0
+Australia,2012,1305.0
+Australia,2013,1250.0
+Australia,2014,1330.0
+Australia,2015,1254.0
+Australia,2016,1376.0
+Australia,2017,1434.0
+Australia,2018,1438.0
+Austria,1980,2191.0
+Austria,1981,2061.0
+Austria,1982,1942.0
+Austria,1983,1825.0
+Austria,1984,1765.0
+Austria,1985,1442.0
+Austria,1986,1377.0
+Austria,1987,1390.0
+Austria,1988,1402.0
+Austria,1989,1334.0
+Austria,1990,1521.0
+Austria,1991,1426.0
+Austria,1992,1354.0
+Austria,1993,1267.0
+Austria,1994,1264.0
+Austria,1995,1481.0
+Austria,1996,1290.0
+Austria,1997,1394.0
+Austria,1998,1302.0
+Austria,1999,1085.0
+Austria,2000,1185.0
+Austria,2001,1013.0
+Austria,2002,1044.0
+Austria,2003,946.0
+Austria,2004,895.0
+Austria,2005,928.0
+Austria,2006,855.0
+Austria,2007,811.0
+Austria,2009,663.0
+Austria,2010,662.0
+Austria,2011,673.0
+Austria,2012,620.0
+Austria,2013,624.0
+Austria,2014,564.0
+Austria,2015,564.0
+Austria,2016,619.0
+Austria,2017,562.0
+Austria,2018,470.0
+Azerbaijan,1980,3080.0
+Azerbaijan,1981,3180.0
+Azerbaijan,1982,3217.0
+Azerbaijan,1983,3176.0
+Azerbaijan,1984,3506.0
+Azerbaijan,1985,3772.0
+Azerbaijan,1986,3804.0
+Azerbaijan,1987,3677.0
+Azerbaijan,1988,3340.0
+Azerbaijan,1989,2989.0
+Azerbaijan,1990,2620.0
+Azerbaijan,1991,2771.0
+Azerbaijan,1992,2821.0
+Azerbaijan,1993,3036.0
+Azerbaijan,1994,2839.0
+Azerbaijan,1995,1630.0
+Azerbaijan,1996,2480.0
+Azerbaijan,1997,4635.0
+Azerbaijan,1998,4672.0
+Azerbaijan,1999,4654.0
+Azerbaijan,2000,5187.0
+Azerbaijan,2001,4898.0
+Azerbaijan,2002,5142.0
+Azerbaijan,2003,3845.0
+Azerbaijan,2004,5404.0
+Azerbaijan,2005,6034.0
+Azerbaijan,2006,5705.0
+Azerbaijan,2007,5521.0
+Azerbaijan,2008,7632.0
+Azerbaijan,2009,9462.0
+Azerbaijan,2010,7550.0
+Azerbaijan,2011,9146.0
+Azerbaijan,2012,6363.0
+Azerbaijan,2013,5860.0
+Azerbaijan,2014,5788.0
+Azerbaijan,2015,5456.0
+Azerbaijan,2016,5159.0
+Azerbaijan,2017,5231.0
+Azerbaijan,2018,5038.0
+Bahamas,1980,70.0
+Bahamas,1981,67.0
+Bahamas,1982,54.0
+Bahamas,1983,58.0
+Bahamas,1984,53.0
+Bahamas,1985,63.0
+Bahamas,1986,52.0
+Bahamas,1987,43.0
+Bahamas,1988,51.0
+Bahamas,1989,52.0
+Bahamas,1990,46.0
+Bahamas,1991,53.0
+Bahamas,1992,63.0
+Bahamas,1993,60.0
+Bahamas,1994,78.0
+Bahamas,1995,57.0
+Bahamas,1996,59.0
+Bahamas,1997,88.0
+Bahamas,1998,75.0
+Bahamas,1999,76.0
+Bahamas,2000,82.0
+Bahamas,2002,44.0
+Bahamas,2003,38.0
+Bahamas,2004,53.0
+Bahamas,2005,48.0
+Bahamas,2006,60.0
+Bahamas,2007,46.0
+Bahamas,2008,49.0
+Bahamas,2009,45.0
+Bahamas,2010,31.0
+Bahamas,2011,41.0
+Bahamas,2012,32.0
+Bahamas,2013,33.0
+Bahamas,2014,50.0
+Bahamas,2015,62.0
+Bahamas,2016,89.0
+Bahamas,2017,51.0
+Bahamas,2018,47.0
+Bahrain,1980,219.0
+Bahrain,1981,262.0
+Bahrain,1982,156.0
+Bahrain,1983,232.0
+Bahrain,1984,208.0
+Bahrain,1985,194.0
+Bahrain,1986,156.0
+Bahrain,1987,120.0
+Bahrain,1988,142.0
+Bahrain,1989,122.0
+Bahrain,1990,117.0
+Bahrain,1991,142.0
+Bahrain,1992,140.0
+Bahrain,1993,114.0
+Bahrain,1995,43.0
+Bahrain,1996,49.0
+Bahrain,1997,45.0
+Bahrain,1998,83.0
+Bahrain,1999,145.0
+Bahrain,2000,207.0
+Bahrain,2001,188.0
+Bahrain,2002,191.0
+Bahrain,2003,261.0
+Bahrain,2004,244.0
+Bahrain,2005,280.0
+Bahrain,2006,278.0
+Bahrain,2007,296.0
+Bahrain,2008,304.0
+Bahrain,2009,326.0
+Bahrain,2010,246.0
+Bahrain,2011,225.0
+Bahrain,2012,225.0
+Bahrain,2013,209.0
+Bahrain,2016,154.0
+Bahrain,2017,150.0
+Bahrain,2018,154.0
+Bangladesh,1980,39774.0
+Bangladesh,1981,42644.0
+Bangladesh,1982,49870.0
+Bangladesh,1983,52961.0
+Bangladesh,1984,45679.0
+Bangladesh,1985,41802.0
+Bangladesh,1986,45599.0
+Bangladesh,1987,45355.0
+Bangladesh,1988,44280.0
+Bangladesh,1989,45191.0
+Bangladesh,1990,48673.0
+Bangladesh,1991,56052.0
+Bangladesh,1992,31400.0
+Bangladesh,1993,54001.0
+Bangladesh,1994,48276.0
+Bangladesh,1995,56437.0
+Bangladesh,1996,63471.0
+Bangladesh,1997,63420.0
+Bangladesh,1998,72256.0
+Bangladesh,1999,79339.0
+Bangladesh,2000,75557.0
+Bangladesh,2001,76302.0
+Bangladesh,2002,83485.0
+Bangladesh,2003,88156.0
+Bangladesh,2004,98336.0
+Bangladesh,2005,123118.0
+Bangladesh,2006,145186.0
+Bangladesh,2007,147342.0
+Bangladesh,2008,151062.0
+Bangladesh,2009,160875.0
+Bangladesh,2010,153892.0
+Bangladesh,2011,154358.0
+Bangladesh,2012,168683.0
+Bangladesh,2013,184506.0
+Bangladesh,2014,191166.0
+Bangladesh,2015,206915.0
+Bangladesh,2016,222248.0
+Bangladesh,2017,242639.0
+Bangladesh,2018,267143.0
+Barbados,1980,64.0
+Barbados,1981,3.0
+Barbados,1982,30.0
+Barbados,1983,17.0
+Barbados,1984,14.0
+Barbados,1985,12.0
+Barbados,1986,7.0
+Barbados,1987,3.0
+Barbados,1988,4.0
+Barbados,1989,5.0
+Barbados,1990,5.0
+Barbados,1991,5.0
+Barbados,1992,6.0
+Barbados,1995,3.0
+Barbados,1996,3.0
+Barbados,1997,5.0
+Barbados,1998,7.0
+Barbados,1999,2.0
+Barbados,2000,3.0
+Barbados,2001,6.0
+Barbados,2002,5.0
+Barbados,2004,19.0
+Barbados,2006,5.0
+Barbados,2007,16.0
+Barbados,2008,3.0
+Barbados,2009,2.0
+Barbados,2010,6.0
+Barbados,2012,4.0
+Barbados,2013,4.0
+Barbados,2014,5.0
+Barbados,2016,3.0
+Barbados,2018,1.0
+Belarus,1980,5954.0
+Belarus,1981,6198.0
+Belarus,1982,5468.0
+Belarus,1983,5509.0
+Belarus,1984,5065.0
+Belarus,1985,4873.0
+Belarus,1986,4128.0
+Belarus,1987,3911.0
+Belarus,1988,3769.0
+Belarus,1989,3708.0
+Belarus,1990,3039.0
+Belarus,1991,3745.0
+Belarus,1992,2414.0
+Belarus,1993,4134.0
+Belarus,1994,4348.0
+Belarus,1995,4854.0
+Belarus,1996,5598.0
+Belarus,1997,5985.0
+Belarus,1998,6150.0
+Belarus,1999,7339.0
+Belarus,2000,6799.0
+Belarus,2001,5505.0
+Belarus,2002,5139.0
+Belarus,2003,5963.0
+Belarus,2004,5443.0
+Belarus,2005,5308.0
+Belarus,2006,5142.0
+Belarus,2007,5351.0
+Belarus,2008,5126.0
+Belarus,2009,5250.0
+Belarus,2010,5098.0
+Belarus,2011,4697.0
+Belarus,2012,4783.0
+Belarus,2013,4470.0
+Belarus,2014,3858.0
+Belarus,2015,3765.0
+Belarus,2016,3211.0
+Belarus,2017,2781.0
+Belarus,2018,2359.0
+Belgium,1980,2687.0
+Belgium,1981,2837.0
+Belgium,1982,2652.0
+Belgium,1983,2190.0
+Belgium,1984,2149.0
+Belgium,1985,1956.0
+Belgium,1986,1893.0
+Belgium,1987,1772.0
+Belgium,1988,1588.0
+Belgium,1989,1648.0
+Belgium,1990,1577.0
+Belgium,1991,1462.0
+Belgium,1992,1335.0
+Belgium,1993,1503.0
+Belgium,1994,1521.0
+Belgium,1995,1380.0
+Belgium,1996,1348.0
+Belgium,1997,1263.0
+Belgium,1998,1203.0
+Belgium,1999,1124.0
+Belgium,2000,1278.0
+Belgium,2001,1321.0
+Belgium,2002,1211.0
+Belgium,2003,1064.0
+Belgium,2004,1128.0
+Belgium,2005,1076.0
+Belgium,2006,1043.0
+Belgium,2007,955.0
+Belgium,2008,939.0
+Belgium,2009,918.0
+Belgium,2010,1001.0
+Belgium,2011,963.0
+Belgium,2012,909.0
+Belgium,2013,906.0
+Belgium,2014,886.0
+Belgium,2015,928.0
+Belgium,2016,986.0
+Belgium,2017,916.0
+Belgium,2018,913.0
+Belize,1980,21.0
+Belize,1981,33.0
+Belize,1982,44.0
+Belize,1983,140.0
+Belize,1984,35.0
+Belize,1985,25.0
+Belize,1986,23.0
+Belize,1987,41.0
+Belize,1988,28.0
+Belize,1989,30.0
+Belize,1990,57.0
+Belize,1991,89.0
+Belize,1992,65.0
+Belize,1993,80.0
+Belize,1994,59.0
+Belize,1995,95.0
+Belize,1996,99.0
+Belize,1997,107.0
+Belize,1998,123.0
+Belize,1999,104.0
+Belize,2000,106.0
+Belize,2001,136.0
+Belize,2002,135.0
+Belize,2003,99.0
+Belize,2004,83.0
+Belize,2005,102.0
+Belize,2006,85.0
+Belize,2007,63.0
+Belize,2008,88.0
+Belize,2009,88.0
+Belize,2010,145.0
+Belize,2011,74.0
+Belize,2012,84.0
+Belize,2013,121.0
+Belize,2014,72.0
+Belize,2015,78.0
+Belize,2016,120.0
+Belize,2017,117.0
+Belize,2018,99.0
+Benin,1980,1835.0
+Benin,1981,1862.0
+Benin,1982,1793.0
+Benin,1983,1804.0
+Benin,1984,1933.0
+Benin,1985,2041.0
+Benin,1986,2162.0
+Benin,1987,1901.0
+Benin,1988,2027.0
+Benin,1989,1941.0
+Benin,1990,2074.0
+Benin,1991,2162.0
+Benin,1992,2420.0
+Benin,1993,2335.0
+Benin,1994,2117.0
+Benin,1995,2400.0
+Benin,1996,2372.0
+Benin,1997,2308.0
+Benin,1998,2384.0
+Benin,1999,2636.0
+Benin,2000,2697.0
+Benin,2001,2659.0
+Benin,2002,2841.0
+Benin,2003,2940.0
+Benin,2004,3116.0
+Benin,2005,3270.0
+Benin,2006,3608.0
+Benin,2007,3565.0
+Benin,2008,3872.0
+Benin,2009,3878.0
+Benin,2010,3756.0
+Benin,2011,4212.0
+Benin,2012,3966.0
+Benin,2013,3866.0
+Benin,2014,3886.0
+Benin,2015,3985.0
+Benin,2016,3891.0
+Benin,2017,3563.0
+Benin,2018,4003.0
+Bermuda,1980,1.0
+Bermuda,1981,2.0
+Bermuda,1982,5.0
+Bermuda,1983,10.0
+Bermuda,1984,3.0
+Bermuda,1985,3.0
+Bermuda,1986,6.0
+Bermuda,1987,2.0
+Bermuda,1988,1.0
+Bermuda,1989,2.0
+Bermuda,1991,3.0
+Bermuda,1992,4.0
+Bermuda,1995,4.0
+Bermuda,1997,4.0
+Bermuda,2004,6.0
+Bermuda,2006,3.0
+Bermuda,2010,1.0
+Bermuda,2011,1.0
+Bermuda,2012,3.0
+Bermuda,2016,2.0
+Bermuda,2017,2.0
+Bermuda,2018,2.0
+Bhutan,1980,1539.0
+Bhutan,1981,2657.0
+Bhutan,1982,720.0
+Bhutan,1983,1017.0
+Bhutan,1984,904.0
+Bhutan,1985,1073.0
+Bhutan,1986,1582.0
+Bhutan,1987,608.0
+Bhutan,1988,1126.0
+Bhutan,1989,1525.0
+Bhutan,1990,1154.0
+Bhutan,1991,996.0
+Bhutan,1992,140.0
+Bhutan,1993,108.0
+Bhutan,1994,1159.0
+Bhutan,1995,1299.0
+Bhutan,1996,1271.0
+Bhutan,1997,1211.0
+Bhutan,1998,1292.0
+Bhutan,1999,1174.0
+Bhutan,2000,1140.0
+Bhutan,2001,1037.0
+Bhutan,2002,1089.0
+Bhutan,2003,1026.0
+Bhutan,2004,988.0
+Bhutan,2005,1007.0
+Bhutan,2006,917.0
+Bhutan,2007,999.0
+Bhutan,2008,961.0
+Bhutan,2009,1125.0
+Bhutan,2010,1311.0
+Bhutan,2011,1235.0
+Bhutan,2012,1130.0
+Bhutan,2013,1080.0
+Bhutan,2014,1066.0
+Bhutan,2015,963.0
+Bhutan,2016,1139.0
+Bhutan,2017,865.0
+Bhutan,2018,898.0
+Bolivia,1980,4412.0
+Bolivia,1981,5072.0
+Bolivia,1982,4777.0
+Bolivia,1983,5178.0
+Bolivia,1984,4131.0
+Bolivia,1985,7679.0
+Bolivia,1986,6837.0
+Bolivia,1987,8960.0
+Bolivia,1988,10664.0
+Bolivia,1989,12563.0
+Bolivia,1990,11166.0
+Bolivia,1991,11223.0
+Bolivia,1992,9520.0
+Bolivia,1993,8614.0
+Bolivia,1994,9431.0
+Bolivia,1995,14422.0
+Bolivia,1996,10194.0
+Bolivia,1997,9853.0
+Bolivia,1998,10132.0
+Bolivia,1999,9863.0
+Bolivia,2000,10127.0
+Bolivia,2001,10531.0
+Bolivia,2002,10201.0
+Bolivia,2003,9836.0
+Bolivia,2004,9801.0
+Bolivia,2005,9748.0
+Bolivia,2006,9014.0
+Bolivia,2007,8574.0
+Bolivia,2008,9070.0
+Bolivia,2009,8865.0
+Bolivia,2010,8363.0
+Bolivia,2011,8521.0
+Bolivia,2012,8257.0
+Bolivia,2013,8327.0
+Bolivia,2014,8079.0
+Bolivia,2015,7831.0
+Bolivia,2016,7681.0
+Bolivia,2017,7576.0
+Bolivia,2018,7597.0
+Bonaire Sint Eustatius and Saba,2011,1.0
+Bonaire Sint Eustatius and Saba,2016,1.0
+Bosnia and Herzegovina,1980,4421.0
+Bosnia and Herzegovina,1981,4376.0
+Bosnia and Herzegovina,1982,4678.0
+Bosnia and Herzegovina,1983,4468.0
+Bosnia and Herzegovina,1984,4691.0
+Bosnia and Herzegovina,1985,4666.0
+Bosnia and Herzegovina,1986,4605.0
+Bosnia and Herzegovina,1987,4522.0
+Bosnia and Herzegovina,1988,4093.0
+Bosnia and Herzegovina,1989,4176.0
+Bosnia and Herzegovina,1990,4073.0
+Bosnia and Herzegovina,1991,3546.0
+Bosnia and Herzegovina,1992,600.0
+Bosnia and Herzegovina,1993,680.0
+Bosnia and Herzegovina,1994,1595.0
+Bosnia and Herzegovina,1995,2132.0
+Bosnia and Herzegovina,1996,2220.0
+Bosnia and Herzegovina,1997,2869.0
+Bosnia and Herzegovina,1998,2711.0
+Bosnia and Herzegovina,1999,2923.0
+Bosnia and Herzegovina,2000,2476.0
+Bosnia and Herzegovina,2001,2469.0
+Bosnia and Herzegovina,2002,1691.0
+Bosnia and Herzegovina,2003,1780.0
+Bosnia and Herzegovina,2004,2353.0
+Bosnia and Herzegovina,2005,2111.0
+Bosnia and Herzegovina,2006,1778.0
+Bosnia and Herzegovina,2007,2373.0
+Bosnia and Herzegovina,2008,1719.0
+Bosnia and Herzegovina,2009,1725.0
+Bosnia and Herzegovina,2010,1321.0
+Bosnia and Herzegovina,2011,1360.0
+Bosnia and Herzegovina,2012,1409.0
+Bosnia and Herzegovina,2013,1261.0
+Bosnia and Herzegovina,2014,1196.0
+Bosnia and Herzegovina,2015,1092.0
+Bosnia and Herzegovina,2016,907.0
+Bosnia and Herzegovina,2017,766.0
+Bosnia and Herzegovina,2018,666.0
+Botswana,1980,2662.0
+Botswana,1981,2605.0
+Botswana,1982,2705.0
+Botswana,1983,2883.0
+Botswana,1984,3101.0
+Botswana,1985,2706.0
+Botswana,1986,2627.0
+Botswana,1987,3173.0
+Botswana,1988,2740.0
+Botswana,1989,2532.0
+Botswana,1990,2938.0
+Botswana,1991,3274.0
+Botswana,1992,4179.0
+Botswana,1993,4654.0
+Botswana,1994,4756.0
+Botswana,1995,5665.0
+Botswana,1996,6636.0
+Botswana,1997,7287.0
+Botswana,1998,7960.0
+Botswana,1999,8647.0
+Botswana,2000,9292.0
+Botswana,2001,9618.0
+Botswana,2002,10204.0
+Botswana,2003,9862.0
+Botswana,2004,10131.0
+Botswana,2005,10058.0
+Botswana,2006,8558.0
+Botswana,2007,7962.0
+Botswana,2008,8891.0
+Botswana,2009,8362.0
+Botswana,2010,7013.0
+Botswana,2011,6603.0
+Botswana,2012,6848.0
+Botswana,2013,6834.0
+Botswana,2014,6019.0
+Botswana,2015,4972.0
+Botswana,2016,5460.0
+Botswana,2017,5274.0
+Botswana,2018,3650.0
+Brazil,1980,72608.0
+Brazil,1981,86411.0
+Brazil,1982,87822.0
+Brazil,1983,86617.0
+Brazil,1984,88365.0
+Brazil,1985,84310.0
+Brazil,1986,83731.0
+Brazil,1987,81826.0
+Brazil,1988,82395.0
+Brazil,1989,80048.0
+Brazil,1990,74570.0
+Brazil,1991,84990.0
+Brazil,1992,85955.0
+Brazil,1994,75759.0
+Brazil,1995,91013.0
+Brazil,1996,87254.0
+Brazil,1997,83309.0
+Brazil,1998,95009.0
+Brazil,1999,78870.0
+Brazil,2000,77899.0
+Brazil,2001,74466.0
+Brazil,2002,81436.0
+Brazil,2003,84060.0
+Brazil,2004,86881.0
+Brazil,2005,80675.0
+Brazil,2006,75647.0
+Brazil,2007,75424.0
+Brazil,2008,77281.0
+Brazil,2009,76348.0
+Brazil,2010,75196.0
+Brazil,2011,76246.0
+Brazil,2012,76492.0
+Brazil,2013,77401.0
+Brazil,2014,75963.0
+Brazil,2015,75606.0
+Brazil,2016,76298.0
+Brazil,2017,79222.0
+Brazil,2018,82409.0
+British Virgin Islands,1997,3.0
+British Virgin Islands,2000,1.0
+British Virgin Islands,2001,1.0
+British Virgin Islands,2002,1.0
+British Virgin Islands,2003,1.0
+British Virgin Islands,2004,2.0
+British Virgin Islands,2010,1.0
+British Virgin Islands,2013,1.0
+British Virgin Islands,2018,1.0
+Brunei,1980,196.0
+Brunei,1981,285.0
+Brunei,1982,245.0
+Brunei,1983,276.0
+Brunei,1984,256.0
+Brunei,1985,238.0
+Brunei,1986,212.0
+Brunei,1987,189.0
+Brunei,1988,126.0
+Brunei,1989,128.0
+Brunei,1990,143.0
+Brunei,1992,180.0
+Brunei,1993,160.0
+Brunei,1997,160.0
+Brunei,1999,272.0
+Brunei,2000,307.0
+Brunei,2001,216.0
+Brunei,2002,230.0
+Brunei,2003,209.0
+Brunei,2004,185.0
+Brunei,2005,163.0
+Brunei,2006,202.0
+Brunei,2007,209.0
+Brunei,2008,223.0
+Brunei,2009,213.0
+Brunei,2010,237.0
+Brunei,2011,230.0
+Brunei,2012,243.0
+Brunei,2013,212.0
+Brunei,2014,198.0
+Brunei,2015,212.0
+Brunei,2016,242.0
+Brunei,2017,238.0
+Brunei,2018,252.0
+Bulgaria,1980,3280.0
+Bulgaria,1981,3007.0
+Bulgaria,1982,2999.0
+Bulgaria,1983,2892.0
+Bulgaria,1984,2856.0
+Bulgaria,1985,2555.0
+Bulgaria,1986,2530.0
+Bulgaria,1987,2352.0
+Bulgaria,1988,2387.0
+Bulgaria,1989,2301.0
+Bulgaria,1990,2256.0
+Bulgaria,1991,2606.0
+Bulgaria,1992,3096.0
+Bulgaria,1993,3213.0
+Bulgaria,1994,5296.0
+Bulgaria,1995,3245.0
+Bulgaria,1996,3109.0
+Bulgaria,1997,3437.0
+Bulgaria,1998,4117.0
+Bulgaria,1999,3530.0
+Bulgaria,2000,3349.0
+Bulgaria,2001,3862.0
+Bulgaria,2002,3335.0
+Bulgaria,2003,3263.0
+Bulgaria,2004,3025.0
+Bulgaria,2005,3225.0
+Bulgaria,2006,3136.0
+Bulgaria,2007,2848.0
+Bulgaria,2008,2944.0
+Bulgaria,2009,2655.0
+Bulgaria,2010,2412.0
+Bulgaria,2011,2171.0
+Bulgaria,2012,2081.0
+Bulgaria,2013,1930.0
+Bulgaria,2014,1825.0
+Bulgaria,2015,1619.0
+Bulgaria,2016,1525.0
+Bulgaria,2017,1408.0
+Bulgaria,2018,1290.0
+Burkina Faso,1980,2577.0
+Burkina Faso,1981,2391.0
+Burkina Faso,1982,2265.0
+Burkina Faso,1983,3061.0
+Burkina Faso,1984,877.0
+Burkina Faso,1985,4547.0
+Burkina Faso,1986,1018.0
+Burkina Faso,1987,1407.0
+Burkina Faso,1988,949.0
+Burkina Faso,1989,1616.0
+Burkina Faso,1990,1497.0
+Burkina Faso,1991,1488.0
+Burkina Faso,1993,1443.0
+Burkina Faso,1994,861.0
+Burkina Faso,1995,2572.0
+Burkina Faso,1996,2078.0
+Burkina Faso,1997,1879.0
+Burkina Faso,1998,2027.0
+Burkina Faso,1999,2149.0
+Burkina Faso,2000,2331.0
+Burkina Faso,2001,2406.0
+Burkina Faso,2002,2376.0
+Burkina Faso,2003,2620.0
+Burkina Faso,2004,2876.0
+Burkina Faso,2005,3478.0
+Burkina Faso,2006,3909.0
+Burkina Faso,2007,3935.0
+Burkina Faso,2008,4238.0
+Burkina Faso,2009,4716.0
+Burkina Faso,2010,4800.0
+Burkina Faso,2011,5286.0
+Burkina Faso,2012,5210.0
+Burkina Faso,2013,5326.0
+Burkina Faso,2014,5546.0
+Burkina Faso,2015,5594.0
+Burkina Faso,2016,5677.0
+Burkina Faso,2017,5610.0
+Burkina Faso,2018,5995.0
+Burundi,1980,789.0
+Burundi,1981,643.0
+Burundi,1982,951.0
+Burundi,1983,1053.0
+Burundi,1984,1904.0
+Burundi,1985,2317.0
+Burundi,1986,2569.0
+Burundi,1987,2739.0
+Burundi,1988,3745.0
+Burundi,1989,4608.0
+Burundi,1990,4575.0
+Burundi,1991,4883.0
+Burundi,1992,4464.0
+Burundi,1993,4677.0
+Burundi,1994,3840.0
+Burundi,1995,3326.0
+Burundi,1996,3796.0
+Burundi,1997,5335.0
+Burundi,1998,6480.0
+Burundi,1999,6365.0
+Burundi,2000,6421.0
+Burundi,2001,6478.0
+Burundi,2002,6371.0
+Burundi,2003,6822.0
+Burundi,2004,6871.0
+Burundi,2005,6585.0
+Burundi,2006,6114.0
+Burundi,2007,6284.0
+Burundi,2008,6808.0
+Burundi,2009,7277.0
+Burundi,2010,7611.0
+Burundi,2011,6742.0
+Burundi,2012,6921.0
+Burundi,2013,7467.0
+Burundi,2014,7226.0
+Burundi,2015,6892.0
+Burundi,2016,7567.0
+Burundi,2017,7760.0
+Burundi,2018,7202.0
+Cambodia,1980,2576.0
+Cambodia,1981,1980.0
+Cambodia,1982,8158.0
+Cambodia,1983,7572.0
+Cambodia,1984,10241.0
+Cambodia,1985,10145.0
+Cambodia,1986,10325.0
+Cambodia,1987,9106.0
+Cambodia,1988,10691.0
+Cambodia,1989,7906.0
+Cambodia,1990,6501.0
+Cambodia,1991,10903.0
+Cambodia,1992,16148.0
+Cambodia,1993,13270.0
+Cambodia,1994,15172.0
+Cambodia,1995,14603.0
+Cambodia,1996,14857.0
+Cambodia,1997,15629.0
+Cambodia,1998,16946.0
+Cambodia,1999,19266.0
+Cambodia,2000,18891.0
+Cambodia,2001,19170.0
+Cambodia,2002,24610.0
+Cambodia,2003,28307.0
+Cambodia,2004,30838.0
+Cambodia,2005,35535.0
+Cambodia,2006,34660.0
+Cambodia,2007,35601.0
+Cambodia,2008,38927.0
+Cambodia,2009,39202.0
+Cambodia,2010,40460.0
+Cambodia,2011,38555.0
+Cambodia,2012,40185.0
+Cambodia,2013,37743.0
+Cambodia,2014,43059.0
+Cambodia,2015,35169.0
+Cambodia,2016,33453.0
+Cambodia,2017,34238.0
+Cambodia,2018,28620.0
+Cameroon,1980,2434.0
+Cameroon,1981,2236.0
+Cameroon,1982,3765.0
+Cameroon,1983,3445.0
+Cameroon,1984,3338.0
+Cameroon,1985,3393.0
+Cameroon,1986,2138.0
+Cameroon,1987,3878.0
+Cameroon,1988,4982.0
+Cameroon,1989,5521.0
+Cameroon,1990,5892.0
+Cameroon,1991,6814.0
+Cameroon,1992,6803.0
+Cameroon,1993,7064.0
+Cameroon,1994,7312.0
+Cameroon,1995,3292.0
+Cameroon,1996,3049.0
+Cameroon,1997,3952.0
+Cameroon,1998,5022.0
+Cameroon,1999,7660.0
+Cameroon,2000,5251.0
+Cameroon,2001,11307.0
+Cameroon,2002,11057.0
+Cameroon,2003,16427.0
+Cameroon,2004,17655.0
+Cameroon,2005,21499.0
+Cameroon,2006,23483.0
+Cameroon,2007,24062.0
+Cameroon,2008,24622.0
+Cameroon,2009,24662.0
+Cameroon,2010,24073.0
+Cameroon,2011,24533.0
+Cameroon,2012,24802.0
+Cameroon,2013,25648.0
+Cameroon,2014,26038.0
+Cameroon,2015,26117.0
+Cameroon,2016,25527.0
+Cameroon,2017,24527.0
+Cameroon,2018,23403.0
+Canada,1980,2762.0
+Canada,1981,2526.0
+Canada,1982,2473.0
+Canada,1983,2355.0
+Canada,1984,2356.0
+Canada,1985,2144.0
+Canada,1986,2145.0
+Canada,1987,1972.0
+Canada,1988,1947.0
+Canada,1989,2035.0
+Canada,1990,1997.0
+Canada,1991,2018.0
+Canada,1992,2109.0
+Canada,1993,2013.0
+Canada,1994,2074.0
+Canada,1995,1965.0
+Canada,1996,1877.0
+Canada,1997,1995.0
+Canada,1998,1809.0
+Canada,1999,1820.0
+Canada,2000,1723.0
+Canada,2001,1770.0
+Canada,2002,1664.0
+Canada,2003,1628.0
+Canada,2004,1544.0
+Canada,2005,1552.0
+Canada,2006,1535.0
+Canada,2007,1518.0
+Canada,2008,1561.0
+Canada,2009,1563.0
+Canada,2010,1361.0
+Canada,2011,1430.0
+Canada,2012,1653.0
+Canada,2013,1638.0
+Canada,2014,1568.0
+Canada,2015,1640.0
+Canada,2016,1738.0
+Canada,2017,1796.0
+Canada,2018,1796.0
+Cape Verde,1980,516.0
+Cape Verde,1981,344.0
+Cape Verde,1982,393.0
+Cape Verde,1983,230.0
+Cape Verde,1984,285.0
+Cape Verde,1985,259.0
+Cape Verde,1987,285.0
+Cape Verde,1988,276.0
+Cape Verde,1989,210.0
+Cape Verde,1990,221.0
+Cape Verde,1995,303.0
+Cape Verde,1996,179.0
+Cape Verde,1997,196.0
+Cape Verde,1998,205.0
+Cape Verde,2001,291.0
+Cape Verde,2002,195.0
+Cape Verde,2003,316.0
+Cape Verde,2004,294.0
+Cape Verde,2005,292.0
+Cape Verde,2006,262.0
+Cape Verde,2007,274.0
+Cape Verde,2008,334.0
+Cape Verde,2009,332.0
+Cape Verde,2010,356.0
+Cape Verde,2011,380.0
+Cape Verde,2012,420.0
+Cape Verde,2013,302.0
+Cape Verde,2014,274.0
+Cape Verde,2015,269.0
+Cape Verde,2016,247.0
+Cape Verde,2017,249.0
+Cape Verde,2018,200.0
+Cayman Islands,1981,2.0
+Cayman Islands,1983,1.0
+Cayman Islands,1984,1.0
+Cayman Islands,1985,4.0
+Cayman Islands,1986,1.0
+Cayman Islands,1989,2.0
+Cayman Islands,1990,2.0
+Cayman Islands,1991,3.0
+Cayman Islands,1992,3.0
+Cayman Islands,1993,2.0
+Cayman Islands,1995,2.0
+Cayman Islands,1998,3.0
+Cayman Islands,1999,2.0
+Cayman Islands,2000,5.0
+Cayman Islands,2001,1.0
+Cayman Islands,2004,1.0
+Cayman Islands,2007,1.0
+Cayman Islands,2008,1.0
+Cayman Islands,2009,2.0
+Cayman Islands,2010,4.0
+Cayman Islands,2011,2.0
+Cayman Islands,2012,6.0
+Cayman Islands,2013,5.0
+Cayman Islands,2015,7.0
+Cayman Islands,2016,3.0
+Cayman Islands,2017,4.0
+Cayman Islands,2018,3.0
+Central African Republic,1980,651.0
+Central African Republic,1981,758.0
+Central African Republic,1982,1475.0
+Central African Republic,1983,1686.0
+Central African Republic,1984,468.0
+Central African Republic,1985,520.0
+Central African Republic,1986,779.0
+Central African Republic,1987,499.0
+Central African Republic,1988,814.0
+Central African Republic,1989,64.0
+Central African Republic,1990,2124.0
+Central African Republic,1991,2045.0
+Central African Republic,1995,3339.0
+Central African Republic,1996,3623.0
+Central African Republic,1997,4459.0
+Central African Republic,1998,4875.0
+Central African Republic,1999,5003.0
+Central African Republic,2001,2550.0
+Central African Republic,2002,4837.0
+Central African Republic,2003,3932.0
+Central African Republic,2004,3908.0
+Central African Republic,2005,3210.0
+Central African Republic,2006,6045.0
+Central African Republic,2008,6803.0
+Central African Republic,2009,8743.0
+Central African Republic,2010,6643.0
+Central African Republic,2011,5611.0
+Central African Republic,2012,8084.0
+Central African Republic,2013,8590.0
+Central African Republic,2014,10186.0
+Central African Republic,2015,10459.0
+Central African Republic,2016,10356.0
+Central African Republic,2017,9664.0
+Central African Republic,2018,10881.0
+Chad,1980,220.0
+Chad,1981,286.0
+Chad,1982,127.0
+Chad,1983,1977.0
+Chad,1984,1430.0
+Chad,1985,1486.0
+Chad,1986,1285.0
+Chad,1987,1086.0
+Chad,1988,2977.0
+Chad,1989,2572.0
+Chad,1990,2591.0
+Chad,1991,2912.0
+Chad,1992,2684.0
+Chad,1993,2871.0
+Chad,1994,3303.0
+Chad,1995,3186.0
+Chad,1996,1936.0
+Chad,1997,2180.0
+Chad,1998,2784.0
+Chad,1999,4710.0
+Chad,2002,5077.0
+Chad,2003,4679.0
+Chad,2004,4946.0
+Chad,2005,6311.0
+Chad,2007,5879.0
+Chad,2008,6912.0
+Chad,2009,8411.0
+Chad,2010,9452.0
+Chad,2011,10505.0
+Chad,2012,10585.0
+Chad,2013,11237.0
+Chad,2014,11973.0
+Chad,2015,11471.0
+Chad,2016,10777.0
+Chad,2017,11774.0
+Chad,2018,13078.0
+Chile,1980,8523.0
+Chile,1981,7337.0
+Chile,1982,6941.0
+Chile,1983,6989.0
+Chile,1984,6561.0
+Chile,1985,6644.0
+Chile,1986,6854.0
+Chile,1987,6280.0
+Chile,1988,6324.0
+Chile,1989,6728.0
+Chile,1990,6151.0
+Chile,1991,5498.0
+Chile,1992,5304.0
+Chile,1993,4598.0
+Chile,1994,4138.0
+Chile,1995,4150.0
+Chile,1996,4178.0
+Chile,1997,3880.0
+Chile,1998,3652.0
+Chile,1999,3429.0
+Chile,2000,3021.0
+Chile,2001,3006.0
+Chile,2002,2448.0
+Chile,2003,2239.0
+Chile,2004,2664.0
+Chile,2005,2505.0
+Chile,2006,2532.0
+Chile,2007,2418.0
+Chile,2008,2427.0
+Chile,2009,2398.0
+Chile,2010,2376.0
+Chile,2011,2450.0
+Chile,2012,2394.0
+Chile,2013,2412.0
+Chile,2014,2383.0
+Chile,2015,2569.0
+Chile,2016,2548.0
+Chile,2017,2740.0
+Chile,2018,2947.0
+China,1982,98654.0
+China,1983,117557.0
+China,1984,151564.0
+China,1985,226899.0
+China,1986,265095.0
+China,1987,251600.0
+China,1988,304639.0
+China,1989,310607.0
+China,1990,375481.0
+China,1991,345000.0
+China,1992,320426.0
+China,1993,344218.0
+China,1994,363804.0
+China,1995,515764.0
+China,1996,504758.0
+China,1997,466394.0
+China,1998,445704.0
+China,1999,449518.0
+China,2000,454372.0
+China,2001,470221.0
+China,2002,462609.0
+China,2003,615868.0
+China,2004,798433.0
+China,2005,899729.0
+China,2006,945175.0
+China,2007,979502.0
+China,2008,975821.0
+China,2009,965257.0
+China,2010,908399.0
+China,2011,899669.0
+China,2012,890645.0
+China,2013,847176.0
+China,2014,819283.0
+China,2015,798439.0
+China,2016,778493.0
+China,2017,773150.0
+China,2018,795245.0
+Colombia,1980,11589.0
+Colombia,1981,11483.0
+Colombia,1982,12126.0
+Colombia,1983,13716.0
+Colombia,1984,12792.0
+Colombia,1985,12024.0
+Colombia,1986,11639.0
+Colombia,1987,11437.0
+Colombia,1988,11469.0
+Colombia,1989,11329.0
+Colombia,1990,12447.0
+Colombia,1991,12263.0
+Colombia,1992,11199.0
+Colombia,1993,11043.0
+Colombia,1994,8901.0
+Colombia,1995,9912.0
+Colombia,1996,9702.0
+Colombia,1997,8042.0
+Colombia,1998,9155.0
+Colombia,1999,10999.0
+Colombia,2000,11630.0
+Colombia,2001,11480.0
+Colombia,2002,11376.0
+Colombia,2003,11640.0
+Colombia,2004,11242.0
+Colombia,2005,10360.0
+Colombia,2006,11128.0
+Colombia,2007,10950.0
+Colombia,2008,11344.0
+Colombia,2009,11324.0
+Colombia,2010,11420.0
+Colombia,2011,11884.0
+Colombia,2012,12097.0
+Colombia,2013,11737.0
+Colombia,2014,11637.0
+Colombia,2015,11858.0
+Colombia,2016,12581.0
+Colombia,2017,13007.0
+Colombia,2018,13025.0
+Comoros,1988,212.0
+Comoros,1989,139.0
+Comoros,1990,140.0
+Comoros,1991,119.0
+Comoros,1992,108.0
+Comoros,1993,129.0
+Comoros,1994,115.0
+Comoros,1995,123.0
+Comoros,1996,138.0
+Comoros,1997,134.0
+Comoros,1998,132.0
+Comoros,1999,153.0
+Comoros,2000,120.0
+Comoros,2001,138.0
+Comoros,2002,111.0
+Comoros,2003,73.0
+Comoros,2004,89.0
+Comoros,2005,111.0
+Comoros,2006,112.0
+Comoros,2008,134.0
+Comoros,2009,128.0
+Comoros,2011,117.0
+Comoros,2012,120.0
+Comoros,2013,121.0
+Comoros,2014,148.0
+Comoros,2016,163.0
+Comoros,2017,128.0
+Congo,1980,742.0
+Congo,1981,1214.0
+Congo,1982,3716.0
+Congo,1983,4156.0
+Congo,1984,2776.0
+Congo,1985,2648.0
+Congo,1986,3120.0
+Congo,1987,3473.0
+Congo,1988,3878.0
+Congo,1989,4363.0
+Congo,1990,591.0
+Congo,1991,618.0
+Congo,1992,1179.0
+Congo,1993,1976.0
+Congo,1994,2992.0
+Congo,1995,3615.0
+Congo,1996,4469.0
+Congo,1997,3417.0
+Congo,1998,3863.0
+Congo,1999,5023.0
+Congo,2000,9239.0
+Congo,2001,9735.0
+Congo,2002,9888.0
+Congo,2003,7782.0
+Congo,2004,9729.0
+Congo,2005,9853.0
+Congo,2006,8478.0
+Congo,2007,9002.0
+Congo,2008,8886.0
+Congo,2009,9765.0
+Congo,2010,10150.0
+Congo,2011,10975.0
+Congo,2012,11303.0
+Congo,2013,10699.0
+Congo,2014,10017.0
+Congo,2015,9937.0
+Congo,2016,10424.0
+Congo,2017,10005.0
+Congo,2018,10706.0
+Cook Islands,1980,8.0
+Cook Islands,1981,2.0
+Cook Islands,1982,12.0
+Cook Islands,1983,15.0
+Cook Islands,1984,3.0
+Cook Islands,1985,8.0
+Cook Islands,1986,3.0
+Cook Islands,1987,2.0
+Cook Islands,1989,2.0
+Cook Islands,1991,1.0
+Cook Islands,1992,6.0
+Cook Islands,1993,5.0
+Cook Islands,1994,4.0
+Cook Islands,1995,2.0
+Cook Islands,1996,1.0
+Cook Islands,1997,2.0
+Cook Islands,1999,3.0
+Cook Islands,2000,1.0
+Cook Islands,2001,2.0
+Cook Islands,2002,1.0
+Cook Islands,2004,1.0
+Cook Islands,2005,1.0
+Cook Islands,2006,1.0
+Cook Islands,2008,2.0
+Cook Islands,2009,2.0
+Cook Islands,2011,1.0
+Cook Islands,2012,1.0
+Cook Islands,2013,2.0
+Cook Islands,2014,2.0
+Cook Islands,2016,2.0
+Costa Rica,1980,396.0
+Costa Rica,1981,521.0
+Costa Rica,1982,459.0
+Costa Rica,1983,479.0
+Costa Rica,1984,393.0
+Costa Rica,1985,376.0
+Costa Rica,1986,418.0
+Costa Rica,1987,434.0
+Costa Rica,1988,442.0
+Costa Rica,1989,311.0
+Costa Rica,1990,230.0
+Costa Rica,1991,201.0
+Costa Rica,1992,118.0
+Costa Rica,1993,313.0
+Costa Rica,1994,325.0
+Costa Rica,1995,586.0
+Costa Rica,1996,636.0
+Costa Rica,1997,692.0
+Costa Rica,1998,730.0
+Costa Rica,1999,851.0
+Costa Rica,2000,585.0
+Costa Rica,2001,630.0
+Costa Rica,2002,543.0
+Costa Rica,2003,547.0
+Costa Rica,2004,712.0
+Costa Rica,2005,534.0
+Costa Rica,2006,488.0
+Costa Rica,2007,550.0
+Costa Rica,2008,501.0
+Costa Rica,2009,443.0
+Costa Rica,2010,492.0
+Costa Rica,2011,514.0
+Costa Rica,2012,475.0
+Costa Rica,2013,410.0
+Costa Rica,2014,463.0
+Costa Rica,2015,424.0
+Costa Rica,2016,368.0
+Costa Rica,2017,379.0
+Costa Rica,2018,401.0
+Cote d'Ivoire,1980,4197.0
+Cote d'Ivoire,1981,4418.0
+Cote d'Ivoire,1982,5000.0
+Cote d'Ivoire,1983,6000.0
+Cote d'Ivoire,1984,6062.0
+Cote d'Ivoire,1985,5729.0
+Cote d'Ivoire,1986,6072.0
+Cote d'Ivoire,1987,6422.0
+Cote d'Ivoire,1988,6556.0
+Cote d'Ivoire,1989,6982.0
+Cote d'Ivoire,1990,7841.0
+Cote d'Ivoire,1991,8021.0
+Cote d'Ivoire,1992,9093.0
+Cote d'Ivoire,1993,9563.0
+Cote d'Ivoire,1994,14000.0
+Cote d'Ivoire,1995,11988.0
+Cote d'Ivoire,1996,13104.0
+Cote d'Ivoire,1997,13802.0
+Cote d'Ivoire,1998,14841.0
+Cote d'Ivoire,1999,15056.0
+Cote d'Ivoire,2000,15094.0
+Cote d'Ivoire,2001,16586.0
+Cote d'Ivoire,2002,16156.0
+Cote d'Ivoire,2003,17604.0
+Cote d'Ivoire,2004,20133.0
+Cote d'Ivoire,2005,19681.0
+Cote d'Ivoire,2006,20796.0
+Cote d'Ivoire,2007,23033.0
+Cote d'Ivoire,2008,23688.0
+Cote d'Ivoire,2009,22571.0
+Cote d'Ivoire,2010,22708.0
+Cote d'Ivoire,2011,22476.0
+Cote d'Ivoire,2012,23762.0
+Cote d'Ivoire,2013,24749.0
+Cote d'Ivoire,2014,23275.0
+Cote d'Ivoire,2015,22458.0
+Cote d'Ivoire,2016,21357.0
+Cote d'Ivoire,2017,20939.0
+Cote d'Ivoire,2018,21034.0
+Croatia,1980,3999.0
+Croatia,1981,4021.0
+Croatia,1982,3718.0
+Croatia,1983,3632.0
+Croatia,1984,3612.0
+Croatia,1985,3605.0
+Croatia,1986,3355.0
+Croatia,1987,3326.0
+Croatia,1988,2973.0
+Croatia,1989,2861.0
+Croatia,1990,2576.0
+Croatia,1991,2158.0
+Croatia,1992,2189.0
+Croatia,1993,2279.0
+Croatia,1994,2217.0
+Croatia,1995,2114.0
+Croatia,1996,2174.0
+Croatia,1997,2054.0
+Croatia,1998,2118.0
+Croatia,1999,1765.0
+Croatia,2000,1630.0
+Croatia,2001,1376.0
+Croatia,2002,1443.0
+Croatia,2003,1391.0
+Croatia,2004,1170.0
+Croatia,2005,1050.0
+Croatia,2006,1029.0
+Croatia,2007,951.0
+Croatia,2008,980.0
+Croatia,2009,832.0
+Croatia,2010,688.0
+Croatia,2011,619.0
+Croatia,2012,539.0
+Croatia,2013,511.0
+Croatia,2014,496.0
+Croatia,2015,484.0
+Croatia,2016,449.0
+Croatia,2017,364.0
+Croatia,2018,364.0
+Cuba,1980,1133.0
+Cuba,1981,833.0
+Cuba,1982,815.0
+Cuba,1983,762.0
+Cuba,1984,705.0
+Cuba,1985,680.0
+Cuba,1986,656.0
+Cuba,1987,630.0
+Cuba,1988,628.0
+Cuba,1989,581.0
+Cuba,1990,546.0
+Cuba,1991,514.0
+Cuba,1992,410.0
+Cuba,1993,790.0
+Cuba,1994,1681.0
+Cuba,1995,1553.0
+Cuba,1996,1465.0
+Cuba,1997,1346.0
+Cuba,1998,1234.0
+Cuba,1999,1135.0
+Cuba,2000,1183.0
+Cuba,2001,926.0
+Cuba,2002,898.0
+Cuba,2003,840.0
+Cuba,2004,784.0
+Cuba,2005,772.0
+Cuba,2006,765.0
+Cuba,2007,762.0
+Cuba,2008,817.0
+Cuba,2009,712.0
+Cuba,2010,827.0
+Cuba,2011,805.0
+Cuba,2012,734.0
+Cuba,2013,757.0
+Cuba,2014,729.0
+Cuba,2015,698.0
+Cuba,2016,682.0
+Cuba,2017,712.0
+Cuba,2018,710.0
+Curacao,2010,5.0
+Curacao,2011,1.0
+Curacao,2012,1.0
+Curacao,2013,2.0
+Curacao,2014,5.0
+Curacao,2015,8.0
+Curacao,2016,4.0
+Curacao,2017,9.0
+Cyprus,1980,69.0
+Cyprus,1981,69.0
+Cyprus,1982,86.0
+Cyprus,1983,73.0
+Cyprus,1984,39.0
+Cyprus,1985,61.0
+Cyprus,1986,48.0
+Cyprus,1987,35.0
+Cyprus,1988,39.0
+Cyprus,1989,23.0
+Cyprus,1990,29.0
+Cyprus,1991,43.0
+Cyprus,1992,39.0
+Cyprus,1993,37.0
+Cyprus,1994,37.0
+Cyprus,1995,36.0
+Cyprus,1996,24.0
+Cyprus,1997,47.0
+Cyprus,1998,45.0
+Cyprus,1999,39.0
+Cyprus,2000,33.0
+Cyprus,2001,40.0
+Cyprus,2002,20.0
+Cyprus,2003,35.0
+Cyprus,2004,30.0
+Cyprus,2005,34.0
+Cyprus,2006,36.0
+Cyprus,2007,41.0
+Cyprus,2008,48.0
+Cyprus,2009,51.0
+Cyprus,2010,61.0
+Cyprus,2011,51.0
+Cyprus,2012,63.0
+Cyprus,2013,41.0
+Cyprus,2014,39.0
+Cyprus,2015,63.0
+Cyprus,2016,57.0
+Cyprus,2017,52.0
+Cyprus,2018,51.0
+Czech Republic,1980,4962.0
+Czech Republic,1981,4312.0
+Czech Republic,1982,4146.0
+Czech Republic,1983,4016.0
+Czech Republic,1984,3653.0
+Czech Republic,1985,3117.0
+Czech Republic,1986,2553.0
+Czech Republic,1987,2196.0
+Czech Republic,1988,2047.0
+Czech Republic,1989,1905.0
+Czech Republic,1990,1937.0
+Czech Republic,1991,2079.0
+Czech Republic,1992,1986.0
+Czech Republic,1993,1864.0
+Czech Republic,1994,1960.0
+Czech Republic,1995,1834.0
+Czech Republic,1996,1969.0
+Czech Republic,1997,1834.0
+Czech Republic,1998,1805.0
+Czech Republic,1999,1605.0
+Czech Republic,2000,1414.0
+Czech Republic,2001,1291.0
+Czech Republic,2002,1156.0
+Czech Republic,2003,1128.0
+Czech Republic,2004,1027.0
+Czech Republic,2005,973.0
+Czech Republic,2006,941.0
+Czech Republic,2007,790.0
+Czech Republic,2008,807.0
+Czech Republic,2009,632.0
+Czech Republic,2010,619.0
+Czech Republic,2011,568.0
+Czech Republic,2012,565.0
+Czech Republic,2013,471.0
+Czech Republic,2014,474.0
+Czech Republic,2015,508.0
+Czech Republic,2016,511.0
+Czech Republic,2017,499.0
+Czech Republic,2018,435.0
+Democratic Republic of Congo,1980,5122.0
+Democratic Republic of Congo,1981,3051.0
+Democratic Republic of Congo,1982,9905.0
+Democratic Republic of Congo,1983,13021.0
+Democratic Republic of Congo,1984,20415.0
+Democratic Republic of Congo,1985,26082.0
+Democratic Republic of Congo,1986,27665.0
+Democratic Republic of Congo,1987,27096.0
+Democratic Republic of Congo,1988,30272.0
+Democratic Republic of Congo,1989,31321.0
+Democratic Republic of Congo,1990,21131.0
+Democratic Republic of Congo,1991,33782.0
+Democratic Republic of Congo,1992,37660.0
+Democratic Republic of Congo,1993,36647.0
+Democratic Republic of Congo,1994,38477.0
+Democratic Republic of Congo,1995,42819.0
+Democratic Republic of Congo,1996,45999.0
+Democratic Republic of Congo,1997,45584.0
+Democratic Republic of Congo,1998,58917.0
+Democratic Republic of Congo,1999,59531.0
+Democratic Republic of Congo,2000,61024.0
+Democratic Republic of Congo,2001,66748.0
+Democratic Republic of Congo,2002,70424.0
+Democratic Republic of Congo,2003,80011.0
+Democratic Republic of Congo,2004,93679.0
+Democratic Republic of Congo,2005,97075.0
+Democratic Republic of Congo,2006,95666.0
+Democratic Republic of Congo,2007,99810.0
+Democratic Republic of Congo,2008,104861.0
+Democratic Republic of Congo,2009,111709.0
+Democratic Republic of Congo,2010,114170.0
+Democratic Republic of Congo,2011,110132.0
+Democratic Republic of Congo,2012,108984.0
+Democratic Republic of Congo,2013,112439.0
+Democratic Republic of Congo,2014,115795.0
+Democratic Republic of Congo,2015,119213.0
+Democratic Republic of Congo,2016,130596.0
+Democratic Republic of Congo,2017,150085.0
+Democratic Republic of Congo,2018,169748.0
+Denmark,1980,430.0
+Denmark,1981,394.0
+Denmark,1982,378.0
+Denmark,1983,348.0
+Denmark,1984,302.0
+Denmark,1985,312.0
+Denmark,1986,299.0
+Denmark,1987,322.0
+Denmark,1988,304.0
+Denmark,1989,328.0
+Denmark,1990,350.0
+Denmark,1991,334.0
+Denmark,1992,359.0
+Denmark,1993,411.0
+Denmark,1994,495.0
+Denmark,1995,448.0
+Denmark,1996,484.0
+Denmark,1997,554.0
+Denmark,1998,529.0
+Denmark,1999,587.0
+Denmark,2000,587.0
+Denmark,2001,494.0
+Denmark,2002,403.0
+Denmark,2003,391.0
+Denmark,2004,356.0
+Denmark,2005,395.0
+Denmark,2006,342.0
+Denmark,2007,355.0
+Denmark,2008,330.0
+Denmark,2009,292.0
+Denmark,2010,331.0
+Denmark,2011,359.0
+Denmark,2012,342.0
+Denmark,2013,330.0
+Denmark,2014,293.0
+Denmark,2015,320.0
+Denmark,2016,292.0
+Denmark,2017,253.0
+Denmark,2018,270.0
+Djibouti,1981,2265.0
+Djibouti,1982,671.0
+Djibouti,1984,1489.0
+Djibouti,1985,2262.0
+Djibouti,1986,1864.0
+Djibouti,1987,1978.0
+Djibouti,1988,2030.0
+Djibouti,1989,2040.0
+Djibouti,1990,2100.0
+Djibouti,1991,2900.0
+Djibouti,1992,2884.0
+Djibouti,1993,3489.0
+Djibouti,1994,3311.0
+Djibouti,1996,3332.0
+Djibouti,1997,3830.0
+Djibouti,1998,3785.0
+Djibouti,1999,4133.0
+Djibouti,2000,3971.0
+Djibouti,2001,4198.0
+Djibouti,2002,3191.0
+Djibouti,2003,3231.0
+Djibouti,2004,2940.0
+Djibouti,2005,3109.0
+Djibouti,2006,3011.0
+Djibouti,2007,3195.0
+Djibouti,2008,3682.0
+Djibouti,2009,3783.0
+Djibouti,2010,4172.0
+Djibouti,2011,3686.0
+Djibouti,2012,3474.0
+Djibouti,2013,3162.0
+Djibouti,2014,2422.0
+Djibouti,2015,2686.0
+Djibouti,2016,2522.0
+Djibouti,2017,2057.0
+Djibouti,2018,1997.0
+Dominica,1980,20.0
+Dominica,1981,26.0
+Dominica,1982,18.0
+Dominica,1983,16.0
+Dominica,1984,5.0
+Dominica,1985,8.0
+Dominica,1986,35.0
+Dominica,1987,27.0
+Dominica,1988,7.0
+Dominica,1989,13.0
+Dominica,1990,6.0
+Dominica,1991,14.0
+Dominica,1992,13.0
+Dominica,1993,7.0
+Dominica,1994,12.0
+Dominica,1995,8.0
+Dominica,1996,10.0
+Dominica,1997,6.0
+Dominica,1998,5.0
+Dominica,2002,2.0
+Dominica,2006,19.0
+Dominica,2007,3.0
+Dominica,2008,13.0
+Dominica,2009,4.0
+Dominica,2010,8.0
+Dominica,2011,2.0
+Dominica,2012,7.0
+Dominica,2013,3.0
+Dominica,2014,1.0
+Dominica,2015,7.0
+Dominica,2016,5.0
+Dominica,2017,1.0
+Dominica,2018,4.0
+Dominican Republic,1980,2174.0
+Dominican Republic,1981,1778.0
+Dominican Republic,1982,2457.0
+Dominican Republic,1983,2959.0
+Dominican Republic,1984,3100.0
+Dominican Republic,1985,2335.0
+Dominican Republic,1986,2634.0
+Dominican Republic,1987,2459.0
+Dominican Republic,1988,3081.0
+Dominican Republic,1989,3145.0
+Dominican Republic,1990,2597.0
+Dominican Republic,1991,1837.0
+Dominican Republic,1992,3490.0
+Dominican Republic,1993,4033.0
+Dominican Republic,1994,4337.0
+Dominican Republic,1995,4053.0
+Dominican Republic,1996,6302.0
+Dominican Republic,1997,5381.0
+Dominican Republic,1998,5114.0
+Dominican Republic,1999,5767.0
+Dominican Republic,2000,5291.0
+Dominican Republic,2001,4766.0
+Dominican Republic,2002,4040.0
+Dominican Republic,2003,4790.0
+Dominican Republic,2004,4549.0
+Dominican Republic,2005,5003.0
+Dominican Republic,2006,4561.0
+Dominican Republic,2007,4150.0
+Dominican Republic,2008,4280.0
+Dominican Republic,2009,4256.0
+Dominican Republic,2010,3964.0
+Dominican Republic,2011,4309.0
+Dominican Republic,2012,4262.0
+Dominican Republic,2013,4450.0
+Dominican Republic,2014,4405.0
+Dominican Republic,2015,4504.0
+Dominican Republic,2016,4235.0
+Dominican Republic,2017,3851.0
+Dominican Republic,2018,3857.0
+Ecuador,1980,3950.0
+Ecuador,1981,3966.0
+Ecuador,1982,3880.0
+Ecuador,1983,3985.0
+Ecuador,1984,4301.0
+Ecuador,1985,4798.0
+Ecuador,1986,5687.0
+Ecuador,1987,5867.0
+Ecuador,1988,5497.0
+Ecuador,1989,5480.0
+Ecuador,1990,8243.0
+Ecuador,1991,6879.0
+Ecuador,1992,7313.0
+Ecuador,1993,7050.0
+Ecuador,1994,9685.0
+Ecuador,1995,7893.0
+Ecuador,1996,8397.0
+Ecuador,1997,9435.0
+Ecuador,1998,7164.0
+Ecuador,1999,5756.0
+Ecuador,2000,6908.0
+Ecuador,2001,6015.0
+Ecuador,2002,5829.0
+Ecuador,2003,6811.0
+Ecuador,2004,6320.0
+Ecuador,2005,4416.0
+Ecuador,2006,4594.0
+Ecuador,2007,4877.0
+Ecuador,2008,4845.0
+Ecuador,2009,4703.0
+Ecuador,2010,4832.0
+Ecuador,2011,5106.0
+Ecuador,2012,5456.0
+Ecuador,2013,5277.0
+Ecuador,2014,5157.0
+Ecuador,2015,5097.0
+Ecuador,2016,5284.0
+Ecuador,2017,5721.0
+Ecuador,2018,5960.0
+Egypt,1980,1637.0
+Egypt,1981,1306.0
+Egypt,1982,1805.0
+Egypt,1983,1932.0
+Egypt,1984,1572.0
+Egypt,1985,1308.0
+Egypt,1986,1209.0
+Egypt,1987,22063.0
+Egypt,1988,1378.0
+Egypt,1989,1492.0
+Egypt,1990,2142.0
+Egypt,1991,3634.0
+Egypt,1992,8876.0
+Egypt,1993,3426.0
+Egypt,1994,3911.0
+Egypt,1995,11145.0
+Egypt,1996,12338.0
+Egypt,1997,13971.0
+Egypt,1998,12662.0
+Egypt,1999,11763.0
+Egypt,2000,10762.0
+Egypt,2001,10549.0
+Egypt,2002,11177.0
+Egypt,2003,11490.0
+Egypt,2004,11620.0
+Egypt,2005,11446.0
+Egypt,2006,10046.0
+Egypt,2007,9841.0
+Egypt,2008,9452.0
+Egypt,2009,9685.0
+Egypt,2010,9260.0
+Egypt,2011,8974.0
+Egypt,2012,8453.0
+Egypt,2013,7876.0
+Egypt,2014,7177.0
+Egypt,2015,7860.0
+Egypt,2016,7974.0
+Egypt,2017,8053.0
+Egypt,2018,8280.0
+El Salvador,1980,2255.0
+El Salvador,1981,2091.0
+El Salvador,1982,2171.0
+El Salvador,1983,2053.0
+El Salvador,1984,1564.0
+El Salvador,1985,1461.0
+El Salvador,1986,1659.0
+El Salvador,1987,1647.0
+El Salvador,1988,2378.0
+El Salvador,1989,617.0
+El Salvador,1990,2367.0
+El Salvador,1991,2304.0
+El Salvador,1992,2495.0
+El Salvador,1993,3347.0
+El Salvador,1994,3901.0
+El Salvador,1995,2422.0
+El Salvador,1996,1686.0
+El Salvador,1997,1662.0
+El Salvador,1998,1700.0
+El Salvador,1999,1623.0
+El Salvador,2000,1485.0
+El Salvador,2001,1458.0
+El Salvador,2002,1550.0
+El Salvador,2003,1383.0
+El Salvador,2004,1406.0
+El Salvador,2005,1794.0
+El Salvador,2006,1644.0
+El Salvador,2007,1666.0
+El Salvador,2008,1718.0
+El Salvador,2009,1686.0
+El Salvador,2010,1700.0
+El Salvador,2011,1896.0
+El Salvador,2012,2053.0
+El Salvador,2013,2176.0
+El Salvador,2014,2206.0
+El Salvador,2015,2452.0
+El Salvador,2016,3034.0
+El Salvador,2017,3666.0
+El Salvador,2018,3615.0
+Equatorial Guinea,1984,181.0
+Equatorial Guinea,1985,17.0
+Equatorial Guinea,1986,1.0
+Equatorial Guinea,1987,11.0
+Equatorial Guinea,1988,20.0
+Equatorial Guinea,1989,157.0
+Equatorial Guinea,1990,260.0
+Equatorial Guinea,1991,331.0
+Equatorial Guinea,1992,262.0
+Equatorial Guinea,1993,309.0
+Equatorial Guinea,1994,356.0
+Equatorial Guinea,1995,306.0
+Equatorial Guinea,1996,319.0
+Equatorial Guinea,1997,366.0
+Equatorial Guinea,1998,416.0
+Equatorial Guinea,2004,536.0
+Equatorial Guinea,2008,718.0
+Equatorial Guinea,2009,707.0
+Equatorial Guinea,2010,820.0
+Equatorial Guinea,2011,883.0
+Equatorial Guinea,2014,1166.0
+Equatorial Guinea,2015,1279.0
+Equatorial Guinea,2016,1428.0
+Equatorial Guinea,2017,1444.0
+Equatorial Guinea,2018,1328.0
+Eritrea,1990,3699.0
+Eritrea,1992,4386.0
+Eritrea,1993,11664.0
+Eritrea,1994,15505.0
+Eritrea,1995,21453.0
+Eritrea,1996,5220.0
+Eritrea,1997,8321.0
+Eritrea,1998,7789.0
+Eritrea,1999,6037.0
+Eritrea,2000,6652.0
+Eritrea,2001,2743.0
+Eritrea,2002,2805.0
+Eritrea,2003,4711.0
+Eritrea,2004,4239.0
+Eritrea,2005,3585.0
+Eritrea,2006,3026.0
+Eritrea,2007,3641.0
+Eritrea,2008,2970.0
+Eritrea,2009,2904.0
+Eritrea,2010,2870.0
+Eritrea,2011,3049.0
+Eritrea,2012,3143.0
+Eritrea,2013,2860.0
+Eritrea,2014,2391.0
+Eritrea,2015,2060.0
+Eritrea,2016,2215.0
+Eritrea,2017,2045.0
+Eritrea,2018,1872.0
+Estonia,1980,614.0
+Estonia,1981,560.0
+Estonia,1982,563.0
+Estonia,1983,587.0
+Estonia,1984,546.0
+Estonia,1985,541.0
+Estonia,1986,522.0
+Estonia,1987,446.0
+Estonia,1988,471.0
+Estonia,1989,422.0
+Estonia,1990,423.0
+Estonia,1991,406.0
+Estonia,1992,403.0
+Estonia,1993,532.0
+Estonia,1994,623.0
+Estonia,1995,624.0
+Estonia,1996,683.0
+Estonia,1997,744.0
+Estonia,1998,820.0
+Estonia,1999,754.0
+Estonia,2000,791.0
+Estonia,2001,708.0
+Estonia,2002,620.0
+Estonia,2003,583.0
+Estonia,2004,537.0
+Estonia,2005,479.0
+Estonia,2006,422.0
+Estonia,2007,456.0
+Estonia,2008,401.0
+Estonia,2009,358.0
+Estonia,2010,286.0
+Estonia,2011,294.0
+Estonia,2012,259.0
+Estonia,2013,263.0
+Estonia,2014,236.0
+Estonia,2015,206.0
+Estonia,2016,188.0
+Estonia,2017,171.0
+Estonia,2018,145.0
+Ethiopia,1980,40096.0
+Ethiopia,1981,42423.0
+Ethiopia,1982,52403.0
+Ethiopia,1983,56824.0
+Ethiopia,1984,65045.0
+Ethiopia,1985,71731.0
+Ethiopia,1986,80846.0
+Ethiopia,1987,85867.0
+Ethiopia,1988,95521.0
+Ethiopia,1989,80795.0
+Ethiopia,1990,88634.0
+Ethiopia,1991,60006.0
+Ethiopia,1992,60006.0
+Ethiopia,1994,99329.0
+Ethiopia,1995,26034.0
+Ethiopia,1996,41889.0
+Ethiopia,1997,59105.0
+Ethiopia,1998,69472.0
+Ethiopia,1999,72095.0
+Ethiopia,2000,91101.0
+Ethiopia,2001,94957.0
+Ethiopia,2002,110289.0
+Ethiopia,2003,117600.0
+Ethiopia,2004,123127.0
+Ethiopia,2005,124262.0
+Ethiopia,2006,122198.0
+Ethiopia,2007,128844.0
+Ethiopia,2008,141157.0
+Ethiopia,2009,148936.0
+Ethiopia,2010,154694.0
+Ethiopia,2011,156539.0
+Ethiopia,2012,145323.0
+Ethiopia,2013,131677.0
+Ethiopia,2014,119592.0
+Ethiopia,2015,135951.0
+Ethiopia,2016,125836.0
+Ethiopia,2017,116725.0
+Ethiopia,2018,113613.0
+Fiji,1980,210.0
+Fiji,1981,180.0
+Fiji,1982,163.0
+Fiji,1983,185.0
+Fiji,1984,165.0
+Fiji,1985,230.0
+Fiji,1986,199.0
+Fiji,1987,173.0
+Fiji,1988,162.0
+Fiji,1989,218.0
+Fiji,1990,226.0
+Fiji,1991,247.0
+Fiji,1992,240.0
+Fiji,1993,183.0
+Fiji,1994,225.0
+Fiji,1995,203.0
+Fiji,1996,200.0
+Fiji,1997,171.0
+Fiji,1998,166.0
+Fiji,1999,192.0
+Fiji,2000,144.0
+Fiji,2001,183.0
+Fiji,2002,148.0
+Fiji,2003,185.0
+Fiji,2004,134.0
+Fiji,2005,132.0
+Fiji,2006,114.0
+Fiji,2007,94.0
+Fiji,2008,106.0
+Fiji,2009,144.0
+Fiji,2010,189.0
+Fiji,2011,215.0
+Fiji,2012,210.0
+Fiji,2013,254.0
+Fiji,2014,378.0
+Fiji,2015,363.0
+Fiji,2016,312.0
+Fiji,2017,357.0
+Fiji,2018,385.0
+Finland,1980,2247.0
+Finland,1981,2204.0
+Finland,1982,2170.0
+Finland,1983,1882.0
+Finland,1984,1791.0
+Finland,1985,1819.0
+Finland,1986,1546.0
+Finland,1987,1419.0
+Finland,1988,1078.0
+Finland,1989,970.0
+Finland,1990,772.0
+Finland,1991,771.0
+Finland,1992,700.0
+Finland,1993,542.0
+Finland,1994,553.0
+Finland,1995,661.0
+Finland,1996,645.0
+Finland,1997,573.0
+Finland,1998,629.0
+Finland,1999,565.0
+Finland,2000,527.0
+Finland,2001,460.0
+Finland,2002,449.0
+Finland,2003,395.0
+Finland,2004,319.0
+Finland,2005,339.0
+Finland,2006,280.0
+Finland,2007,300.0
+Finland,2008,331.0
+Finland,2009,402.0
+Finland,2010,308.0
+Finland,2011,316.0
+Finland,2012,261.0
+Finland,2013,266.0
+Finland,2014,252.0
+Finland,2015,267.0
+Finland,2016,225.0
+Finland,2017,234.0
+Finland,2018,229.0
+France,1980,17199.0
+France,1981,16459.0
+France,1982,15425.0
+France,1983,13831.0
+France,1984,12302.0
+France,1985,11290.0
+France,1986,10535.0
+France,1987,10241.0
+France,1988,9191.0
+France,1989,9027.0
+France,1990,9030.0
+France,1991,8510.0
+France,1992,8605.0
+France,1993,9551.0
+France,1994,9093.0
+France,1995,8723.0
+France,1996,7656.0
+France,1997,6832.0
+France,1998,5981.0
+France,1999,6052.0
+France,2000,6122.0
+France,2001,5814.0
+France,2002,5709.0
+France,2003,6028.0
+France,2004,5127.0
+France,2005,5003.0
+France,2006,4987.0
+France,2007,5451.0
+France,2008,5433.0
+France,2009,4925.0
+France,2010,4801.0
+France,2011,4726.0
+France,2012,4705.0
+France,2013,4708.0
+France,2014,4535.0
+France,2015,4494.0
+France,2016,4675.0
+France,2017,4839.0
+France,2018,4779.0
+French Polynesia,1980,76.0
+French Polynesia,1981,66.0
+French Polynesia,1982,65.0
+French Polynesia,1983,78.0
+French Polynesia,1984,80.0
+French Polynesia,1985,78.0
+French Polynesia,1986,85.0
+French Polynesia,1987,80.0
+French Polynesia,1988,63.0
+French Polynesia,1989,73.0
+French Polynesia,1990,59.0
+French Polynesia,1991,49.0
+French Polynesia,1992,83.0
+French Polynesia,1993,78.0
+French Polynesia,1994,89.0
+French Polynesia,1996,86.0
+French Polynesia,1997,91.0
+French Polynesia,1998,105.0
+French Polynesia,1999,93.0
+French Polynesia,2000,62.0
+French Polynesia,2001,62.0
+French Polynesia,2002,66.0
+French Polynesia,2003,51.0
+French Polynesia,2004,62.0
+French Polynesia,2005,63.0
+French Polynesia,2006,69.0
+French Polynesia,2007,64.0
+French Polynesia,2008,50.0
+French Polynesia,2009,53.0
+French Polynesia,2010,41.0
+French Polynesia,2011,64.0
+French Polynesia,2012,50.0
+French Polynesia,2013,52.0
+French Polynesia,2014,56.0
+French Polynesia,2015,46.0
+French Polynesia,2016,55.0
+French Polynesia,2017,52.0
+French Polynesia,2018,54.0
+Gabon,1980,865.0
+Gabon,1981,796.0
+Gabon,1982,761.0
+Gabon,1983,752.0
+Gabon,1984,654.0
+Gabon,1985,855.0
+Gabon,1986,769.0
+Gabon,1987,864.0
+Gabon,1988,721.0
+Gabon,1989,912.0
+Gabon,1990,917.0
+Gabon,1991,906.0
+Gabon,1992,926.0
+Gabon,1993,972.0
+Gabon,1994,1034.0
+Gabon,1995,1115.0
+Gabon,1996,951.0
+Gabon,1997,1434.0
+Gabon,1998,1380.0
+Gabon,1999,1598.0
+Gabon,2001,2504.0
+Gabon,2002,2086.0
+Gabon,2003,2208.0
+Gabon,2004,2588.0
+Gabon,2005,2512.0
+Gabon,2006,3051.0
+Gabon,2007,3766.0
+Gabon,2008,4540.0
+Gabon,2009,3073.0
+Gabon,2010,3790.0
+Gabon,2011,4404.0
+Gabon,2012,4929.0
+Gabon,2013,5179.0
+Gabon,2014,5608.0
+Gabon,2015,5727.0
+Gabon,2016,5567.0
+Gabon,2017,5209.0
+Gabon,2018,5689.0
+Gambia,1980,239.0
+Gambia,1981,58.0
+Gambia,1995,1023.0
+Gambia,1996,1242.0
+Gambia,1997,1357.0
+Gambia,1998,1558.0
+Gambia,1999,1514.0
+Gambia,2000,1553.0
+Gambia,2001,1705.0
+Gambia,2002,1859.0
+Gambia,2003,1945.0
+Gambia,2004,2142.0
+Gambia,2005,2031.0
+Gambia,2006,1795.0
+Gambia,2007,1897.0
+Gambia,2008,2127.0
+Gambia,2009,2126.0
+Gambia,2010,1989.0
+Gambia,2011,2302.0
+Gambia,2012,2333.0
+Gambia,2013,2325.0
+Gambia,2014,2552.0
+Gambia,2015,2531.0
+Gambia,2016,2498.0
+Gambia,2017,2489.0
+Gambia,2018,2394.0
+Georgia,1980,2098.0
+Georgia,1981,2124.0
+Georgia,1982,2168.0
+Georgia,1983,1881.0
+Georgia,1984,1855.0
+Georgia,1985,1822.0
+Georgia,1986,1833.0
+Georgia,1987,1810.0
+Georgia,1988,1598.0
+Georgia,1989,1609.0
+Georgia,1990,1537.0
+Georgia,1992,2130.0
+Georgia,1993,3741.0
+Georgia,1995,1625.0
+Georgia,1996,3522.0
+Georgia,1997,8446.0
+Georgia,1998,6302.0
+Georgia,1999,4793.0
+Georgia,2000,4397.0
+Georgia,2001,4006.0
+Georgia,2002,4490.0
+Georgia,2003,5384.0
+Georgia,2004,4011.0
+Georgia,2005,4503.0
+Georgia,2006,4555.0
+Georgia,2007,4312.0
+Georgia,2008,4423.0
+Georgia,2009,5687.0
+Georgia,2010,4678.0
+Georgia,2011,4547.0
+Georgia,2012,3940.0
+Georgia,2013,3434.0
+Georgia,2014,3200.0
+Georgia,2015,3152.0
+Georgia,2016,2983.0
+Georgia,2017,2597.0
+Georgia,2018,2316.0
+Germany,1980,29991.0
+Germany,1981,27083.0
+Germany,1982,25397.0
+Germany,1983,22977.0
+Germany,1984,20243.0
+Germany,1985,20074.0
+Germany,1986,17906.0
+Germany,1987,17102.0
+Germany,1988,16282.0
+Germany,1989,15385.0
+Germany,1990,14653.0
+Germany,1991,13474.0
+Germany,1992,14113.0
+Germany,1993,14161.0
+Germany,1994,12982.0
+Germany,1995,12198.0
+Germany,1996,11814.0
+Germany,1997,11163.0
+Germany,1998,10440.0
+Germany,1999,9974.0
+Germany,2000,9064.0
+Germany,2001,6959.0
+Germany,2002,6931.0
+Germany,2003,7025.0
+Germany,2004,6193.0
+Germany,2005,5700.0
+Germany,2006,5143.0
+Germany,2007,4657.0
+Germany,2008,4136.0
+Germany,2009,4168.0
+Germany,2010,4056.0
+Germany,2011,4062.0
+Germany,2012,4029.0
+Germany,2013,4193.0
+Germany,2014,4328.0
+Germany,2015,5671.0
+Germany,2016,5737.0
+Germany,2017,5353.0
+Germany,2018,5265.0
+Ghana,1980,5207.0
+Ghana,1981,4041.0
+Ghana,1982,4345.0
+Ghana,1983,2651.0
+Ghana,1984,1935.0
+Ghana,1985,3235.0
+Ghana,1986,3925.0
+Ghana,1987,5877.0
+Ghana,1988,5297.0
+Ghana,1989,6017.0
+Ghana,1990,6407.0
+Ghana,1991,7136.0
+Ghana,1992,7044.0
+Ghana,1993,8569.0
+Ghana,1994,17004.0
+Ghana,1995,8636.0
+Ghana,1996,10449.0
+Ghana,1997,10749.0
+Ghana,1998,11352.0
+Ghana,1999,10386.0
+Ghana,2000,10933.0
+Ghana,2001,11923.0
+Ghana,2002,11723.0
+Ghana,2003,11891.0
+Ghana,2004,11827.0
+Ghana,2005,12124.0
+Ghana,2006,12471.0
+Ghana,2007,12743.0
+Ghana,2008,14149.0
+Ghana,2009,14892.0
+Ghana,2010,14607.0
+Ghana,2011,15389.0
+Ghana,2012,14753.0
+Ghana,2013,15043.0
+Ghana,2014,14668.0
+Ghana,2015,14460.0
+Ghana,2016,14167.0
+Ghana,2017,14121.0
+Ghana,2018,13874.0
+Greece,1980,5412.0
+Greece,1981,7334.0
+Greece,1982,5193.0
+Greece,1983,3880.0
+Greece,1984,1956.0
+Greece,1985,1556.0
+Greece,1986,1566.0
+Greece,1987,1193.0
+Greece,1988,907.0
+Greece,1989,1068.0
+Greece,1990,877.0
+Greece,1991,762.0
+Greece,1992,920.0
+Greece,1995,939.0
+Greece,1996,945.0
+Greece,1997,767.0
+Greece,1998,1152.0
+Greece,1999,936.0
+Greece,2000,703.0
+Greece,2001,503.0
+Greece,2002,570.0
+Greece,2003,594.0
+Greece,2004,734.0
+Greece,2005,693.0
+Greece,2006,618.0
+Greece,2007,615.0
+Greece,2008,586.0
+Greece,2009,542.0
+Greece,2010,443.0
+Greece,2011,454.0
+Greece,2012,518.0
+Greece,2013,494.0
+Greece,2014,484.0
+Greece,2015,438.0
+Greece,2016,407.0
+Greece,2017,434.0
+Greece,2018,406.0
+Greenland,2009,63.0
+Greenland,2010,114.0
+Greenland,2011,115.0
+Greenland,2012,84.0
+Greenland,2013,96.0
+Greenland,2014,87.0
+Greenland,2015,81.0
+Greenland,2016,58.0
+Greenland,2017,57.0
+Greenland,2018,49.0
+Grenada,1980,17.0
+Grenada,1981,1.0
+Grenada,1982,1.0
+Grenada,1983,6.0
+Grenada,1984,4.0
+Grenada,1985,2.0
+Grenada,1986,1.0
+Grenada,1987,2.0
+Grenada,1989,4.0
+Grenada,1991,1.0
+Grenada,1992,3.0
+Grenada,1994,3.0
+Grenada,1995,4.0
+Grenada,1997,2.0
+Grenada,1998,2.0
+Grenada,1999,5.0
+Grenada,2002,1.0
+Grenada,2003,2.0
+Grenada,2004,2.0
+Grenada,2006,1.0
+Grenada,2007,3.0
+Grenada,2008,5.0
+Grenada,2009,5.0
+Grenada,2010,4.0
+Grenada,2011,2.0
+Grenada,2012,1.0
+Grenada,2015,5.0
+Grenada,2016,6.0
+Grenada,2017,3.0
+Grenada,2018,2.0
+Guam,1980,55.0
+Guam,1981,41.0
+Guam,1982,49.0
+Guam,1983,48.0
+Guam,1984,54.0
+Guam,1985,37.0
+Guam,1986,49.0
+Guam,1987,34.0
+Guam,1988,41.0
+Guam,1989,75.0
+Guam,1992,60.0
+Guam,1993,70.0
+Guam,1994,94.0
+Guam,2000,54.0
+Guam,2001,63.0
+Guam,2002,51.0
+Guam,2003,22.0
+Guam,2004,50.0
+Guam,2005,63.0
+Guam,2006,44.0
+Guam,2007,53.0
+Guam,2008,89.0
+Guam,2009,102.0
+Guam,2010,101.0
+Guam,2011,82.0
+Guam,2012,68.0
+Guam,2013,48.0
+Guam,2014,56.0
+Guam,2015,76.0
+Guam,2016,75.0
+Guam,2017,84.0
+Guam,2018,71.0
+Guatemala,1980,5624.0
+Guatemala,1981,6641.0
+Guatemala,1982,7277.0
+Guatemala,1983,6013.0
+Guatemala,1984,6586.0
+Guatemala,1985,6570.0
+Guatemala,1986,4806.0
+Guatemala,1987,5700.0
+Guatemala,1988,5739.0
+Guatemala,1989,4900.0
+Guatemala,1990,3813.0
+Guatemala,1991,2631.0
+Guatemala,1992,2517.0
+Guatemala,1993,2474.0
+Guatemala,1994,2508.0
+Guatemala,1995,3119.0
+Guatemala,1996,3232.0
+Guatemala,1997,2948.0
+Guatemala,1998,2755.0
+Guatemala,1999,2820.0
+Guatemala,2000,2913.0
+Guatemala,2001,2419.0
+Guatemala,2002,2909.0
+Guatemala,2003,2642.0
+Guatemala,2004,3313.0
+Guatemala,2005,3803.0
+Guatemala,2006,3626.0
+Guatemala,2007,3140.0
+Guatemala,2008,3246.0
+Guatemala,2009,2902.0
+Guatemala,2010,3322.0
+Guatemala,2011,3040.0
+Guatemala,2012,3442.0
+Guatemala,2013,3311.0
+Guatemala,2014,3163.0
+Guatemala,2015,3325.0
+Guatemala,2016,3223.0
+Guatemala,2017,3445.0
+Guatemala,2018,3568.0
+Guinea,1981,1884.0
+Guinea,1982,1469.0
+Guinea,1983,832.0
+Guinea,1984,1203.0
+Guinea,1985,1317.0
+Guinea,1986,1128.0
+Guinea,1987,1214.0
+Guinea,1988,1740.0
+Guinea,1989,1869.0
+Guinea,1990,1988.0
+Guinea,1991,2267.0
+Guinea,1992,2941.0
+Guinea,1993,3167.0
+Guinea,1994,3300.0
+Guinea,1995,3523.0
+Guinea,1996,4357.0
+Guinea,1997,4439.0
+Guinea,1998,4768.0
+Guinea,1999,5171.0
+Guinea,2000,5440.0
+Guinea,2001,5874.0
+Guinea,2002,6199.0
+Guinea,2003,6783.0
+Guinea,2004,7423.0
+Guinea,2005,6863.0
+Guinea,2006,8787.0
+Guinea,2007,9411.0
+Guinea,2008,10025.0
+Guinea,2009,8373.0
+Guinea,2010,11038.0
+Guinea,2011,11359.0
+Guinea,2012,11407.0
+Guinea,2013,11313.0
+Guinea,2014,11734.0
+Guinea,2015,12154.0
+Guinea,2016,12639.0
+Guinea,2017,13752.0
+Guinea,2018,14250.0
+Guinea-Bissau,1980,645.0
+Guinea-Bissau,1981,465.0
+Guinea-Bissau,1982,205.0
+Guinea-Bissau,1983,376.0
+Guinea-Bissau,1984,368.0
+Guinea-Bissau,1985,530.0
+Guinea-Bissau,1986,1310.0
+Guinea-Bissau,1987,752.0
+Guinea-Bissau,1988,778.0
+Guinea-Bissau,1989,1362.0
+Guinea-Bissau,1990,1163.0
+Guinea-Bissau,1991,1246.0
+Guinea-Bissau,1992,1059.0
+Guinea-Bissau,1993,1558.0
+Guinea-Bissau,1994,1647.0
+Guinea-Bissau,1995,1613.0
+Guinea-Bissau,1996,1678.0
+Guinea-Bissau,1997,1445.0
+Guinea-Bissau,1998,846.0
+Guinea-Bissau,1999,1164.0
+Guinea-Bissau,2000,1273.0
+Guinea-Bissau,2002,1566.0
+Guinea-Bissau,2003,1647.0
+Guinea-Bissau,2004,1835.0
+Guinea-Bissau,2005,1774.0
+Guinea-Bissau,2006,2137.0
+Guinea-Bissau,2008,2117.0
+Guinea-Bissau,2009,2171.0
+Guinea-Bissau,2010,2183.0
+Guinea-Bissau,2011,2063.0
+Guinea-Bissau,2012,1939.0
+Guinea-Bissau,2013,2087.0
+Guinea-Bissau,2014,2282.0
+Guinea-Bissau,2015,2133.0
+Guinea-Bissau,2016,2226.0
+Guinea-Bissau,2017,2226.0
+Guinea-Bissau,2018,2031.0
+Guyana,1980,124.0
+Guyana,1981,117.0
+Guyana,1982,135.0
+Guyana,1983,149.0
+Guyana,1984,165.0
+Guyana,1985,215.0
+Guyana,1986,190.0
+Guyana,1987,117.0
+Guyana,1988,150.0
+Guyana,1989,120.0
+Guyana,1990,168.0
+Guyana,1991,134.0
+Guyana,1992,182.0
+Guyana,1993,91.0
+Guyana,1994,266.0
+Guyana,1995,296.0
+Guyana,1996,314.0
+Guyana,1997,407.0
+Guyana,1998,318.0
+Guyana,1999,407.0
+Guyana,2000,422.0
+Guyana,2001,422.0
+Guyana,2002,590.0
+Guyana,2003,631.0
+Guyana,2004,603.0
+Guyana,2005,639.0
+Guyana,2006,710.0
+Guyana,2007,594.0
+Guyana,2008,653.0
+Guyana,2009,763.0
+Guyana,2010,712.0
+Guyana,2011,710.0
+Guyana,2012,748.0
+Guyana,2013,679.0
+Guyana,2014,545.0
+Guyana,2015,571.0
+Guyana,2016,577.0
+Guyana,2017,524.0
+Guyana,2018,516.0
+Haiti,1980,8306.0
+Haiti,1981,6550.0
+Haiti,1982,3337.0
+Haiti,1983,6839.0
+Haiti,1984,5803.0
+Haiti,1985,4959.0
+Haiti,1986,8583.0
+Haiti,1987,8514.0
+Haiti,1988,8054.0
+Haiti,1989,8100.0
+Haiti,1991,10237.0
+Haiti,1995,6212.0
+Haiti,1996,6632.0
+Haiti,1997,10116.0
+Haiti,1998,9770.0
+Haiti,1999,9124.0
+Haiti,2000,10420.0
+Haiti,2001,10224.0
+Haiti,2002,12066.0
+Haiti,2003,14004.0
+Haiti,2004,14533.0
+Haiti,2005,14311.0
+Haiti,2006,13959.0
+Haiti,2007,14133.0
+Haiti,2008,14602.0
+Haiti,2009,14777.0
+Haiti,2010,14222.0
+Haiti,2011,15225.0
+Haiti,2012,16571.0
+Haiti,2013,17040.0
+Haiti,2014,15806.0
+Haiti,2015,16234.0
+Haiti,2016,15302.0
+Haiti,2017,14966.0
+Haiti,2018,13383.0
+Honduras,1980,1674.0
+Honduras,1981,1696.0
+Honduras,1982,1714.0
+Honduras,1983,1935.0
+Honduras,1984,2120.0
+Honduras,1985,3377.0
+Honduras,1986,4213.0
+Honduras,1987,4227.0
+Honduras,1988,3962.0
+Honduras,1989,4026.0
+Honduras,1990,3647.0
+Honduras,1991,4560.0
+Honduras,1992,4155.0
+Honduras,1993,3745.0
+Honduras,1994,4291.0
+Honduras,1995,4984.0
+Honduras,1996,4176.0
+Honduras,1997,4030.0
+Honduras,1998,4916.0
+Honduras,1999,4568.0
+Honduras,2000,6406.0
+Honduras,2001,5048.0
+Honduras,2002,4485.0
+Honduras,2003,4051.0
+Honduras,2004,3594.0
+Honduras,2005,3333.0
+Honduras,2006,3197.0
+Honduras,2007,2772.0
+Honduras,2008,2829.0
+Honduras,2009,2924.0
+Honduras,2010,2876.0
+Honduras,2011,3233.0
+Honduras,2012,3014.0
+Honduras,2013,2981.0
+Honduras,2014,2789.0
+Honduras,2015,2906.0
+Honduras,2016,2886.0
+Honduras,2017,2798.0
+Honduras,2018,2838.0
+Hong Kong,1980,8065.0
+Hong Kong,1981,7729.0
+Hong Kong,1982,7527.0
+Hong Kong,1983,7301.0
+Hong Kong,1984,7843.0
+Hong Kong,1985,7545.0
+Hong Kong,1986,7432.0
+Hong Kong,1987,7269.0
+Hong Kong,1988,7021.0
+Hong Kong,1989,6704.0
+Hong Kong,1990,6510.0
+Hong Kong,1991,6283.0
+Hong Kong,1992,6534.0
+Hong Kong,1993,6537.0
+Hong Kong,1994,6319.0
+Hong Kong,1995,6212.0
+Hong Kong,1996,6501.0
+Hong Kong,1997,7072.0
+Hong Kong,1998,7673.0
+Hong Kong,1999,5605.0
+Hong Kong,2000,6015.0
+Hong Kong,2001,6788.0
+Hong Kong,2002,6277.0
+Hong Kong,2003,5914.0
+Hong Kong,2004,5684.0
+Hong Kong,2005,5660.0
+Hong Kong,2006,5536.0
+Hong Kong,2007,5363.0
+Hong Kong,2008,5544.0
+Hong Kong,2009,5160.0
+Hong Kong,2010,4935.0
+Hong Kong,2011,4739.0
+Hong Kong,2012,4809.0
+Hong Kong,2013,4744.0
+Hong Kong,2014,4759.0
+Hong Kong,2015,4498.0
+Hong Kong,2016,4412.0
+Hong Kong,2017,4306.0
+Hong Kong,2018,4286.0
+Hungary,1980,5412.0
+Hungary,1981,5322.0
+Hungary,1982,5181.0
+Hungary,1983,5028.0
+Hungary,1984,4472.0
+Hungary,1985,4852.0
+Hungary,1986,4522.0
+Hungary,1987,4125.0
+Hungary,1988,4016.0
+Hungary,1989,3769.0
+Hungary,1990,3588.0
+Hungary,1991,3658.0
+Hungary,1992,3960.0
+Hungary,1993,4209.0
+Hungary,1994,4163.0
+Hungary,1995,4339.0
+Hungary,1996,4403.0
+Hungary,1997,4240.0
+Hungary,1998,3999.0
+Hungary,1999,3532.0
+Hungary,2000,3073.0
+Hungary,2001,2923.0
+Hungary,2002,2720.0
+Hungary,2003,2720.0
+Hungary,2004,2251.0
+Hungary,2005,1808.0
+Hungary,2006,1687.0
+Hungary,2007,1540.0
+Hungary,2008,1428.0
+Hungary,2009,1272.0
+Hungary,2010,1528.0
+Hungary,2011,1279.0
+Hungary,2012,1159.0
+Hungary,2013,1040.0
+Hungary,2014,799.0
+Hungary,2015,858.0
+Hungary,2016,737.0
+Hungary,2017,650.0
+Hungary,2018,602.0
+Iceland,1980,25.0
+Iceland,1981,23.0
+Iceland,1982,25.0
+Iceland,1983,24.0
+Iceland,1984,26.0
+Iceland,1985,13.0
+Iceland,1986,13.0
+Iceland,1987,12.0
+Iceland,1988,16.0
+Iceland,1989,18.0
+Iceland,1990,18.0
+Iceland,1991,15.0
+Iceland,1992,16.0
+Iceland,1993,11.0
+Iceland,1994,18.0
+Iceland,1995,12.0
+Iceland,1996,11.0
+Iceland,1997,10.0
+Iceland,1998,17.0
+Iceland,1999,10.0
+Iceland,2000,13.0
+Iceland,2001,12.0
+Iceland,2002,8.0
+Iceland,2003,5.0
+Iceland,2004,11.0
+Iceland,2005,10.0
+Iceland,2006,13.0
+Iceland,2007,12.0
+Iceland,2008,6.0
+Iceland,2009,9.0
+Iceland,2010,22.0
+Iceland,2011,8.0
+Iceland,2012,10.0
+Iceland,2013,11.0
+Iceland,2014,8.0
+Iceland,2015,7.0
+Iceland,2016,6.0
+Iceland,2017,13.0
+Iceland,2018,8.0
+India,1980,705600.0
+India,1981,769540.0
+India,1982,923095.0
+India,1983,1075098.0
+India,1984,1109310.0
+India,1985,1168804.0
+India,1986,1279536.0
+India,1987,1403122.0
+India,1988,1457288.0
+India,1989,1510500.0
+India,1990,1519182.0
+India,1991,1555353.0
+India,1992,1121120.0
+India,1993,1081279.0
+India,1994,1114374.0
+India,1995,1218183.0
+India,1996,1290343.0
+India,1997,1132859.0
+India,1998,1102002.0
+India,1999,1218743.0
+India,2000,1115718.0
+India,2001,1085075.0
+India,2002,1060951.0
+India,2003,1073282.0
+India,2004,1136182.0
+India,2005,1156248.0
+India,2006,1228827.0
+India,2007,1295943.0
+India,2008,1332267.0
+India,2009,1351913.0
+India,2010,1339866.0
+India,2011,1323949.0
+India,2012,1289836.0
+India,2013,1243905.0
+India,2014,1609547.0
+India,2015,1667136.0
+India,2016,1763876.0
+India,2017,1649694.0
+India,2018,1994000.0
+Indonesia,1980,25235.0
+Indonesia,1981,32461.0
+Indonesia,1982,33000.0
+Indonesia,1983,31809.0
+Indonesia,1984,32432.0
+Indonesia,1985,17681.0
+Indonesia,1986,16750.0
+Indonesia,1988,97505.0
+Indonesia,1989,105516.0
+Indonesia,1990,74470.0
+Indonesia,1991,60808.0
+Indonesia,1992,98458.0
+Indonesia,1993,62966.0
+Indonesia,1994,49647.0
+Indonesia,1995,35529.0
+Indonesia,1996,24647.0
+Indonesia,1997,22184.0
+Indonesia,1998,40497.0
+Indonesia,1999,69064.0
+Indonesia,2000,84591.0
+Indonesia,2001,92792.0
+Indonesia,2002,155188.0
+Indonesia,2003,174174.0
+Indonesia,2004,210229.0
+Indonesia,2005,254601.0
+Indonesia,2006,277589.0
+Indonesia,2007,275193.0
+Indonesia,2008,296514.0
+Indonesia,2009,292754.0
+Indonesia,2010,300659.0
+Indonesia,2011,318949.0
+Indonesia,2012,328824.0
+Indonesia,2013,325582.0
+Indonesia,2014,322806.0
+Indonesia,2015,331703.0
+Indonesia,2016,364671.0
+Indonesia,2017,442172.0
+Indonesia,2018,563879.0
+Iran,1980,42717.0
+Iran,1981,11728.0
+Iran,1982,9509.0
+Iran,1983,8589.0
+Iran,1984,10493.0
+Iran,1985,8728.0
+Iran,1986,8032.0
+Iran,1987,10034.0
+Iran,1988,9967.0
+Iran,1989,12005.0
+Iran,1990,9255.0
+Iran,1991,14246.0
+Iran,1992,14121.0
+Iran,1993,20569.0
+Iran,1994,13021.0
+Iran,1995,15936.0
+Iran,1996,14189.0
+Iran,1997,12659.0
+Iran,1998,11794.0
+Iran,1999,12062.0
+Iran,2000,11850.0
+Iran,2001,11783.0
+Iran,2002,11464.0
+Iran,2003,10900.0
+Iran,2004,10171.0
+Iran,2005,9212.0
+Iran,2006,9361.0
+Iran,2007,9316.0
+Iran,2008,9453.0
+Iran,2009,10097.0
+Iran,2010,10362.0
+Iran,2011,10980.0
+Iran,2012,11042.0
+Iran,2013,11052.0
+Iran,2014,10191.0
+Iran,2015,10215.0
+Iran,2016,9252.0
+Iran,2017,9051.0
+Iran,2018,8906.0
+Iraq,1980,11809.0
+Iraq,1981,10614.0
+Iraq,1982,7741.0
+Iraq,1983,6970.0
+Iraq,1984,6807.0
+Iraq,1985,6485.0
+Iraq,1986,6846.0
+Iraq,1987,6517.0
+Iraq,1988,11384.0
+Iraq,1989,14312.0
+Iraq,1990,14735.0
+Iraq,1991,13527.0
+Iraq,1992,14905.0
+Iraq,1993,18553.0
+Iraq,1994,19733.0
+Iraq,1995,9697.0
+Iraq,1996,29196.0
+Iraq,1997,26607.0
+Iraq,1998,29410.0
+Iraq,1999,29897.0
+Iraq,2000,9697.0
+Iraq,2001,10478.0
+Iraq,2002,11898.0
+Iraq,2003,11656.0
+Iraq,2004,10498.0
+Iraq,2005,9454.0
+Iraq,2006,8043.0
+Iraq,2007,7863.0
+Iraq,2008,9099.0
+Iraq,2009,9385.0
+Iraq,2010,9707.0
+Iraq,2011,8837.0
+Iraq,2012,8664.0
+Iraq,2013,8554.0
+Iraq,2014,8268.0
+Iraq,2015,8183.0
+Iraq,2016,7246.0
+Iraq,2017,7644.0
+Iraq,2018,7104.0
+Ireland,1980,1152.0
+Ireland,1981,1018.0
+Ireland,1982,975.0
+Ireland,1983,924.0
+Ireland,1984,837.0
+Ireland,1985,804.0
+Ireland,1986,602.0
+Ireland,1987,581.0
+Ireland,1988,534.0
+Ireland,1989,672.0
+Ireland,1990,624.0
+Ireland,1991,640.0
+Ireland,1992,604.0
+Ireland,1993,598.0
+Ireland,1994,544.0
+Ireland,1995,458.0
+Ireland,1996,434.0
+Ireland,1997,416.0
+Ireland,1998,424.0
+Ireland,1999,455.0
+Ireland,2000,386.0
+Ireland,2001,393.0
+Ireland,2002,375.0
+Ireland,2003,408.0
+Ireland,2004,408.0
+Ireland,2005,423.0
+Ireland,2006,441.0
+Ireland,2007,435.0
+Ireland,2008,430.0
+Ireland,2009,427.0
+Ireland,2010,387.0
+Ireland,2011,388.0
+Ireland,2012,341.0
+Ireland,2013,356.0
+Ireland,2014,297.0
+Ireland,2015,295.0
+Ireland,2016,293.0
+Ireland,2017,301.0
+Ireland,2018,294.0
+Israel,1980,249.0
+Israel,1981,227.0
+Israel,1982,232.0
+Israel,1983,222.0
+Israel,1984,257.0
+Israel,1985,368.0
+Israel,1986,239.0
+Israel,1987,184.0
+Israel,1988,226.0
+Israel,1989,160.0
+Israel,1990,234.0
+Israel,1991,505.0
+Israel,1992,345.0
+Israel,1993,419.0
+Israel,1994,395.0
+Israel,1995,398.0
+Israel,1996,369.0
+Israel,1997,422.0
+Israel,1998,656.0
+Israel,1999,522.0
+Israel,2000,537.0
+Israel,2001,512.0
+Israel,2002,466.0
+Israel,2003,472.0
+Israel,2004,456.0
+Israel,2005,371.0
+Israel,2006,340.0
+Israel,2007,396.0
+Israel,2008,322.0
+Israel,2009,347.0
+Israel,2010,340.0
+Israel,2011,412.0
+Israel,2012,506.0
+Israel,2013,308.0
+Israel,2014,361.0
+Israel,2015,280.0
+Israel,2016,250.0
+Israel,2017,234.0
+Israel,2018,292.0
+Italy,1980,3311.0
+Italy,1981,3182.0
+Italy,1982,3850.0
+Italy,1983,4253.0
+Italy,1984,3472.0
+Italy,1985,4113.0
+Italy,1986,4077.0
+Italy,1987,3278.0
+Italy,1988,3610.0
+Italy,1989,3996.0
+Italy,1990,4246.0
+Italy,1991,3719.0
+Italy,1992,4685.0
+Italy,1993,4734.0
+Italy,1994,5816.0
+Italy,1995,5627.0
+Italy,1996,4155.0
+Italy,1997,4596.0
+Italy,1998,5727.0
+Italy,1999,4429.0
+Italy,2000,3501.0
+Italy,2001,4287.0
+Italy,2002,3925.0
+Italy,2003,4365.0
+Italy,2004,3969.0
+Italy,2005,3844.0
+Italy,2006,4145.0
+Italy,2007,2755.0
+Italy,2008,4126.0
+Italy,2009,4087.0
+Italy,2010,4539.0
+Italy,2011,3421.0
+Italy,2012,3096.0
+Italy,2013,3019.0
+Italy,2015,3476.0
+Italy,2016,3778.0
+Italy,2017,3828.0
+Italy,2018,3777.0
+Jamaica,1980,176.0
+Jamaica,1981,178.0
+Jamaica,1982,153.0
+Jamaica,1983,157.0
+Jamaica,1984,160.0
+Jamaica,1985,130.0
+Jamaica,1986,88.0
+Jamaica,1987,133.0
+Jamaica,1988,65.0
+Jamaica,1989,86.0
+Jamaica,1990,123.0
+Jamaica,1991,121.0
+Jamaica,1992,111.0
+Jamaica,1993,115.0
+Jamaica,1994,109.0
+Jamaica,1995,109.0
+Jamaica,1996,121.0
+Jamaica,1997,118.0
+Jamaica,1998,121.0
+Jamaica,1999,115.0
+Jamaica,2000,127.0
+Jamaica,2001,121.0
+Jamaica,2002,106.0
+Jamaica,2003,120.0
+Jamaica,2004,116.0
+Jamaica,2005,90.0
+Jamaica,2006,95.0
+Jamaica,2007,104.0
+Jamaica,2008,105.0
+Jamaica,2009,139.0
+Jamaica,2010,130.0
+Jamaica,2011,105.0
+Jamaica,2012,91.0
+Jamaica,2013,96.0
+Jamaica,2014,86.0
+Jamaica,2015,103.0
+Jamaica,2016,103.0
+Jamaica,2017,121.0
+Jamaica,2018,69.0
+Japan,1980,70916.0
+Japan,1981,65867.0
+Japan,1982,63940.0
+Japan,1983,62021.0
+Japan,1984,61521.0
+Japan,1985,58567.0
+Japan,1986,56690.0
+Japan,1987,56496.0
+Japan,1988,54357.0
+Japan,1989,53112.0
+Japan,1990,51821.0
+Japan,1991,50612.0
+Japan,1992,48956.0
+Japan,1993,48461.0
+Japan,1994,44425.0
+Japan,1995,43078.0
+Japan,1996,42122.0
+Japan,1997,42190.0
+Japan,1998,44016.0
+Japan,1999,40800.0
+Japan,2000,39384.0
+Japan,2001,35489.0
+Japan,2002,32828.0
+Japan,2003,31638.0
+Japan,2004,29736.0
+Japan,2005,27194.0
+Japan,2006,25304.0
+Japan,2007,24779.0
+Japan,2008,24181.0
+Japan,2009,23631.0
+Japan,2010,22693.0
+Japan,2011,22119.0
+Japan,2012,20857.0
+Japan,2013,20495.0
+Japan,2014,19615.0
+Japan,2015,18280.0
+Japan,2016,17625.0
+Japan,2017,16789.0
+Japan,2018,15590.0
+Jordan,1980,298.0
+Jordan,1981,646.0
+Jordan,1982,860.0
+Jordan,1983,856.0
+Jordan,1984,672.0
+Jordan,1985,769.0
+Jordan,1986,592.0
+Jordan,1987,537.0
+Jordan,1988,553.0
+Jordan,1989,484.0
+Jordan,1990,439.0
+Jordan,1991,390.0
+Jordan,1992,504.0
+Jordan,1993,427.0
+Jordan,1994,443.0
+Jordan,1995,498.0
+Jordan,1996,468.0
+Jordan,1997,397.0
+Jordan,1998,380.0
+Jordan,1999,373.0
+Jordan,2000,306.0
+Jordan,2001,342.0
+Jordan,2002,312.0
+Jordan,2003,320.0
+Jordan,2004,324.0
+Jordan,2005,367.0
+Jordan,2006,376.0
+Jordan,2007,336.0
+Jordan,2008,356.0
+Jordan,2009,371.0
+Jordan,2010,338.0
+Jordan,2011,328.0
+Jordan,2012,331.0
+Jordan,2013,348.0
+Jordan,2014,385.0
+Jordan,2015,424.0
+Jordan,2016,416.0
+Jordan,2017,526.0
+Jordan,2018,396.0
+Kazakhstan,1980,14442.0
+Kazakhstan,1981,13876.0
+Kazakhstan,1982,13808.0
+Kazakhstan,1983,13357.0
+Kazakhstan,1984,12563.0
+Kazakhstan,1985,12423.0
+Kazakhstan,1986,13090.0
+Kazakhstan,1987,13286.0
+Kazakhstan,1988,13501.0
+Kazakhstan,1989,13307.0
+Kazakhstan,1990,10969.0
+Kazakhstan,1991,10821.0
+Kazakhstan,1992,10920.0
+Kazakhstan,1993,10425.0
+Kazakhstan,1994,10519.0
+Kazakhstan,1995,11310.0
+Kazakhstan,1996,13944.0
+Kazakhstan,1997,16109.0
+Kazakhstan,1998,20623.0
+Kazakhstan,1999,24979.0
+Kazakhstan,2000,25843.0
+Kazakhstan,2001,26224.0
+Kazakhstan,2002,27546.0
+Kazakhstan,2003,35145.0
+Kazakhstan,2004,28432.0
+Kazakhstan,2005,28629.0
+Kazakhstan,2006,26619.0
+Kazakhstan,2007,26710.0
+Kazakhstan,2008,23140.0
+Kazakhstan,2009,24905.0
+Kazakhstan,2010,23399.0
+Kazakhstan,2011,25074.0
+Kazakhstan,2012,18006.0
+Kazakhstan,2013,18958.0
+Kazakhstan,2014,15244.0
+Kazakhstan,2015,14006.0
+Kazakhstan,2016,12322.0
+Kazakhstan,2017,12449.0
+Kazakhstan,2018,12832.0
+Kenya,1980,11049.0
+Kenya,1981,10027.0
+Kenya,1983,11966.0
+Kenya,1985,10460.0
+Kenya,1986,10022.0
+Kenya,1987,10515.0
+Kenya,1988,10957.0
+Kenya,1989,12592.0
+Kenya,1990,11788.0
+Kenya,1991,12320.0
+Kenya,1992,14599.0
+Kenya,1993,20451.0
+Kenya,1994,22930.0
+Kenya,1995,28142.0
+Kenya,1996,34980.0
+Kenya,1997,39738.0
+Kenya,1998,48936.0
+Kenya,1999,57266.0
+Kenya,2000,64159.0
+Kenya,2001,73017.0
+Kenya,2002,80183.0
+Kenya,2003,94183.0
+Kenya,2004,100573.0
+Kenya,2005,102680.0
+Kenya,2006,108342.0
+Kenya,2007,106438.0
+Kenya,2008,99941.0
+Kenya,2009,102997.0
+Kenya,2010,99272.0
+Kenya,2011,97320.0
+Kenya,2012,92987.0
+Kenya,2013,89796.0
+Kenya,2014,88025.0
+Kenya,2015,81292.0
+Kenya,2016,76335.0
+Kenya,2017,83599.0
+Kenya,2018,94534.0
+Kiribati,1980,146.0
+Kiribati,1981,187.0
+Kiribati,1982,193.0
+Kiribati,1983,127.0
+Kiribati,1984,111.0
+Kiribati,1985,103.0
+Kiribati,1986,129.0
+Kiribati,1987,110.0
+Kiribati,1988,208.0
+Kiribati,1989,121.0
+Kiribati,1990,68.0
+Kiribati,1991,91.0
+Kiribati,1992,100.0
+Kiribati,1993,99.0
+Kiribati,1994,253.0
+Kiribati,1996,327.0
+Kiribati,1997,464.0
+Kiribati,1998,276.0
+Kiribati,1999,255.0
+Kiribati,2000,252.0
+Kiribati,2001,189.0
+Kiribati,2002,196.0
+Kiribati,2003,284.0
+Kiribati,2004,310.0
+Kiribati,2005,332.0
+Kiribati,2006,378.0
+Kiribati,2007,334.0
+Kiribati,2008,335.0
+Kiribati,2009,278.0
+Kiribati,2010,286.0
+Kiribati,2011,343.0
+Kiribati,2012,346.0
+Kiribati,2013,407.0
+Kiribati,2014,414.0
+Kiribati,2015,496.0
+Kiribati,2016,518.0
+Kiribati,2017,385.0
+Kiribati,2018,323.0
+Kuwait,1980,847.0
+Kuwait,1981,819.0
+Kuwait,1982,880.0
+Kuwait,1983,855.0
+Kuwait,1984,812.0
+Kuwait,1985,717.0
+Kuwait,1986,611.0
+Kuwait,1987,540.0
+Kuwait,1988,480.0
+Kuwait,1989,468.0
+Kuwait,1990,277.0
+Kuwait,1991,330.0
+Kuwait,1992,282.0
+Kuwait,1993,217.0
+Kuwait,1994,237.0
+Kuwait,1995,336.0
+Kuwait,1996,400.0
+Kuwait,1997,528.0
+Kuwait,1998,564.0
+Kuwait,1999,515.0
+Kuwait,2000,513.0
+Kuwait,2001,496.0
+Kuwait,2002,585.0
+Kuwait,2003,566.0
+Kuwait,2004,557.0
+Kuwait,2005,517.0
+Kuwait,2006,644.0
+Kuwait,2007,646.0
+Kuwait,2008,867.0
+Kuwait,2009,933.0
+Kuwait,2010,957.0
+Kuwait,2011,672.0
+Kuwait,2012,737.0
+Kuwait,2013,704.0
+Kuwait,2014,734.0
+Kuwait,2015,748.0
+Kuwait,2016,837.0
+Kuwait,2017,986.0
+Kuwait,2018,820.0
+Kyrgyzstan,1980,1973.0
+Kyrgyzstan,1981,2085.0
+Kyrgyzstan,1982,2051.0
+Kyrgyzstan,1983,1981.0
+Kyrgyzstan,1984,2022.0
+Kyrgyzstan,1985,2094.0
+Kyrgyzstan,1986,2122.0
+Kyrgyzstan,1987,2088.0
+Kyrgyzstan,1988,2159.0
+Kyrgyzstan,1989,2132.0
+Kyrgyzstan,1990,2306.0
+Kyrgyzstan,1991,2515.0
+Kyrgyzstan,1992,2582.0
+Kyrgyzstan,1993,2427.0
+Kyrgyzstan,1994,2726.0
+Kyrgyzstan,1995,3393.0
+Kyrgyzstan,1996,4093.0
+Kyrgyzstan,1997,5189.0
+Kyrgyzstan,1998,5706.0
+Kyrgyzstan,1999,6376.0
+Kyrgyzstan,2000,6205.0
+Kyrgyzstan,2001,6654.0
+Kyrgyzstan,2002,6613.0
+Kyrgyzstan,2003,13199.0
+Kyrgyzstan,2004,6104.0
+Kyrgyzstan,2005,6329.0
+Kyrgyzstan,2006,6174.0
+Kyrgyzstan,2007,6098.0
+Kyrgyzstan,2008,6769.0
+Kyrgyzstan,2009,5931.0
+Kyrgyzstan,2010,5652.0
+Kyrgyzstan,2011,5980.0
+Kyrgyzstan,2012,6195.0
+Kyrgyzstan,2013,7075.0
+Kyrgyzstan,2014,6390.0
+Kyrgyzstan,2015,7027.0
+Kyrgyzstan,2016,7026.0
+Kyrgyzstan,2017,6687.0
+Kyrgyzstan,2018,6338.0
+Laos,1980,7630.0
+Laos,1982,4706.0
+Laos,1983,4700.0
+Laos,1984,6528.0
+Laos,1985,4258.0
+Laos,1986,1514.0
+Laos,1987,3468.0
+Laos,1988,7279.0
+Laos,1989,2952.0
+Laos,1990,1826.0
+Laos,1991,1951.0
+Laos,1992,994.0
+Laos,1993,2093.0
+Laos,1994,1135.0
+Laos,1995,830.0
+Laos,1996,1440.0
+Laos,1997,1923.0
+Laos,1998,2149.0
+Laos,1999,2420.0
+Laos,2000,2227.0
+Laos,2001,2418.0
+Laos,2002,2621.0
+Laos,2003,2748.0
+Laos,2004,3206.0
+Laos,2005,3766.0
+Laos,2006,4031.0
+Laos,2007,3980.0
+Laos,2008,4123.0
+Laos,2009,3900.0
+Laos,2010,4061.0
+Laos,2011,4360.0
+Laos,2012,4118.0
+Laos,2013,4130.0
+Laos,2014,4396.0
+Laos,2015,4534.0
+Laos,2016,4981.0
+Laos,2017,5730.0
+Laos,2018,6548.0
+Latvia,1980,1194.0
+Latvia,1981,1140.0
+Latvia,1982,1077.0
+Latvia,1983,1072.0
+Latvia,1984,1054.0
+Latvia,1985,1223.0
+Latvia,1986,982.0
+Latvia,1987,948.0
+Latvia,1988,938.0
+Latvia,1989,857.0
+Latvia,1990,906.0
+Latvia,1991,943.0
+Latvia,1992,955.0
+Latvia,1993,994.0
+Latvia,1994,1131.0
+Latvia,1995,1541.0
+Latvia,1996,1761.0
+Latvia,1997,2003.0
+Latvia,1998,2182.0
+Latvia,1999,1891.0
+Latvia,2000,1982.0
+Latvia,2001,2000.0
+Latvia,2002,1803.0
+Latvia,2003,1686.0
+Latvia,2004,1579.0
+Latvia,2005,1409.0
+Latvia,2006,1290.0
+Latvia,2007,1227.0
+Latvia,2008,1046.0
+Latvia,2009,948.0
+Latvia,2010,913.0
+Latvia,2011,864.0
+Latvia,2012,959.0
+Latvia,2013,872.0
+Latvia,2014,738.0
+Latvia,2015,697.0
+Latvia,2016,641.0
+Latvia,2017,543.0
+Lebanon,1981,67.0
+Lebanon,1982,75.0
+Lebanon,1983,284.0
+Lebanon,1984,410.0
+Lebanon,1985,1943.0
+Lebanon,1986,2257.0
+Lebanon,1987,2478.0
+Lebanon,1991,884.0
+Lebanon,1992,884.0
+Lebanon,1994,940.0
+Lebanon,1995,983.0
+Lebanon,1996,836.0
+Lebanon,1997,701.0
+Lebanon,1998,690.0
+Lebanon,1999,679.0
+Lebanon,2000,571.0
+Lebanon,2001,516.0
+Lebanon,2002,437.0
+Lebanon,2003,380.0
+Lebanon,2004,393.0
+Lebanon,2005,391.0
+Lebanon,2006,375.0
+Lebanon,2007,475.0
+Lebanon,2008,523.0
+Lebanon,2009,499.0
+Lebanon,2010,513.0
+Lebanon,2011,496.0
+Lebanon,2012,630.0
+Lebanon,2013,689.0
+Lebanon,2014,673.0
+Lebanon,2015,656.0
+Lebanon,2016,646.0
+Lebanon,2017,618.0
+Lebanon,2018,656.0
+Lesotho,1980,4082.0
+Lesotho,1981,3830.0
+Lesotho,1982,4932.0
+Lesotho,1983,3443.0
+Lesotho,1984,2923.0
+Lesotho,1985,2927.0
+Lesotho,1986,21.0
+Lesotho,1987,225.0
+Lesotho,1988,2346.0
+Lesotho,1989,2463.0
+Lesotho,1990,2525.0
+Lesotho,1991,2994.0
+Lesotho,1992,3327.0
+Lesotho,1993,3384.0
+Lesotho,1994,4334.0
+Lesotho,1995,5181.0
+Lesotho,1996,5598.0
+Lesotho,1997,6447.0
+Lesotho,1998,7806.0
+Lesotho,1999,8552.0
+Lesotho,2000,9746.0
+Lesotho,2001,7040.0
+Lesotho,2002,10111.0
+Lesotho,2003,12894.0
+Lesotho,2004,11409.0
+Lesotho,2005,10802.0
+Lesotho,2006,12328.0
+Lesotho,2007,13286.0
+Lesotho,2008,12019.0
+Lesotho,2009,12213.0
+Lesotho,2010,11674.0
+Lesotho,2011,11561.0
+Lesotho,2012,10776.0
+Lesotho,2013,9555.0
+Lesotho,2014,8840.0
+Lesotho,2015,7594.0
+Lesotho,2016,7352.0
+Lesotho,2017,7117.0
+Lesotho,2018,7027.0
+Liberia,1980,774.0
+Liberia,1981,1002.0
+Liberia,1982,835.0
+Liberia,1983,885.0
+Liberia,1985,425.0
+Liberia,1986,232.0
+Liberia,1987,384.0
+Liberia,1988,894.0
+Liberia,1992,1948.0
+Liberia,1993,1766.0
+Liberia,1994,1764.0
+Liberia,1995,1393.0
+Liberia,1996,840.0
+Liberia,1998,1753.0
+Liberia,2000,1500.0
+Liberia,2001,1751.0
+Liberia,2002,3419.0
+Liberia,2003,2511.0
+Liberia,2004,4337.0
+Liberia,2005,3432.0
+Liberia,2006,4447.0
+Liberia,2008,4970.0
+Liberia,2009,5918.0
+Liberia,2010,6597.0
+Liberia,2011,7906.0
+Liberia,2012,8093.0
+Liberia,2013,7511.0
+Liberia,2014,5035.0
+Liberia,2015,5814.0
+Liberia,2016,7105.0
+Liberia,2017,7691.0
+Liberia,2018,7808.0
+Libya,1980,718.0
+Libya,1981,481.0
+Libya,1982,512.0
+Libya,1983,610.0
+Libya,1984,357.0
+Libya,1985,325.0
+Libya,1986,276.0
+Libya,1987,331.0
+Libya,1988,416.0
+Libya,1989,265.0
+Libya,1990,442.0
+Libya,1991,239.0
+Libya,1992,1164.0
+Libya,1995,1440.0
+Libya,1996,1282.0
+Libya,1998,1575.0
+Libya,1999,1615.0
+Libya,2000,1341.0
+Libya,2002,1824.0
+Libya,2003,1917.0
+Libya,2004,1653.0
+Libya,2005,2098.0
+Libya,2006,2022.0
+Libya,2007,2119.0
+Libya,2008,2010.0
+Libya,2009,2096.0
+Libya,2011,1518.0
+Libya,2012,1549.0
+Libya,2013,1344.0
+Libya,2014,1153.0
+Libya,2015,966.0
+Libya,2016,1131.0
+Libya,2017,1363.0
+Libya,2018,1815.0
+Lithuania,1980,1636.0
+Lithuania,1981,1599.0
+Lithuania,1982,1495.0
+Lithuania,1983,1477.0
+Lithuania,1984,1420.0
+Lithuania,1985,1453.0
+Lithuania,1986,1412.0
+Lithuania,1987,1372.0
+Lithuania,1988,1339.0
+Lithuania,1989,1381.0
+Lithuania,1990,1471.0
+Lithuania,1991,1556.0
+Lithuania,1992,1598.0
+Lithuania,1993,1895.0
+Lithuania,1994,2135.0
+Lithuania,1995,2362.0
+Lithuania,1996,2608.0
+Lithuania,1997,2926.0
+Lithuania,1998,3016.0
+Lithuania,1999,2800.0
+Lithuania,2000,2657.0
+Lithuania,2001,2598.0
+Lithuania,2002,2414.0
+Lithuania,2003,2613.0
+Lithuania,2004,2036.0
+Lithuania,2005,2114.0
+Lithuania,2006,2365.0
+Lithuania,2007,2235.0
+Lithuania,2008,2096.0
+Lithuania,2009,1895.0
+Lithuania,2010,1751.0
+Lithuania,2011,1748.0
+Lithuania,2012,1635.0
+Lithuania,2013,1573.0
+Lithuania,2014,1481.0
+Lithuania,2015,1395.0
+Lithuania,2016,1347.0
+Lithuania,2017,1268.0
+Lithuania,2018,1063.0
+Luxembourg,1980,71.0
+Luxembourg,1981,45.0
+Luxembourg,1982,41.0
+Luxembourg,1983,41.0
+Luxembourg,1984,46.0
+Luxembourg,1985,42.0
+Luxembourg,1986,45.0
+Luxembourg,1987,48.0
+Luxembourg,1988,16.0
+Luxembourg,1989,45.0
+Luxembourg,1990,48.0
+Luxembourg,1991,48.0
+Luxembourg,1992,25.0
+Luxembourg,1993,35.0
+Luxembourg,1994,33.0
+Luxembourg,1995,32.0
+Luxembourg,1996,41.0
+Luxembourg,1997,38.0
+Luxembourg,1998,44.0
+Luxembourg,1999,37.0
+Luxembourg,2000,44.0
+Luxembourg,2001,31.0
+Luxembourg,2002,31.0
+Luxembourg,2003,54.0
+Luxembourg,2004,31.0
+Luxembourg,2005,37.0
+Luxembourg,2006,33.0
+Luxembourg,2007,39.0
+Luxembourg,2008,28.0
+Luxembourg,2009,27.0
+Luxembourg,2010,29.0
+Luxembourg,2011,25.0
+Luxembourg,2012,45.0
+Luxembourg,2013,38.0
+Luxembourg,2014,24.0
+Luxembourg,2015,30.0
+Luxembourg,2016,29.0
+Luxembourg,2017,32.0
+Luxembourg,2018,42.0
+Macao,1980,1101.0
+Macao,1981,585.0
+Macao,1982,233.0
+Macao,1983,455.0
+Macao,1984,671.0
+Macao,1985,571.0
+Macao,1986,420.0
+Macao,1987,389.0
+Macao,1988,320.0
+Macao,1989,274.0
+Macao,1990,343.0
+Macao,1991,329.0
+Macao,1992,294.0
+Macao,1993,285.0
+Macao,1995,402.0
+Macao,1996,570.0
+Macao,1997,575.0
+Macao,1998,465.0
+Macao,2000,449.0
+Macao,2001,465.0
+Macao,2002,388.0
+Macao,2003,376.0
+Macao,2004,337.0
+Macao,2005,398.0
+Macao,2006,413.0
+Macao,2007,383.0
+Macao,2008,394.0
+Macao,2009,343.0
+Macao,2010,394.0
+Macao,2011,380.0
+Macao,2012,404.0
+Macao,2013,433.0
+Macao,2014,394.0
+Macao,2015,370.0
+Macao,2016,358.0
+Macao,2017,379.0
+Macao,2018,327.0
+Macedonia,1992,1602.0
+Macedonia,1993,1712.0
+Macedonia,1994,728.0
+Macedonia,1995,786.0
+Macedonia,1996,724.0
+Macedonia,1997,693.0
+Macedonia,1998,620.0
+Macedonia,1999,557.0
+Macedonia,2000,641.0
+Macedonia,2001,648.0
+Macedonia,2002,686.0
+Macedonia,2003,697.0
+Macedonia,2004,644.0
+Macedonia,2005,598.0
+Macedonia,2006,561.0
+Macedonia,2007,526.0
+Macedonia,2008,450.0
+Macedonia,2009,450.0
+Macedonia,2010,384.0
+Macedonia,2011,335.0
+Macedonia,2012,346.0
+Macedonia,2013,318.0
+Macedonia,2014,284.0
+Macedonia,2015,282.0
+Macedonia,2016,263.0
+Macedonia,2017,216.0
+Macedonia,2018,217.0
+Madagascar,1980,9082.0
+Madagascar,1981,7464.0
+Madagascar,1982,3573.0
+Madagascar,1983,3588.0
+Madagascar,1984,8673.0
+Madagascar,1985,3220.0
+Madagascar,1986,3717.0
+Madagascar,1987,4007.0
+Madagascar,1988,4393.0
+Madagascar,1989,5417.0
+Madagascar,1990,6261.0
+Madagascar,1991,6015.0
+Madagascar,1992,8126.0
+Madagascar,1993,9855.0
+Madagascar,1994,10671.0
+Madagascar,1995,21616.0
+Madagascar,1996,12718.0
+Madagascar,1998,14661.0
+Madagascar,2001,16447.0
+Madagascar,2002,17140.0
+Madagascar,2003,19309.0
+Madagascar,2004,20001.0
+Madagascar,2005,18993.0
+Madagascar,2006,21966.0
+Madagascar,2007,21857.0
+Madagascar,2008,22034.0
+Madagascar,2009,22758.0
+Madagascar,2010,24432.0
+Madagascar,2011,26019.0
+Madagascar,2012,25782.0
+Madagascar,2013,26561.0
+Madagascar,2014,28466.0
+Madagascar,2015,29464.0
+Madagascar,2016,29274.0
+Madagascar,2017,31370.0
+Madagascar,2018,33786.0
+Malawi,1980,4758.0
+Malawi,1981,5033.0
+Malawi,1982,4411.0
+Malawi,1983,4707.0
+Malawi,1984,4404.0
+Malawi,1985,5335.0
+Malawi,1986,6260.0
+Malawi,1987,7581.0
+Malawi,1988,8359.0
+Malawi,1989,9431.0
+Malawi,1990,12395.0
+Malawi,1991,14743.0
+Malawi,1992,14237.0
+Malawi,1993,17105.0
+Malawi,1994,19496.0
+Malawi,1995,19155.0
+Malawi,1996,20630.0
+Malawi,1997,20676.0
+Malawi,1998,22674.0
+Malawi,1999,24396.0
+Malawi,2000,23604.0
+Malawi,2001,26094.0
+Malawi,2002,24595.0
+Malawi,2003,28234.0
+Malawi,2004,27030.0
+Malawi,2005,25491.0
+Malawi,2006,25054.0
+Malawi,2007,24461.0
+Malawi,2008,23929.0
+Malawi,2009,22674.0
+Malawi,2010,21092.0
+Malawi,2011,19361.0
+Malawi,2012,20335.0
+Malawi,2013,17779.0
+Malawi,2014,16267.0
+Malawi,2015,15737.0
+Malawi,2016,15516.0
+Malawi,2017,16512.0
+Malawi,2018,15632.0
+Malaysia,1980,11218.0
+Malaysia,1981,10970.0
+Malaysia,1982,11944.0
+Malaysia,1983,11634.0
+Malaysia,1984,10577.0
+Malaysia,1985,10569.0
+Malaysia,1986,10735.0
+Malaysia,1987,11068.0
+Malaysia,1988,10944.0
+Malaysia,1989,10686.0
+Malaysia,1990,11702.0
+Malaysia,1991,11059.0
+Malaysia,1992,11420.0
+Malaysia,1993,12285.0
+Malaysia,1994,11708.0
+Malaysia,1995,11778.0
+Malaysia,1996,12691.0
+Malaysia,1997,13539.0
+Malaysia,1998,14115.0
+Malaysia,1999,14908.0
+Malaysia,2000,15057.0
+Malaysia,2001,14830.0
+Malaysia,2002,14389.0
+Malaysia,2003,15717.0
+Malaysia,2004,14986.0
+Malaysia,2005,15415.0
+Malaysia,2006,16051.0
+Malaysia,2007,16129.0
+Malaysia,2008,17144.0
+Malaysia,2009,17341.0
+Malaysia,2010,18517.0
+Malaysia,2011,19808.0
+Malaysia,2012,21851.0
+Malaysia,2013,23417.0
+Malaysia,2014,24054.0
+Malaysia,2015,23565.0
+Malaysia,2016,25005.0
+Malaysia,2017,25464.0
+Malaysia,2018,25173.0
+Maldives,1980,73.0
+Maldives,1981,112.0
+Maldives,1982,111.0
+Maldives,1983,143.0
+Maldives,1984,123.0
+Maldives,1985,91.0
+Maldives,1986,111.0
+Maldives,1987,115.0
+Maldives,1988,85.0
+Maldives,1989,203.0
+Maldives,1990,152.0
+Maldives,1991,123.0
+Maldives,1992,92.0
+Maldives,1993,175.0
+Maldives,1994,249.0
+Maldives,1995,231.0
+Maldives,1996,212.0
+Maldives,1997,173.0
+Maldives,1998,176.0
+Maldives,1999,153.0
+Maldives,2000,132.0
+Maldives,2001,139.0
+Maldives,2002,125.0
+Maldives,2003,137.0
+Maldives,2004,119.0
+Maldives,2005,122.0
+Maldives,2006,99.0
+Maldives,2007,127.0
+Maldives,2008,120.0
+Maldives,2009,100.0
+Maldives,2010,95.0
+Maldives,2011,87.0
+Maldives,2012,110.0
+Maldives,2013,114.0
+Maldives,2014,126.0
+Maldives,2015,153.0
+Maldives,2016,169.0
+Maldives,2017,136.0
+Maldives,2018,138.0
+Mali,1980,839.0
+Mali,1981,933.0
+Mali,1982,187.0
+Mali,1983,532.0
+Mali,1984,1872.0
+Mali,1985,1621.0
+Mali,1986,1851.0
+Mali,1987,2534.0
+Mali,1988,2578.0
+Mali,1989,1626.0
+Mali,1990,2933.0
+Mali,1991,2631.0
+Mali,1992,3113.0
+Mali,1993,3204.0
+Mali,1994,3075.0
+Mali,1995,3087.0
+Mali,1996,3655.0
+Mali,1997,5022.0
+Mali,1998,4142.0
+Mali,1999,4466.0
+Mali,2000,4216.0
+Mali,2001,4452.0
+Mali,2002,4457.0
+Mali,2003,4496.0
+Mali,2004,4525.0
+Mali,2005,4704.0
+Mali,2006,4989.0
+Mali,2007,5179.0
+Mali,2008,5989.0
+Mali,2009,6611.0
+Mali,2010,5291.0
+Mali,2011,5428.0
+Mali,2012,5446.0
+Mali,2013,5810.0
+Mali,2014,5809.0
+Mali,2015,6732.0
+Mali,2016,6776.0
+Mali,2017,6388.0
+Mali,2018,6889.0
+Malta,1980,24.0
+Malta,1981,26.0
+Malta,1982,13.0
+Malta,1983,24.0
+Malta,1984,15.0
+Malta,1985,11.0
+Malta,1986,14.0
+Malta,1987,14.0
+Malta,1988,12.0
+Malta,1989,16.0
+Malta,1990,13.0
+Malta,1991,26.0
+Malta,1992,30.0
+Malta,1993,26.0
+Malta,1994,25.0
+Malta,1995,11.0
+Malta,1996,28.0
+Malta,1997,11.0
+Malta,1998,16.0
+Malta,1999,22.0
+Malta,2000,16.0
+Malta,2001,16.0
+Malta,2002,24.0
+Malta,2003,7.0
+Malta,2004,18.0
+Malta,2005,22.0
+Malta,2006,30.0
+Malta,2007,38.0
+Malta,2008,48.0
+Malta,2009,42.0
+Malta,2010,29.0
+Malta,2011,30.0
+Malta,2012,42.0
+Malta,2013,50.0
+Malta,2014,45.0
+Malta,2015,32.0
+Malta,2016,50.0
+Malta,2017,42.0
+Malta,2018,55.0
+Marshall Islands,1980,6.0
+Marshall Islands,1981,7.0
+Marshall Islands,1982,12.0
+Marshall Islands,1983,15.0
+Marshall Islands,1984,12.0
+Marshall Islands,1985,15.0
+Marshall Islands,1986,37.0
+Marshall Islands,1987,32.0
+Marshall Islands,1988,11.0
+Marshall Islands,1989,7.0
+Marshall Islands,1991,26.0
+Marshall Islands,1992,52.0
+Marshall Islands,1993,61.0
+Marshall Islands,1996,59.0
+Marshall Islands,1998,49.0
+Marshall Islands,1999,41.0
+Marshall Islands,2000,34.0
+Marshall Islands,2001,56.0
+Marshall Islands,2002,51.0
+Marshall Islands,2003,60.0
+Marshall Islands,2004,117.0
+Marshall Islands,2005,111.0
+Marshall Islands,2006,139.0
+Marshall Islands,2007,158.0
+Marshall Islands,2008,125.0
+Marshall Islands,2009,141.0
+Marshall Islands,2010,193.0
+Marshall Islands,2011,139.0
+Marshall Islands,2012,145.0
+Marshall Islands,2013,149.0
+Marshall Islands,2014,142.0
+Marshall Islands,2015,138.0
+Marshall Islands,2016,179.0
+Marshall Islands,2017,204.0
+Marshall Islands,2018,429.0
+Mauritania,1980,7576.0
+Mauritania,1981,9427.0
+Mauritania,1982,2327.0
+Mauritania,1983,2333.0
+Mauritania,1984,3977.0
+Mauritania,1985,4406.0
+Mauritania,1986,2257.0
+Mauritania,1987,3722.0
+Mauritania,1988,3928.0
+Mauritania,1989,4040.0
+Mauritania,1990,5284.0
+Mauritania,1991,3064.0
+Mauritania,1992,4316.0
+Mauritania,1993,3996.0
+Mauritania,1995,3849.0
+Mauritania,1996,3837.0
+Mauritania,1997,3788.0
+Mauritania,1998,3617.0
+Mauritania,1999,3649.0
+Mauritania,2000,3067.0
+Mauritania,2004,3326.0
+Mauritania,2005,2162.0
+Mauritania,2006,2694.0
+Mauritania,2007,2969.0
+Mauritania,2008,2698.0
+Mauritania,2009,2640.0
+Mauritania,2010,2461.0
+Mauritania,2011,1804.0
+Mauritania,2012,2616.0
+Mauritania,2013,2223.0
+Mauritania,2014,2420.0
+Mauritania,2015,2166.0
+Mauritania,2016,2359.0
+Mauritania,2017,2458.0
+Mauritania,2018,2403.0
+Mauritius,1980,132.0
+Mauritius,1981,157.0
+Mauritius,1982,121.0
+Mauritius,1983,152.0
+Mauritius,1984,118.0
+Mauritius,1985,111.0
+Mauritius,1986,119.0
+Mauritius,1987,117.0
+Mauritius,1988,114.0
+Mauritius,1989,129.0
+Mauritius,1990,119.0
+Mauritius,1991,134.0
+Mauritius,1992,130.0
+Mauritius,1993,159.0
+Mauritius,1994,149.0
+Mauritius,1995,131.0
+Mauritius,1996,116.0
+Mauritius,1997,121.0
+Mauritius,1998,120.0
+Mauritius,1999,154.0
+Mauritius,2000,160.0
+Mauritius,2001,123.0
+Mauritius,2002,139.0
+Mauritius,2003,137.0
+Mauritius,2004,137.0
+Mauritius,2005,125.0
+Mauritius,2006,114.0
+Mauritius,2007,106.0
+Mauritius,2008,107.0
+Mauritius,2009,115.0
+Mauritius,2010,122.0
+Mauritius,2011,114.0
+Mauritius,2012,128.0
+Mauritius,2013,130.0
+Mauritius,2014,126.0
+Mauritius,2015,128.0
+Mauritius,2016,121.0
+Mauritius,2017,118.0
+Mauritius,2018,131.0
+Mexico,1980,31247.0
+Mexico,1981,32572.0
+Mexico,1982,24853.0
+Mexico,1983,22795.0
+Mexico,1984,14531.0
+Mexico,1985,15017.0
+Mexico,1986,13180.0
+Mexico,1987,14631.0
+Mexico,1988,15371.0
+Mexico,1989,15489.0
+Mexico,1990,14437.0
+Mexico,1991,15216.0
+Mexico,1992,14446.0
+Mexico,1993,15145.0
+Mexico,1994,16353.0
+Mexico,1995,11329.0
+Mexico,1996,20722.0
+Mexico,1997,23575.0
+Mexico,1998,21514.0
+Mexico,1999,19802.0
+Mexico,2000,18434.0
+Mexico,2001,18879.0
+Mexico,2002,17790.0
+Mexico,2003,19231.0
+Mexico,2004,15101.0
+Mexico,2005,18524.0
+Mexico,2006,17934.0
+Mexico,2007,18440.0
+Mexico,2008,18810.0
+Mexico,2009,18957.0
+Mexico,2010,20155.0
+Mexico,2011,19857.0
+Mexico,2012,20470.0
+Mexico,2013,20708.0
+Mexico,2014,21196.0
+Mexico,2015,21600.0
+Mexico,2016,22193.0
+Mexico,2017,22757.0
+Mexico,2018,23271.0
+Micronesia (country),1982,67.0
+Micronesia (country),1983,73.0
+Micronesia (country),1984,75.0
+Micronesia (country),1985,66.0
+Micronesia (country),1986,60.0
+Micronesia (country),1987,98.0
+Micronesia (country),1988,77.0
+Micronesia (country),1989,68.0
+Micronesia (country),1990,367.0
+Micronesia (country),1991,350.0
+Micronesia (country),1992,111.0
+Micronesia (country),1993,151.0
+Micronesia (country),1994,173.0
+Micronesia (country),1995,172.0
+Micronesia (country),1996,126.0
+Micronesia (country),1997,107.0
+Micronesia (country),1998,123.0
+Micronesia (country),2000,91.0
+Micronesia (country),2001,104.0
+Micronesia (country),2002,127.0
+Micronesia (country),2003,106.0
+Micronesia (country),2004,118.0
+Micronesia (country),2005,98.0
+Micronesia (country),2006,104.0
+Micronesia (country),2007,140.0
+Micronesia (country),2008,164.0
+Micronesia (country),2009,148.0
+Micronesia (country),2010,164.0
+Micronesia (country),2011,148.0
+Micronesia (country),2012,144.0
+Micronesia (country),2014,188.0
+Micronesia (country),2015,104.0
+Micronesia (country),2016,149.0
+Micronesia (country),2017,139.0
+Micronesia (country),2018,97.0
+Moldova,1980,2781.0
+Moldova,1981,2852.0
+Moldova,1982,3197.0
+Moldova,1983,2858.0
+Moldova,1984,2554.0
+Moldova,1985,2732.0
+Moldova,1986,3022.0
+Moldova,1987,2810.0
+Moldova,1988,2510.0
+Moldova,1989,2281.0
+Moldova,1990,1728.0
+Moldova,1991,1910.0
+Moldova,1992,1835.0
+Moldova,1993,2426.0
+Moldova,1994,2626.0
+Moldova,1995,2925.0
+Moldova,1996,2922.0
+Moldova,1997,2908.0
+Moldova,1998,2625.0
+Moldova,1999,2711.0
+Moldova,2000,2935.0
+Moldova,2001,3608.0
+Moldova,2002,3769.0
+Moldova,2003,8198.0
+Moldova,2004,4806.0
+Moldova,2005,5141.0
+Moldova,2006,4990.0
+Moldova,2007,4857.0
+Moldova,2008,4464.0
+Moldova,2009,4471.0
+Moldova,2010,4135.0
+Moldova,2011,4233.0
+Moldova,2012,4409.0
+Moldova,2013,4485.0
+Moldova,2014,4058.0
+Moldova,2015,3608.0
+Moldova,2016,3571.0
+Moldova,2017,3358.0
+Moldova,2018,3022.0
+Monaco,1980,1.0
+Monaco,1985,1.0
+Monaco,1986,2.0
+Monaco,1987,2.0
+Monaco,1988,1.0
+Monaco,1989,1.0
+Monaco,1990,1.0
+Monaco,1992,1.0
+Monaco,1994,1.0
+Monaco,1995,1.0
+Monaco,1999,3.0
+Monaco,2010,1.0
+Mongolia,1980,1160.0
+Mongolia,1981,1094.0
+Mongolia,1982,1325.0
+Mongolia,1983,1514.0
+Mongolia,1984,1652.0
+Mongolia,1985,2994.0
+Mongolia,1986,2819.0
+Mongolia,1987,2433.0
+Mongolia,1988,2538.0
+Mongolia,1989,2233.0
+Mongolia,1990,1659.0
+Mongolia,1991,1611.0
+Mongolia,1992,1516.0
+Mongolia,1993,1418.0
+Mongolia,1994,1730.0
+Mongolia,1995,2780.0
+Mongolia,1996,4062.0
+Mongolia,1997,3592.0
+Mongolia,1998,2915.0
+Mongolia,1999,3348.0
+Mongolia,2000,3109.0
+Mongolia,2001,3526.0
+Mongolia,2002,3829.0
+Mongolia,2003,3918.0
+Mongolia,2004,4542.0
+Mongolia,2005,4601.0
+Mongolia,2006,5049.0
+Mongolia,2007,4654.0
+Mongolia,2008,4490.0
+Mongolia,2009,4481.0
+Mongolia,2010,4458.0
+Mongolia,2011,4217.0
+Mongolia,2012,4128.0
+Mongolia,2013,4331.0
+Mongolia,2014,4483.0
+Mongolia,2015,4685.0
+Mongolia,2016,4425.0
+Mongolia,2017,4220.0
+Mongolia,2018,3880.0
+Montenegro,2005,156.0
+Montenegro,2006,167.0
+Montenegro,2007,147.0
+Montenegro,2008,131.0
+Montenegro,2009,114.0
+Montenegro,2010,110.0
+Montenegro,2011,110.0
+Montenegro,2012,98.0
+Montenegro,2013,119.0
+Montenegro,2014,113.0
+Montenegro,2015,80.0
+Montenegro,2016,87.0
+Montenegro,2017,75.0
+Montenegro,2018,84.0
+Montserrat,1980,1.0
+Montserrat,1983,1.0
+Montserrat,1984,7.0
+Montserrat,1985,9.0
+Montserrat,1986,5.0
+Montserrat,1987,13.0
+Montserrat,1988,6.0
+Montserrat,1989,5.0
+Montserrat,1990,1.0
+Montserrat,1991,1.0
+Montserrat,1998,1.0
+Montserrat,1999,2.0
+Montserrat,2003,1.0
+Montserrat,2005,1.0
+Montserrat,2007,2.0
+Morocco,1980,24878.0
+Morocco,1981,28637.0
+Morocco,1982,28095.0
+Morocco,1983,26944.0
+Morocco,1984,22279.0
+Morocco,1985,26790.0
+Morocco,1986,27553.0
+Morocco,1987,27159.0
+Morocco,1988,25717.0
+Morocco,1989,26756.0
+Morocco,1990,27658.0
+Morocco,1991,27638.0
+Morocco,1992,25403.0
+Morocco,1993,27626.0
+Morocco,1994,30316.0
+Morocco,1995,29829.0
+Morocco,1996,31771.0
+Morocco,1997,30227.0
+Morocco,1998,29087.0
+Morocco,1999,29854.0
+Morocco,2000,28852.0
+Morocco,2001,28285.0
+Morocco,2002,29804.0
+Morocco,2003,26789.0
+Morocco,2004,25909.0
+Morocco,2005,26269.0
+Morocco,2006,26099.0
+Morocco,2007,25562.0
+Morocco,2008,26838.0
+Morocco,2009,27348.0
+Morocco,2010,28359.0
+Morocco,2011,28640.0
+Morocco,2012,28635.0
+Morocco,2013,29126.0
+Morocco,2014,29992.0
+Morocco,2015,30636.0
+Morocco,2016,31542.0
+Morocco,2017,30897.0
+Morocco,2018,30977.0
+Mozambique,1980,7457.0
+Mozambique,1981,6984.0
+Mozambique,1982,5787.0
+Mozambique,1983,5937.0
+Mozambique,1984,5204.0
+Mozambique,1985,5645.0
+Mozambique,1986,8263.0
+Mozambique,1987,10996.0
+Mozambique,1988,13863.0
+Mozambique,1989,15958.0
+Mozambique,1990,15899.0
+Mozambique,1991,16609.0
+Mozambique,1992,15085.0
+Mozambique,1993,16588.0
+Mozambique,1994,17158.0
+Mozambique,1995,17882.0
+Mozambique,1996,18443.0
+Mozambique,1997,18842.0
+Mozambique,1998,19672.0
+Mozambique,1999,20574.0
+Mozambique,2000,21158.0
+Mozambique,2001,22098.0
+Mozambique,2002,25544.0
+Mozambique,2003,28602.0
+Mozambique,2004,31150.0
+Mozambique,2005,33231.0
+Mozambique,2006,35257.0
+Mozambique,2007,37651.0
+Mozambique,2008,39261.0
+Mozambique,2009,43221.0
+Mozambique,2010,43558.0
+Mozambique,2011,44627.0
+Mozambique,2012,47741.0
+Mozambique,2013,53272.0
+Mozambique,2014,57773.0
+Mozambique,2015,58344.0
+Mozambique,2016,71842.0
+Mozambique,2017,85376.0
+Mozambique,2018,92381.0
+Myanmar,1980,12744.0
+Myanmar,1981,12461.0
+Myanmar,1982,12069.0
+Myanmar,1983,11012.0
+Myanmar,1984,11045.0
+Myanmar,1985,10506.0
+Myanmar,1986,10840.0
+Myanmar,1987,11986.0
+Myanmar,1988,9348.0
+Myanmar,1989,10940.0
+Myanmar,1990,12416.0
+Myanmar,1991,14905.0
+Myanmar,1992,17000.0
+Myanmar,1993,19009.0
+Myanmar,1994,15583.0
+Myanmar,1995,18229.0
+Myanmar,1996,22201.0
+Myanmar,1997,17122.0
+Myanmar,1998,14756.0
+Myanmar,1999,19626.0
+Myanmar,2000,30840.0
+Myanmar,2001,42838.0
+Myanmar,2002,57012.0
+Myanmar,2003,75744.0
+Myanmar,2004,96662.0
+Myanmar,2005,107009.0
+Myanmar,2006,122472.0
+Myanmar,2007,129081.0
+Myanmar,2008,124037.0
+Myanmar,2009,128343.0
+Myanmar,2010,131590.0
+Myanmar,2011,136737.0
+Myanmar,2012,141170.0
+Myanmar,2013,134855.0
+Myanmar,2014,138352.0
+Myanmar,2015,138447.0
+Myanmar,2016,137551.0
+Myanmar,2017,130418.0
+Myanmar,2018,137972.0
+Namibia,1985,4840.0
+Namibia,1986,4427.0
+Namibia,1987,3640.0
+Namibia,1988,2815.0
+Namibia,1989,3703.0
+Namibia,1990,2671.0
+Namibia,1991,2500.0
+Namibia,1992,1756.0
+Namibia,1993,5500.0
+Namibia,1995,1540.0
+Namibia,1996,9628.0
+Namibia,1997,9947.0
+Namibia,1998,11147.0
+Namibia,1999,10035.0
+Namibia,2000,10799.0
+Namibia,2001,13064.0
+Namibia,2002,13282.0
+Namibia,2003,14490.0
+Namibia,2004,15026.0
+Namibia,2005,14920.0
+Namibia,2006,14673.0
+Namibia,2007,13859.0
+Namibia,2008,13440.0
+Namibia,2009,11980.0
+Namibia,2010,11281.0
+Namibia,2011,10806.0
+Namibia,2012,10003.0
+Namibia,2013,9597.0
+Namibia,2014,9114.0
+Namibia,2015,9614.0
+Namibia,2016,8857.0
+Namibia,2017,8575.0
+Namibia,2018,7808.0
+Nauru,1981,2.0
+Nauru,1982,8.0
+Nauru,1986,8.0
+Nauru,1987,6.0
+Nauru,1988,8.0
+Nauru,1990,7.0
+Nauru,1994,4.0
+Nauru,1999,2.0
+Nauru,2000,4.0
+Nauru,2001,3.0
+Nauru,2002,5.0
+Nauru,2003,3.0
+Nauru,2005,11.0
+Nauru,2006,12.0
+Nauru,2007,3.0
+Nauru,2008,5.0
+Nauru,2009,4.0
+Nauru,2010,3.0
+Nauru,2011,5.0
+Nauru,2014,8.0
+Nauru,2015,10.0
+Nauru,2016,10.0
+Nauru,2017,9.0
+Nauru,2018,5.0
+Nepal,1980,1020.0
+Nepal,1981,337.0
+Nepal,1982,1459.0
+Nepal,1983,700.0
+Nepal,1984,190.0
+Nepal,1985,52.0
+Nepal,1986,252.0
+Nepal,1987,1012.0
+Nepal,1988,1603.0
+Nepal,1989,11003.0
+Nepal,1990,10142.0
+Nepal,1991,8983.0
+Nepal,1993,13161.0
+Nepal,1994,15572.0
+Nepal,1995,19804.0
+Nepal,1996,22970.0
+Nepal,1997,24158.0
+Nepal,1998,24135.0
+Nepal,1999,27356.0
+Nepal,2000,29519.0
+Nepal,2001,29519.0
+Nepal,2002,30359.0
+Nepal,2003,33119.0
+Nepal,2004,31979.0
+Nepal,2005,33448.0
+Nepal,2006,32670.0
+Nepal,2007,32940.0
+Nepal,2008,32909.0
+Nepal,2009,34888.0
+Nepal,2010,35114.0
+Nepal,2011,35434.0
+Nepal,2012,35195.0
+Nepal,2013,33834.0
+Nepal,2014,35277.0
+Nepal,2015,33199.0
+Nepal,2016,31371.0
+Nepal,2017,31064.0
+Nepal,2018,31855.0
+Netherlands,1980,1701.0
+Netherlands,1981,1734.0
+Netherlands,1982,1514.0
+Netherlands,1983,1423.0
+Netherlands,1984,1400.0
+Netherlands,1985,1362.0
+Netherlands,1986,1238.0
+Netherlands,1987,1227.0
+Netherlands,1988,1341.0
+Netherlands,1989,1317.0
+Netherlands,1990,1369.0
+Netherlands,1991,1345.0
+Netherlands,1992,1465.0
+Netherlands,1993,1587.0
+Netherlands,1994,1811.0
+Netherlands,1995,1619.0
+Netherlands,1996,1678.0
+Netherlands,1997,1486.0
+Netherlands,1998,1341.0
+Netherlands,1999,1398.0
+Netherlands,2000,1244.0
+Netherlands,2001,1408.0
+Netherlands,2002,1355.0
+Netherlands,2003,1309.0
+Netherlands,2004,1316.0
+Netherlands,2005,1127.0
+Netherlands,2006,1002.0
+Netherlands,2007,930.0
+Netherlands,2008,964.0
+Netherlands,2009,1125.0
+Netherlands,2010,1027.0
+Netherlands,2011,970.0
+Netherlands,2012,920.0
+Netherlands,2013,832.0
+Netherlands,2014,814.0
+Netherlands,2015,850.0
+Netherlands,2016,877.0
+Netherlands,2017,776.0
+Netherlands,2018,791.0
+Netherlands Antilles,1996,5.0
+Netherlands Antilles,1997,14.0
+Netherlands Antilles,1998,7.0
+Netherlands Antilles,1999,4.0
+Netherlands Antilles,2000,5.0
+Netherlands Antilles,2001,9.0
+Netherlands Antilles,2002,15.0
+Netherlands Antilles,2003,9.0
+Netherlands Antilles,2004,11.0
+Netherlands Antilles,2006,5.0
+New Caledonia,1980,108.0
+New Caledonia,1981,128.0
+New Caledonia,1982,120.0
+New Caledonia,1983,171.0
+New Caledonia,1984,144.0
+New Caledonia,1985,104.0
+New Caledonia,1986,98.0
+New Caledonia,1987,74.0
+New Caledonia,1988,111.0
+New Caledonia,1989,128.0
+New Caledonia,1990,143.0
+New Caledonia,1991,140.0
+New Caledonia,1992,140.0
+New Caledonia,1993,104.0
+New Caledonia,1994,97.0
+New Caledonia,1995,87.0
+New Caledonia,1996,104.0
+New Caledonia,1997,88.0
+New Caledonia,1998,90.0
+New Caledonia,1999,78.0
+New Caledonia,2000,94.0
+New Caledonia,2001,61.0
+New Caledonia,2002,65.0
+New Caledonia,2003,38.0
+New Caledonia,2004,61.0
+New Caledonia,2005,47.0
+New Caledonia,2006,50.0
+New Caledonia,2007,47.0
+New Caledonia,2008,50.0
+New Caledonia,2009,54.0
+New Caledonia,2010,49.0
+New Caledonia,2011,52.0
+New Caledonia,2012,38.0
+New Caledonia,2014,29.0
+New Caledonia,2015,56.0
+New Caledonia,2016,38.0
+New Caledonia,2017,34.0
+New Caledonia,2018,37.0
+New Zealand,1980,474.0
+New Zealand,1981,448.0
+New Zealand,1982,437.0
+New Zealand,1983,415.0
+New Zealand,1984,404.0
+New Zealand,1985,359.0
+New Zealand,1986,320.0
+New Zealand,1987,296.0
+New Zealand,1988,295.0
+New Zealand,1989,303.0
+New Zealand,1990,348.0
+New Zealand,1991,335.0
+New Zealand,1992,317.0
+New Zealand,1993,274.0
+New Zealand,1994,352.0
+New Zealand,1995,391.0
+New Zealand,1996,352.0
+New Zealand,1997,321.0
+New Zealand,1998,365.0
+New Zealand,1999,447.0
+New Zealand,2000,344.0
+New Zealand,2001,377.0
+New Zealand,2002,329.0
+New Zealand,2003,424.0
+New Zealand,2004,371.0
+New Zealand,2005,332.0
+New Zealand,2006,344.0
+New Zealand,2007,274.0
+New Zealand,2008,292.0
+New Zealand,2009,298.0
+New Zealand,2010,301.0
+New Zealand,2011,305.0
+New Zealand,2012,293.0
+New Zealand,2013,272.0
+New Zealand,2014,297.0
+New Zealand,2015,292.0
+New Zealand,2016,295.0
+New Zealand,2017,302.0
+New Zealand,2018,302.0
+Nicaragua,1980,1300.0
+Nicaragua,1981,3723.0
+Nicaragua,1982,3082.0
+Nicaragua,1983,2773.0
+Nicaragua,1984,2705.0
+Nicaragua,1985,2604.0
+Nicaragua,1986,2617.0
+Nicaragua,1987,2983.0
+Nicaragua,1988,2737.0
+Nicaragua,1989,3106.0
+Nicaragua,1990,2944.0
+Nicaragua,1991,2797.0
+Nicaragua,1992,2885.0
+Nicaragua,1993,2798.0
+Nicaragua,1994,2750.0
+Nicaragua,1995,2842.0
+Nicaragua,1996,3003.0
+Nicaragua,1997,2806.0
+Nicaragua,1998,2604.0
+Nicaragua,1999,2558.0
+Nicaragua,2000,2402.0
+Nicaragua,2001,2447.0
+Nicaragua,2002,2092.0
+Nicaragua,2003,2283.0
+Nicaragua,2004,2220.0
+Nicaragua,2005,1907.0
+Nicaragua,2006,1997.0
+Nicaragua,2007,2303.0
+Nicaragua,2008,2336.0
+Nicaragua,2009,2283.0
+Nicaragua,2010,2448.0
+Nicaragua,2011,2693.0
+Nicaragua,2012,2790.0
+Nicaragua,2013,2742.0
+Nicaragua,2014,2632.0
+Nicaragua,2015,2465.0
+Nicaragua,2016,2339.0
+Nicaragua,2017,2255.0
+Nicaragua,2018,2109.0
+Niger,1980,717.0
+Niger,1981,2871.0
+Niger,1982,754.0
+Niger,1983,673.0
+Niger,1984,665.0
+Niger,1985,698.0
+Niger,1986,570.0
+Niger,1987,556.0
+Niger,1988,631.0
+Niger,1989,608.0
+Niger,1990,5200.0
+Niger,1993,626.0
+Niger,1994,3784.0
+Niger,1995,1980.0
+Niger,1997,4021.0
+Niger,1998,5046.0
+Niger,1999,3900.0
+Niger,2000,4701.0
+Niger,2001,5115.0
+Niger,2002,5185.0
+Niger,2003,7078.0
+Niger,2004,6822.0
+Niger,2005,7873.0
+Niger,2006,8474.0
+Niger,2007,9276.0
+Niger,2008,9209.0
+Niger,2009,10021.0
+Niger,2010,10130.0
+Niger,2011,10510.0
+Niger,2012,10989.0
+Niger,2013,11251.0
+Niger,2014,10851.0
+Niger,2015,10383.0
+Niger,2016,9921.0
+Niger,2017,10418.0
+Niger,2018,10639.0
+Nigeria,1980,9877.0
+Nigeria,1981,10838.0
+Nigeria,1982,10949.0
+Nigeria,1983,10212.0
+Nigeria,1984,11439.0
+Nigeria,1985,14937.0
+Nigeria,1986,14071.0
+Nigeria,1987,19723.0
+Nigeria,1988,25700.0
+Nigeria,1989,13342.0
+Nigeria,1990,20122.0
+Nigeria,1991,19626.0
+Nigeria,1992,14802.0
+Nigeria,1993,11601.0
+Nigeria,1994,8449.0
+Nigeria,1995,13423.0
+Nigeria,1996,15020.0
+Nigeria,1997,16660.0
+Nigeria,1998,20249.0
+Nigeria,1999,24157.0
+Nigeria,2000,25821.0
+Nigeria,2001,45842.0
+Nigeria,2002,38628.0
+Nigeria,2003,44445.0
+Nigeria,2004,57553.0
+Nigeria,2005,63990.0
+Nigeria,2006,70734.0
+Nigeria,2007,82417.0
+Nigeria,2008,85674.0
+Nigeria,2009,88589.0
+Nigeria,2010,84121.0
+Nigeria,2011,86778.0
+Nigeria,2012,92818.0
+Nigeria,2013,94825.0
+Nigeria,2014,86464.0
+Nigeria,2015,87211.0
+Nigeria,2016,97279.0
+Nigeria,2017,102387.0
+Nigeria,2018,103921.0
+Niue,1980,1.0
+Niue,1982,2.0
+Niue,1983,3.0
+Niue,1984,1.0
+Niue,1986,5.0
+Niue,1988,3.0
+Niue,1992,2.0
+Niue,1993,1.0
+Niue,1994,2.0
+Niue,1996,2.0
+Niue,1999,1.0
+Niue,2002,4.0
+Niue,2011,1.0
+Niue,2018,1.0
+North Korea,1997,11050.0
+North Korea,1998,1152.0
+North Korea,1999,12287.0
+North Korea,2000,34131.0
+North Korea,2001,29284.0
+North Korea,2002,40159.0
+North Korea,2003,49342.0
+North Korea,2004,44602.0
+North Korea,2005,42722.0
+North Korea,2006,44558.0
+North Korea,2007,58802.0
+North Korea,2008,72541.0
+North Korea,2009,76336.0
+North Korea,2010,84648.0
+North Korea,2011,91433.0
+North Korea,2012,91885.0
+North Korea,2013,97665.0
+North Korea,2014,103045.0
+North Korea,2015,112840.0
+North Korea,2016,112606.0
+North Korea,2017,100553.0
+North Korea,2018,89939.0
+Northern Mariana Islands,1981,26.0
+Northern Mariana Islands,1982,75.0
+Northern Mariana Islands,1983,74.0
+Northern Mariana Islands,1984,58.0
+Northern Mariana Islands,1985,64.0
+Northern Mariana Islands,1986,16.0
+Northern Mariana Islands,1987,56.0
+Northern Mariana Islands,1988,27.0
+Northern Mariana Islands,1989,28.0
+Northern Mariana Islands,1990,28.0
+Northern Mariana Islands,1992,67.0
+Northern Mariana Islands,1994,46.0
+Northern Mariana Islands,1995,48.0
+Northern Mariana Islands,1996,51.0
+Northern Mariana Islands,1997,93.0
+Northern Mariana Islands,1998,97.0
+Northern Mariana Islands,1999,66.0
+Northern Mariana Islands,2000,75.0
+Northern Mariana Islands,2001,58.0
+Northern Mariana Islands,2002,53.0
+Northern Mariana Islands,2003,45.0
+Northern Mariana Islands,2004,53.0
+Northern Mariana Islands,2005,57.0
+Northern Mariana Islands,2006,51.0
+Northern Mariana Islands,2007,44.0
+Northern Mariana Islands,2008,28.0
+Northern Mariana Islands,2009,38.0
+Northern Mariana Islands,2010,32.0
+Northern Mariana Islands,2011,33.0
+Northern Mariana Islands,2012,32.0
+Northern Mariana Islands,2013,33.0
+Northern Mariana Islands,2014,26.0
+Northern Mariana Islands,2015,28.0
+Northern Mariana Islands,2016,28.0
+Northern Mariana Islands,2017,41.0
+Northern Mariana Islands,2018,47.0
+Norway,1980,499.0
+Norway,1981,461.0
+Norway,1982,448.0
+Norway,1983,396.0
+Norway,1984,373.0
+Norway,1985,374.0
+Norway,1986,343.0
+Norway,1987,307.0
+Norway,1988,294.0
+Norway,1989,255.0
+Norway,1990,285.0
+Norway,1991,290.0
+Norway,1992,288.0
+Norway,1993,256.0
+Norway,1994,242.0
+Norway,1995,236.0
+Norway,1996,217.0
+Norway,1997,205.0
+Norway,1998,244.0
+Norway,1999,213.0
+Norway,2000,221.0
+Norway,2001,276.0
+Norway,2002,243.0
+Norway,2003,333.0
+Norway,2004,284.0
+Norway,2005,276.0
+Norway,2006,277.0
+Norway,2007,283.0
+Norway,2008,297.0
+Norway,2009,328.0
+Norway,2010,295.0
+Norway,2011,320.0
+Norway,2012,343.0
+Norway,2013,362.0
+Norway,2014,303.0
+Norway,2015,286.0
+Norway,2016,278.0
+Norway,2017,237.0
+Norway,2018,189.0
+Oman,1980,1872.0
+Oman,1981,928.0
+Oman,1982,897.0
+Oman,1983,802.0
+Oman,1984,843.0
+Oman,1985,861.0
+Oman,1986,1265.0
+Oman,1987,616.0
+Oman,1988,477.0
+Oman,1989,478.0
+Oman,1990,482.0
+Oman,1991,442.0
+Oman,1992,367.0
+Oman,1993,281.0
+Oman,1994,304.0
+Oman,1995,276.0
+Oman,1996,300.0
+Oman,1997,298.0
+Oman,1998,287.0
+Oman,1999,249.0
+Oman,2000,321.0
+Oman,2001,292.0
+Oman,2002,290.0
+Oman,2003,255.0
+Oman,2004,292.0
+Oman,2005,261.0
+Oman,2006,339.0
+Oman,2007,328.0
+Oman,2008,350.0
+Oman,2009,332.0
+Oman,2010,308.0
+Oman,2011,337.0
+Oman,2012,382.0
+Oman,2013,330.0
+Oman,2014,358.0
+Oman,2015,328.0
+Oman,2016,345.0
+Oman,2017,270.0
+Oman,2018,246.0
+Pakistan,1980,316340.0
+Pakistan,1981,324576.0
+Pakistan,1982,326492.0
+Pakistan,1983,117739.0
+Pakistan,1984,91572.0
+Pakistan,1985,111419.0
+Pakistan,1986,149004.0
+Pakistan,1987,179480.0
+Pakistan,1988,194323.0
+Pakistan,1989,170562.0
+Pakistan,1990,156759.0
+Pakistan,1991,194323.0
+Pakistan,1993,73175.0
+Pakistan,1995,13142.0
+Pakistan,1996,4307.0
+Pakistan,1998,89599.0
+Pakistan,1999,20936.0
+Pakistan,2000,11050.0
+Pakistan,2001,20707.0
+Pakistan,2002,48344.0
+Pakistan,2003,69632.0
+Pakistan,2004,94327.0
+Pakistan,2005,142017.0
+Pakistan,2006,177376.0
+Pakistan,2007,230468.0
+Pakistan,2008,245635.0
+Pakistan,2009,264248.0
+Pakistan,2010,264235.0
+Pakistan,2011,264934.0
+Pakistan,2012,267475.0
+Pakistan,2013,288910.0
+Pakistan,2014,308417.0
+Pakistan,2015,323856.0
+Pakistan,2016,356390.0
+Pakistan,2017,359224.0
+Pakistan,2018,360472.0
+Palau,1980,17.0
+Palau,1981,10.0
+Palau,1982,17.0
+Palau,1983,14.0
+Palau,1984,20.0
+Palau,1985,26.0
+Palau,1986,13.0
+Palau,1987,38.0
+Palau,1988,17.0
+Palau,1989,3.0
+Palau,1991,6.0
+Palau,1992,4.0
+Palau,1993,25.0
+Palau,1994,41.0
+Palau,1995,19.0
+Palau,1996,5.0
+Palau,1997,15.0
+Palau,1999,32.0
+Palau,2002,11.0
+Palau,2003,9.0
+Palau,2004,5.0
+Palau,2005,10.0
+Palau,2006,12.0
+Palau,2007,11.0
+Palau,2009,19.0
+Palau,2010,19.0
+Palau,2011,12.0
+Palau,2012,4.0
+Palau,2013,8.0
+Palau,2014,14.0
+Palau,2015,14.0
+Palau,2016,23.0
+Palau,2017,20.0
+Palau,2018,17.0
+Palestine,1980,191.0
+Palestine,1981,139.0
+Palestine,1982,136.0
+Palestine,1983,136.0
+Palestine,1984,123.0
+Palestine,1985,113.0
+Palestine,1986,63.0
+Palestine,1987,82.0
+Palestine,1988,85.0
+Palestine,1989,145.0
+Palestine,1990,64.0
+Palestine,1991,89.0
+Palestine,1992,97.0
+Palestine,1995,77.0
+Palestine,1996,40.0
+Palestine,1998,18.0
+Palestine,2000,82.0
+Palestine,2001,67.0
+Palestine,2003,36.0
+Palestine,2004,23.0
+Palestine,2005,28.0
+Palestine,2006,42.0
+Palestine,2007,33.0
+Palestine,2008,40.0
+Palestine,2009,35.0
+Palestine,2010,31.0
+Palestine,2011,32.0
+Palestine,2012,32.0
+Palestine,2014,43.0
+Palestine,2015,41.0
+Palestine,2016,36.0
+Palestine,2017,29.0
+Palestine,2018,30.0
+Panama,1980,643.0
+Panama,1981,580.0
+Panama,1982,580.0
+Panama,1983,429.0
+Panama,1984,413.0
+Panama,1985,614.0
+Panama,1986,709.0
+Panama,1987,765.0
+Panama,1988,770.0
+Panama,1989,672.0
+Panama,1990,846.0
+Panama,1991,863.0
+Panama,1992,750.0
+Panama,1993,1146.0
+Panama,1994,827.0
+Panama,1995,1300.0
+Panama,1996,1314.0
+Panama,1997,1473.0
+Panama,1998,1422.0
+Panama,1999,1387.0
+Panama,2000,1169.0
+Panama,2001,1718.0
+Panama,2002,1577.0
+Panama,2003,1620.0
+Panama,2004,1701.0
+Panama,2005,1637.0
+Panama,2006,1636.0
+Panama,2007,1596.0
+Panama,2008,1635.0
+Panama,2009,1535.0
+Panama,2010,1541.0
+Panama,2011,1632.0
+Panama,2012,1520.0
+Panama,2013,1449.0
+Panama,2014,1457.0
+Panama,2015,1646.0
+Panama,2016,1810.0
+Panama,2017,1874.0
+Panama,2018,1723.0
+Papua New Guinea,1980,2525.0
+Papua New Guinea,1981,2508.0
+Papua New Guinea,1982,2742.0
+Papua New Guinea,1983,2955.0
+Papua New Guinea,1984,3505.0
+Papua New Guinea,1985,3453.0
+Papua New Guinea,1986,2877.0
+Papua New Guinea,1987,2251.0
+Papua New Guinea,1988,4261.0
+Papua New Guinea,1989,3396.0
+Papua New Guinea,1990,2497.0
+Papua New Guinea,1991,3401.0
+Papua New Guinea,1992,2540.0
+Papua New Guinea,1993,7451.0
+Papua New Guinea,1994,5335.0
+Papua New Guinea,1995,8041.0
+Papua New Guinea,1996,3195.0
+Papua New Guinea,1997,7977.0
+Papua New Guinea,1998,11291.0
+Papua New Guinea,1999,13003.0
+Papua New Guinea,2000,10520.0
+Papua New Guinea,2001,12658.0
+Papua New Guinea,2002,11197.0
+Papua New Guinea,2003,12798.0
+Papua New Guinea,2004,12743.0
+Papua New Guinea,2005,12564.0
+Papua New Guinea,2006,12620.0
+Papua New Guinea,2007,15002.0
+Papua New Guinea,2008,13984.0
+Papua New Guinea,2009,12306.0
+Papua New Guinea,2010,14531.0
+Papua New Guinea,2011,14893.0
+Papua New Guinea,2012,20557.0
+Papua New Guinea,2013,22657.0
+Papua New Guinea,2014,26170.0
+Papua New Guinea,2015,26347.0
+Papua New Guinea,2016,27576.0
+Papua New Guinea,2017,26294.0
+Papua New Guinea,2018,27887.0
+Paraguay,1980,1354.0
+Paraguay,1981,1388.0
+Paraguay,1982,1415.0
+Paraguay,1983,1800.0
+Paraguay,1984,1718.0
+Paraguay,1985,1931.0
+Paraguay,1986,1628.0
+Paraguay,1987,1502.0
+Paraguay,1988,1438.0
+Paraguay,1989,2270.0
+Paraguay,1990,2167.0
+Paraguay,1991,2283.0
+Paraguay,1992,1927.0
+Paraguay,1993,2037.0
+Paraguay,1994,1850.0
+Paraguay,1995,1745.0
+Paraguay,1996,2072.0
+Paraguay,1997,1946.0
+Paraguay,1998,1831.0
+Paraguay,1999,2115.0
+Paraguay,2000,1950.0
+Paraguay,2001,2073.0
+Paraguay,2002,2107.0
+Paraguay,2003,2294.0
+Paraguay,2004,2331.0
+Paraguay,2005,2163.0
+Paraguay,2006,2450.0
+Paraguay,2007,2268.0
+Paraguay,2008,2230.0
+Paraguay,2009,2351.0
+Paraguay,2010,2286.0
+Paraguay,2011,2366.0
+Paraguay,2012,2421.0
+Paraguay,2013,2260.0
+Paraguay,2014,2248.0
+Paraguay,2015,2353.0
+Paraguay,2016,2438.0
+Paraguay,2017,2579.0
+Paraguay,2018,2589.0
+Peru,1980,16011.0
+Peru,1981,21925.0
+Peru,1982,21579.0
+Peru,1983,22753.0
+Peru,1984,22792.0
+Peru,1985,24438.0
+Peru,1986,24702.0
+Peru,1987,30571.0
+Peru,1988,36908.0
+Peru,1989,35687.0
+Peru,1990,37905.0
+Peru,1991,40580.0
+Peru,1992,52552.0
+Peru,1993,51675.0
+Peru,1994,48601.0
+Peru,1995,45310.0
+Peru,1996,41739.0
+Peru,1997,42062.0
+Peru,1998,43723.0
+Peru,1999,40345.0
+Peru,2000,38661.0
+Peru,2001,37197.0
+Peru,2002,36092.0
+Peru,2003,32064.0
+Peru,2004,33414.0
+Peru,2005,33747.0
+Peru,2006,34311.0
+Peru,2007,32407.0
+Peru,2008,32193.0
+Peru,2009,31844.0
+Peru,2010,31073.0
+Peru,2011,31241.0
+Peru,2012,29760.0
+Peru,2013,29731.0
+Peru,2014,30008.0
+Peru,2015,29833.0
+Peru,2016,29733.0
+Peru,2017,29840.0
+Peru,2018,31421.0
+Philippines,1980,112307.0
+Philippines,1981,116821.0
+Philippines,1982,104715.0
+Philippines,1983,106300.0
+Philippines,1984,151863.0
+Philippines,1985,151028.0
+Philippines,1986,153129.0
+Philippines,1987,163740.0
+Philippines,1988,183113.0
+Philippines,1989,217272.0
+Philippines,1990,317008.0
+Philippines,1991,207371.0
+Philippines,1992,236172.0
+Philippines,1993,178134.0
+Philippines,1994,180044.0
+Philippines,1995,119186.0
+Philippines,1996,165453.0
+Philippines,1997,195767.0
+Philippines,1998,162360.0
+Philippines,1999,145807.0
+Philippines,2000,119914.0
+Philippines,2001,107133.0
+Philippines,2002,118408.0
+Philippines,2003,132759.0
+Philippines,2004,130530.0
+Philippines,2005,137100.0
+Philippines,2006,147305.0
+Philippines,2007,140588.0
+Philippines,2008,139603.0
+Philippines,2009,146565.0
+Philippines,2010,166323.0
+Philippines,2011,195560.0
+Philippines,2012,216627.0
+Philippines,2013,229918.0
+Philippines,2014,243379.0
+Philippines,2015,276672.0
+Philippines,2016,332941.0
+Philippines,2017,317266.0
+Philippines,2018,371668.0
+Poland,1980,25807.0
+Poland,1981,24087.0
+Poland,1982,23685.0
+Poland,1983,23411.0
+Poland,1984,22527.0
+Poland,1985,21650.0
+Poland,1986,20603.0
+Poland,1987,19757.0
+Poland,1988,18537.0
+Poland,1989,16185.0
+Poland,1990,16136.0
+Poland,1991,16496.0
+Poland,1992,16551.0
+Poland,1993,16828.0
+Poland,1994,16653.0
+Poland,1995,15958.0
+Poland,1996,15358.0
+Poland,1997,13967.0
+Poland,1998,13302.0
+Poland,1999,12168.0
+Poland,2000,10931.0
+Poland,2001,10153.0
+Poland,2002,10069.0
+Poland,2003,10124.0
+Poland,2004,8698.0
+Poland,2005,8203.0
+Poland,2006,8017.0
+Poland,2007,8019.0
+Poland,2008,7421.0
+Poland,2009,7668.0
+Poland,2010,7002.0
+Poland,2011,7946.0
+Poland,2012,7054.0
+Poland,2013,7043.0
+Poland,2014,6539.0
+Poland,2015,6237.0
+Poland,2016,6143.0
+Poland,2017,5535.0
+Poland,2018,5196.0
+Portugal,1980,6873.0
+Portugal,1981,7249.0
+Portugal,1982,7309.0
+Portugal,1983,7052.0
+Portugal,1984,6908.0
+Portugal,1985,6889.0
+Portugal,1986,6624.0
+Portugal,1987,7099.0
+Portugal,1988,6363.0
+Portugal,1989,6664.0
+Portugal,1990,6214.0
+Portugal,1991,5980.0
+Portugal,1992,5927.0
+Portugal,1993,5447.0
+Portugal,1994,5619.0
+Portugal,1995,5577.0
+Portugal,1996,5248.0
+Portugal,1997,5110.0
+Portugal,1998,5260.0
+Portugal,1999,4599.0
+Portugal,2000,4227.0
+Portugal,2001,4320.0
+Portugal,2002,4381.0
+Portugal,2003,3996.0
+Portugal,2004,3614.0
+Portugal,2005,3308.0
+Portugal,2006,3224.0
+Portugal,2007,2956.0
+Portugal,2008,2817.0
+Portugal,2009,2714.0
+Portugal,2010,2602.0
+Portugal,2011,2496.0
+Portugal,2012,2490.0
+Portugal,2013,2338.0
+Portugal,2014,2169.0
+Portugal,2015,2087.0
+Portugal,2016,1794.0
+Portugal,2017,1760.0
+Portugal,2018,2111.0
+Puerto Rico,1980,686.0
+Puerto Rico,1981,521.0
+Puerto Rico,1982,473.0
+Puerto Rico,1983,452.0
+Puerto Rico,1984,418.0
+Puerto Rico,1985,338.0
+Puerto Rico,1986,363.0
+Puerto Rico,1987,303.0
+Puerto Rico,1988,275.0
+Puerto Rico,1989,314.0
+Puerto Rico,1990,159.0
+Puerto Rico,1991,241.0
+Puerto Rico,1993,256.0
+Puerto Rico,1994,274.0
+Puerto Rico,1995,262.0
+Puerto Rico,1996,222.0
+Puerto Rico,1997,257.0
+Puerto Rico,1998,201.0
+Puerto Rico,1999,200.0
+Puerto Rico,2000,174.0
+Puerto Rico,2001,121.0
+Puerto Rico,2002,129.0
+Puerto Rico,2003,115.0
+Puerto Rico,2004,123.0
+Puerto Rico,2005,113.0
+Puerto Rico,2006,112.0
+Puerto Rico,2007,98.0
+Puerto Rico,2008,95.0
+Puerto Rico,2009,63.0
+Puerto Rico,2010,80.0
+Puerto Rico,2011,50.0
+Puerto Rico,2012,71.0
+Puerto Rico,2013,49.0
+Puerto Rico,2014,44.0
+Puerto Rico,2015,52.0
+Puerto Rico,2016,65.0
+Puerto Rico,2017,39.0
+Puerto Rico,2018,25.0
+Qatar,1980,257.0
+Qatar,1981,213.0
+Qatar,1982,172.0
+Qatar,1983,206.0
+Qatar,1984,203.0
+Qatar,1985,250.0
+Qatar,1986,220.0
+Qatar,1987,248.0
+Qatar,1988,223.0
+Qatar,1989,191.0
+Qatar,1990,184.0
+Qatar,1991,195.0
+Qatar,1993,200.0
+Qatar,1995,304.0
+Qatar,1996,257.0
+Qatar,1997,212.0
+Qatar,1998,253.0
+Qatar,1999,259.0
+Qatar,2000,279.0
+Qatar,2001,284.0
+Qatar,2002,278.0
+Qatar,2003,276.0
+Qatar,2004,272.0
+Qatar,2005,325.0
+Qatar,2006,339.0
+Qatar,2007,399.0
+Qatar,2008,567.0
+Qatar,2009,619.0
+Qatar,2010,580.0
+Qatar,2011,553.0
+Qatar,2012,728.0
+Qatar,2014,465.0
+Qatar,2015,529.0
+Qatar,2016,504.0
+Qatar,2017,601.0
+Qatar,2018,750.0
+Romania,1980,13553.0
+Romania,1981,13602.0
+Romania,1982,13588.0
+Romania,1983,13570.0
+Romania,1984,12952.0
+Romania,1985,12677.0
+Romania,1986,12860.0
+Romania,1987,13361.0
+Romania,1988,14137.0
+Romania,1989,14676.0
+Romania,1990,16256.0
+Romania,1991,15482.0
+Romania,1992,18097.0
+Romania,1993,20349.0
+Romania,1994,21422.0
+Romania,1995,23271.0
+Romania,1996,24189.0
+Romania,1997,23903.0
+Romania,1998,25758.0
+Romania,1999,26107.0
+Romania,2000,27470.0
+Romania,2001,28580.0
+Romania,2002,29752.0
+Romania,2003,29673.0
+Romania,2004,28570.0
+Romania,2005,26106.0
+Romania,2006,24295.0
+Romania,2007,22590.0
+Romania,2008,21724.0
+Romania,2009,20643.0
+Romania,2010,18590.0
+Romania,2011,17045.0
+Romania,2012,16107.0
+Romania,2013,15523.0
+Romania,2014,14861.0
+Romania,2015,14225.0
+Romania,2016,12790.0
+Romania,2017,12310.0
+Romania,2018,11586.0
+Russia,1980,74270.0
+Russia,1981,73369.0
+Russia,1982,72236.0
+Russia,1983,73280.0
+Russia,1984,74597.0
+Russia,1985,64644.0
+Russia,1986,71764.0
+Russia,1987,70132.0
+Russia,1988,67553.0
+Russia,1989,62987.0
+Russia,1990,50641.0
+Russia,1991,50407.0
+Russia,1992,53148.0
+Russia,1993,63591.0
+Russia,1994,70822.0
+Russia,1995,84980.0
+Russia,1996,111075.0
+Russia,1997,119123.0
+Russia,1998,110935.0
+Russia,1999,134360.0
+Russia,2000,140677.0
+Russia,2001,132477.0
+Russia,2002,128873.0
+Russia,2003,129732.0
+Russia,2004,121426.0
+Russia,2005,127930.0
+Russia,2006,124689.0
+Russia,2007,127338.0
+Russia,2008,128263.0
+Russia,2009,132653.0
+Russia,2010,125310.0
+Russia,2011,112910.0
+Russia,2012,105753.0
+Russia,2013,106053.0
+Russia,2014,102340.0
+Russia,2015,99590.0
+Russia,2016,92407.0
+Russia,2017,84510.0
+Russia,2018,78258.0
+Rwanda,1980,1495.0
+Rwanda,1981,1386.0
+Rwanda,1983,1364.0
+Rwanda,1984,1419.0
+Rwanda,1985,1327.0
+Rwanda,1986,2460.0
+Rwanda,1987,3287.0
+Rwanda,1988,4145.0
+Rwanda,1989,4741.0
+Rwanda,1990,6387.0
+Rwanda,1991,3200.0
+Rwanda,1995,3054.0
+Rwanda,1996,3535.0
+Rwanda,1997,4710.0
+Rwanda,1998,6112.0
+Rwanda,1999,6483.0
+Rwanda,2000,6093.0
+Rwanda,2001,5473.0
+Rwanda,2002,6011.0
+Rwanda,2003,6812.0
+Rwanda,2004,6487.0
+Rwanda,2005,7220.0
+Rwanda,2006,8117.0
+Rwanda,2007,7869.0
+Rwanda,2008,7689.0
+Rwanda,2009,7415.0
+Rwanda,2010,6703.0
+Rwanda,2011,6623.0
+Rwanda,2012,6091.0
+Rwanda,2013,5702.0
+Rwanda,2014,5761.0
+Rwanda,2015,5534.0
+Rwanda,2016,5792.0
+Rwanda,2017,5593.0
+Rwanda,2018,5822.0
+Saint Kitts and Nevis,1980,7.0
+Saint Kitts and Nevis,1981,4.0
+Saint Kitts and Nevis,1982,6.0
+Saint Kitts and Nevis,1983,2.0
+Saint Kitts and Nevis,1984,3.0
+Saint Kitts and Nevis,1991,1.0
+Saint Kitts and Nevis,1992,4.0
+Saint Kitts and Nevis,1993,6.0
+Saint Kitts and Nevis,1994,2.0
+Saint Kitts and Nevis,1995,5.0
+Saint Kitts and Nevis,1996,3.0
+Saint Kitts and Nevis,1997,12.0
+Saint Kitts and Nevis,1998,5.0
+Saint Kitts and Nevis,1999,3.0
+Saint Kitts and Nevis,2001,2.0
+Saint Kitts and Nevis,2002,3.0
+Saint Kitts and Nevis,2003,1.0
+Saint Kitts and Nevis,2004,2.0
+Saint Kitts and Nevis,2006,1.0
+Saint Kitts and Nevis,2007,4.0
+Saint Kitts and Nevis,2008,5.0
+Saint Kitts and Nevis,2009,4.0
+Saint Kitts and Nevis,2010,2.0
+Saint Kitts and Nevis,2011,1.0
+Saint Kitts and Nevis,2012,2.0
+Saint Kitts and Nevis,2014,7.0
+Saint Kitts and Nevis,2017,1.0
+Saint Lucia,1980,41.0
+Saint Lucia,1981,39.0
+Saint Lucia,1982,37.0
+Saint Lucia,1983,48.0
+Saint Lucia,1984,55.0
+Saint Lucia,1985,21.0
+Saint Lucia,1986,34.0
+Saint Lucia,1987,25.0
+Saint Lucia,1988,32.0
+Saint Lucia,1989,28.0
+Saint Lucia,1990,13.0
+Saint Lucia,1991,25.0
+Saint Lucia,1992,26.0
+Saint Lucia,1994,24.0
+Saint Lucia,1995,11.0
+Saint Lucia,1996,35.0
+Saint Lucia,1997,22.0
+Saint Lucia,1998,20.0
+Saint Lucia,1999,16.0
+Saint Lucia,2000,9.0
+Saint Lucia,2001,15.0
+Saint Lucia,2002,17.0
+Saint Lucia,2003,15.0
+Saint Lucia,2004,15.0
+Saint Lucia,2005,14.0
+Saint Lucia,2006,15.0
+Saint Lucia,2007,19.0
+Saint Lucia,2008,21.0
+Saint Lucia,2009,10.0
+Saint Lucia,2010,9.0
+Saint Lucia,2011,7.0
+Saint Lucia,2012,11.0
+Saint Lucia,2013,9.0
+Saint Lucia,2014,6.0
+Saint Lucia,2015,14.0
+Saint Lucia,2016,3.0
+Saint Lucia,2017,11.0
+Saint Lucia,2018,5.0
+Saint Vincent and the Grenadines,1980,78.0
+Saint Vincent and the Grenadines,1981,11.0
+Saint Vincent and the Grenadines,1982,14.0
+Saint Vincent and the Grenadines,1983,4.0
+Saint Vincent and the Grenadines,1984,23.0
+Saint Vincent and the Grenadines,1985,14.0
+Saint Vincent and the Grenadines,1986,9.0
+Saint Vincent and the Grenadines,1987,3.0
+Saint Vincent and the Grenadines,1988,6.0
+Saint Vincent and the Grenadines,1989,3.0
+Saint Vincent and the Grenadines,1990,2.0
+Saint Vincent and the Grenadines,1991,1.0
+Saint Vincent and the Grenadines,1992,4.0
+Saint Vincent and the Grenadines,1993,13.0
+Saint Vincent and the Grenadines,1995,13.0
+Saint Vincent and the Grenadines,1996,6.0
+Saint Vincent and the Grenadines,1997,6.0
+Saint Vincent and the Grenadines,1998,8.0
+Saint Vincent and the Grenadines,1999,9.0
+Saint Vincent and the Grenadines,2000,16.0
+Saint Vincent and the Grenadines,2001,10.0
+Saint Vincent and the Grenadines,2002,10.0
+Saint Vincent and the Grenadines,2003,14.0
+Saint Vincent and the Grenadines,2004,8.0
+Saint Vincent and the Grenadines,2005,7.0
+Saint Vincent and the Grenadines,2006,13.0
+Saint Vincent and the Grenadines,2007,12.0
+Saint Vincent and the Grenadines,2008,12.0
+Saint Vincent and the Grenadines,2009,9.0
+Saint Vincent and the Grenadines,2010,15.0
+Saint Vincent and the Grenadines,2011,17.0
+Saint Vincent and the Grenadines,2012,30.0
+Saint Vincent and the Grenadines,2013,3.0
+Saint Vincent and the Grenadines,2014,5.0
+Saint Vincent and the Grenadines,2015,7.0
+Saint Vincent and the Grenadines,2016,6.0
+Saint Vincent and the Grenadines,2017,2.0
+Saint Vincent and the Grenadines,2018,6.0
+Samoa,1980,59.0
+Samoa,1981,49.0
+Samoa,1982,43.0
+Samoa,1983,41.0
+Samoa,1984,37.0
+Samoa,1985,43.0
+Samoa,1986,65.0
+Samoa,1987,29.0
+Samoa,1988,29.0
+Samoa,1989,37.0
+Samoa,1990,44.0
+Samoa,1991,44.0
+Samoa,1992,26.0
+Samoa,1993,49.0
+Samoa,1994,45.0
+Samoa,1995,45.0
+Samoa,1996,31.0
+Samoa,1997,32.0
+Samoa,1998,22.0
+Samoa,1999,31.0
+Samoa,2000,43.0
+Samoa,2001,22.0
+Samoa,2002,31.0
+Samoa,2003,27.0
+Samoa,2004,34.0
+Samoa,2005,24.0
+Samoa,2006,25.0
+Samoa,2008,12.0
+Samoa,2009,16.0
+Samoa,2010,14.0
+Samoa,2011,20.0
+Samoa,2012,22.0
+Samoa,2013,22.0
+Samoa,2014,23.0
+Samoa,2015,19.0
+Samoa,2016,13.0
+Samoa,2017,30.0
+Samoa,2018,11.0
+San Marino,1990,1.0
+San Marino,1991,1.0
+San Marino,1993,3.0
+San Marino,1994,2.0
+San Marino,1995,2.0
+San Marino,1997,1.0
+San Marino,2000,1.0
+San Marino,2002,1.0
+San Marino,2003,1.0
+Sao Tome and Principe,1980,131.0
+Sao Tome and Principe,1981,37.0
+Sao Tome and Principe,1982,40.0
+Sao Tome and Principe,1983,59.0
+Sao Tome and Principe,1984,49.0
+Sao Tome and Principe,1985,40.0
+Sao Tome and Principe,1986,8.0
+Sao Tome and Principe,1987,55.0
+Sao Tome and Principe,1988,13.0
+Sao Tome and Principe,1990,17.0
+Sao Tome and Principe,1991,120.0
+Sao Tome and Principe,1993,97.0
+Sao Tome and Principe,1994,41.0
+Sao Tome and Principe,1998,106.0
+Sao Tome and Principe,1999,96.0
+Sao Tome and Principe,2000,97.0
+Sao Tome and Principe,2001,97.0
+Sao Tome and Principe,2002,94.0
+Sao Tome and Principe,2003,457.0
+Sao Tome and Principe,2004,121.0
+Sao Tome and Principe,2005,136.0
+Sao Tome and Principe,2006,153.0
+Sao Tome and Principe,2007,93.0
+Sao Tome and Principe,2008,68.0
+Sao Tome and Principe,2009,78.0
+Sao Tome and Principe,2010,121.0
+Sao Tome and Principe,2011,136.0
+Sao Tome and Principe,2012,115.0
+Sao Tome and Principe,2013,147.0
+Sao Tome and Principe,2014,158.0
+Sao Tome and Principe,2015,178.0
+Sao Tome and Principe,2016,188.0
+Sao Tome and Principe,2017,138.0
+Sao Tome and Principe,2018,149.0
+Saudi Arabia,1980,10956.0
+Saudi Arabia,1981,8263.0
+Saudi Arabia,1982,8529.0
+Saudi Arabia,1983,7551.0
+Saudi Arabia,1984,7163.0
+Saudi Arabia,1985,3966.0
+Saudi Arabia,1986,3696.0
+Saudi Arabia,1987,3029.0
+Saudi Arabia,1988,2433.0
+Saudi Arabia,1989,2583.0
+Saudi Arabia,1990,2415.0
+Saudi Arabia,1991,2221.0
+Saudi Arabia,1992,2016.0
+Saudi Arabia,1993,2386.0
+Saudi Arabia,1994,2518.0
+Saudi Arabia,1997,3138.0
+Saudi Arabia,1998,3235.0
+Saudi Arabia,1999,3507.0
+Saudi Arabia,2000,3452.0
+Saudi Arabia,2001,3327.0
+Saudi Arabia,2002,3374.0
+Saudi Arabia,2003,3317.0
+Saudi Arabia,2004,3312.0
+Saudi Arabia,2005,3539.0
+Saudi Arabia,2006,3774.0
+Saudi Arabia,2007,3955.0
+Saudi Arabia,2008,4025.0
+Saudi Arabia,2009,4043.0
+Saudi Arabia,2010,4465.0
+Saudi Arabia,2011,3932.0
+Saudi Arabia,2012,3690.0
+Saudi Arabia,2013,3435.0
+Saudi Arabia,2014,3248.0
+Saudi Arabia,2015,3309.0
+Saudi Arabia,2016,2913.0
+Saudi Arabia,2017,2865.0
+Saudi Arabia,2018,2963.0
+Senegal,1980,2014.0
+Senegal,1981,2573.0
+Senegal,1982,1612.0
+Senegal,1983,2417.0
+Senegal,1985,1065.0
+Senegal,1986,927.0
+Senegal,1987,6145.0
+Senegal,1988,5611.0
+Senegal,1989,5965.0
+Senegal,1990,4977.0
+Senegal,1991,6781.0
+Senegal,1992,7408.0
+Senegal,1993,6841.0
+Senegal,1994,6913.0
+Senegal,1995,7561.0
+Senegal,1996,8525.0
+Senegal,1997,8322.0
+Senegal,1998,8475.0
+Senegal,1999,7488.0
+Senegal,2000,8508.0
+Senegal,2001,8554.0
+Senegal,2002,8366.0
+Senegal,2003,9380.0
+Senegal,2004,9098.0
+Senegal,2005,9765.0
+Senegal,2006,10133.0
+Senegal,2007,10297.0
+Senegal,2008,11040.0
+Senegal,2009,11139.0
+Senegal,2010,11061.0
+Senegal,2011,11022.0
+Senegal,2012,12265.0
+Senegal,2013,13186.0
+Senegal,2014,13332.0
+Senegal,2015,13300.0
+Senegal,2016,12878.0
+Senegal,2017,13235.0
+Senegal,2018,13250.0
+Serbia,1980,6232.0
+Serbia,1981,6381.0
+Serbia,1982,6274.0
+Serbia,1983,6443.0
+Serbia,1984,6454.0
+Serbia,1985,6246.0
+Serbia,1986,6126.0
+Serbia,1987,6042.0
+Serbia,1988,5583.0
+Serbia,1989,5045.0
+Serbia,1990,4194.0
+Serbia,1991,4502.0
+Serbia,1992,3771.0
+Serbia,1993,3843.0
+Serbia,1994,3606.0
+Serbia,1995,2798.0
+Serbia,1996,4017.0
+Serbia,1997,4062.0
+Serbia,1998,3028.0
+Serbia,1999,2646.0
+Serbia,2000,2864.0
+Serbia,2001,4556.0
+Serbia,2002,4232.0
+Serbia,2003,4657.0
+Serbia,2004,3661.0
+Serbia,2005,3208.0
+Serbia,2006,3146.0
+Serbia,2007,2891.0
+Serbia,2008,2721.0
+Serbia,2009,2531.0
+Serbia,2010,2333.0
+Serbia,2011,2174.0
+Serbia,2012,1872.0
+Serbia,2013,2106.0
+Serbia,2014,1818.0
+Serbia,2015,1649.0
+Serbia,2016,1472.0
+Serbia,2017,1450.0
+Serbia,2018,1330.0
+Seychelles,1980,16.0
+Seychelles,1982,16.0
+Seychelles,1983,16.0
+Seychelles,1984,10.0
+Seychelles,1985,10.0
+Seychelles,1986,24.0
+Seychelles,1987,14.0
+Seychelles,1988,10.0
+Seychelles,1989,6.0
+Seychelles,1990,41.0
+Seychelles,1993,5.0
+Seychelles,1995,8.0
+Seychelles,1996,15.0
+Seychelles,1997,18.0
+Seychelles,1998,11.0
+Seychelles,1999,21.0
+Seychelles,2000,20.0
+Seychelles,2001,19.0
+Seychelles,2002,29.0
+Seychelles,2003,10.0
+Seychelles,2004,18.0
+Seychelles,2005,14.0
+Seychelles,2008,6.0
+Seychelles,2009,15.0
+Seychelles,2010,17.0
+Seychelles,2011,21.0
+Seychelles,2012,20.0
+Seychelles,2013,24.0
+Seychelles,2014,13.0
+Seychelles,2015,8.0
+Seychelles,2016,12.0
+Seychelles,2017,16.0
+Seychelles,2018,15.0
+Sierra Leone,1980,750.0
+Sierra Leone,1981,847.0
+Sierra Leone,1982,889.0
+Sierra Leone,1983,293.0
+Sierra Leone,1984,816.0
+Sierra Leone,1985,865.0
+Sierra Leone,1986,358.0
+Sierra Leone,1987,130.0
+Sierra Leone,1988,120.0
+Sierra Leone,1990,632.0
+Sierra Leone,1991,1466.0
+Sierra Leone,1992,1665.0
+Sierra Leone,1993,2691.0
+Sierra Leone,1994,2564.0
+Sierra Leone,1995,1955.0
+Sierra Leone,1996,3241.0
+Sierra Leone,1997,3160.0
+Sierra Leone,1998,3270.0
+Sierra Leone,2000,3760.0
+Sierra Leone,2001,4673.0
+Sierra Leone,2002,4793.0
+Sierra Leone,2003,5289.0
+Sierra Leone,2004,5710.0
+Sierra Leone,2005,6737.0
+Sierra Leone,2006,8041.0
+Sierra Leone,2007,9418.0
+Sierra Leone,2008,10786.0
+Sierra Leone,2009,11524.0
+Sierra Leone,2010,12859.0
+Sierra Leone,2011,12734.0
+Sierra Leone,2012,13074.0
+Sierra Leone,2013,12072.0
+Sierra Leone,2014,12477.0
+Sierra Leone,2015,11861.0
+Sierra Leone,2016,14114.0
+Sierra Leone,2017,15935.0
+Sierra Leone,2018,17144.0
+Singapore,1980,2710.0
+Singapore,1981,2425.0
+Singapore,1982,2179.0
+Singapore,1983,2065.0
+Singapore,1984,2143.0
+Singapore,1985,1952.0
+Singapore,1986,1760.0
+Singapore,1987,1616.0
+Singapore,1988,1666.0
+Singapore,1989,1617.0
+Singapore,1990,1591.0
+Singapore,1991,1841.0
+Singapore,1992,1778.0
+Singapore,1993,1830.0
+Singapore,1994,1677.0
+Singapore,1995,1889.0
+Singapore,1996,1951.0
+Singapore,1997,1977.0
+Singapore,1998,2120.0
+Singapore,1999,1805.0
+Singapore,2000,1728.0
+Singapore,2001,1536.0
+Singapore,2002,1516.0
+Singapore,2003,1581.0
+Singapore,2004,1426.0
+Singapore,2005,1376.0
+Singapore,2006,1323.0
+Singapore,2007,1366.0
+Singapore,2008,1561.0
+Singapore,2009,1525.0
+Singapore,2010,1560.0
+Singapore,2011,1641.0
+Singapore,2012,2301.0
+Singapore,2013,2164.0
+Singapore,2014,2171.0
+Singapore,2015,2166.0
+Singapore,2016,2454.0
+Singapore,2017,2329.0
+Singapore,2018,2331.0
+Sint Maarten (Dutch part),2010,3.0
+Sint Maarten (Dutch part),2011,2.0
+Sint Maarten (Dutch part),2012,1.0
+Sint Maarten (Dutch part),2013,2.0
+Sint Maarten (Dutch part),2015,2.0
+Sint Maarten (Dutch part),2017,5.0
+Sint Maarten (Dutch part),2018,7.0
+Slovakia,1980,2465.0
+Slovakia,1981,2304.0
+Slovakia,1982,2263.0
+Slovakia,1983,2252.0
+Slovakia,1984,2152.0
+Slovakia,1985,1989.0
+Slovakia,1986,2022.0
+Slovakia,1987,1830.0
+Slovakia,1988,1651.0
+Slovakia,1989,1501.0
+Slovakia,1990,1448.0
+Slovakia,1991,1620.0
+Slovakia,1992,1733.0
+Slovakia,1993,1799.0
+Slovakia,1994,1760.0
+Slovakia,1995,1540.0
+Slovakia,1996,1503.0
+Slovakia,1997,1298.0
+Slovakia,1998,1282.0
+Slovakia,1999,1100.0
+Slovakia,2000,1010.0
+Slovakia,2001,986.0
+Slovakia,2002,975.0
+Slovakia,2003,978.0
+Slovakia,2004,664.0
+Slovakia,2005,710.0
+Slovakia,2006,673.0
+Slovakia,2007,622.0
+Slovakia,2008,584.0
+Slovakia,2009,453.0
+Slovakia,2010,409.0
+Slovakia,2011,378.0
+Slovakia,2012,321.0
+Slovakia,2013,398.0
+Slovakia,2014,320.0
+Slovakia,2015,308.0
+Slovakia,2016,281.0
+Slovakia,2017,228.0
+Slovakia,2018,273.0
+Slovenia,1980,1085.0
+Slovenia,1981,939.0
+Slovenia,1982,982.0
+Slovenia,1983,925.0
+Slovenia,1984,896.0
+Slovenia,1985,923.0
+Slovenia,1986,816.0
+Slovenia,1987,792.0
+Slovenia,1988,760.0
+Slovenia,1989,768.0
+Slovenia,1990,722.0
+Slovenia,1991,583.0
+Slovenia,1992,640.0
+Slovenia,1993,646.0
+Slovenia,1994,526.0
+Slovenia,1995,525.0
+Slovenia,1996,563.0
+Slovenia,1997,481.0
+Slovenia,1998,449.0
+Slovenia,1999,423.0
+Slovenia,2000,368.0
+Slovenia,2001,359.0
+Slovenia,2002,338.0
+Slovenia,2003,285.0
+Slovenia,2004,249.0
+Slovenia,2005,269.0
+Slovenia,2006,207.0
+Slovenia,2007,214.0
+Slovenia,2008,208.0
+Slovenia,2009,186.0
+Slovenia,2010,169.0
+Slovenia,2011,181.0
+Slovenia,2012,134.0
+Slovenia,2013,139.0
+Slovenia,2014,142.0
+Slovenia,2015,129.0
+Slovenia,2016,118.0
+Slovenia,2017,112.0
+Slovenia,2018,98.0
+Solomon Islands,1980,266.0
+Solomon Islands,1981,313.0
+Solomon Islands,1982,324.0
+Solomon Islands,1983,302.0
+Solomon Islands,1984,337.0
+Solomon Islands,1985,377.0
+Solomon Islands,1986,292.0
+Solomon Islands,1987,334.0
+Solomon Islands,1988,372.0
+Solomon Islands,1989,488.0
+Solomon Islands,1990,382.0
+Solomon Islands,1991,309.0
+Solomon Islands,1992,364.0
+Solomon Islands,1993,367.0
+Solomon Islands,1994,332.0
+Solomon Islands,1995,352.0
+Solomon Islands,1996,299.0
+Solomon Islands,1997,318.0
+Solomon Islands,1998,295.0
+Solomon Islands,1999,289.0
+Solomon Islands,2000,302.0
+Solomon Islands,2001,292.0
+Solomon Islands,2002,256.0
+Solomon Islands,2003,293.0
+Solomon Islands,2004,340.0
+Solomon Islands,2005,397.0
+Solomon Islands,2006,371.0
+Solomon Islands,2007,397.0
+Solomon Islands,2008,387.0
+Solomon Islands,2009,366.0
+Solomon Islands,2010,338.0
+Solomon Islands,2011,398.0
+Solomon Islands,2012,361.0
+Solomon Islands,2013,360.0
+Solomon Islands,2014,345.0
+Solomon Islands,2015,416.0
+Solomon Islands,2016,402.0
+Solomon Islands,2017,373.0
+Solomon Islands,2018,387.0
+Somalia,1983,2838.0
+Somalia,1984,2719.0
+Somalia,1985,2722.0
+Somalia,1986,3079.0
+Somalia,1987,7322.0
+Somalia,1988,2728.0
+Somalia,1989,1323.0
+Somalia,1994,2023.0
+Somalia,1995,2504.0
+Somalia,1996,3920.0
+Somalia,1997,4450.0
+Somalia,1998,4320.0
+Somalia,1999,4802.0
+Somalia,2000,5686.0
+Somalia,2001,6852.0
+Somalia,2002,7391.0
+Somalia,2003,9278.0
+Somalia,2004,11747.0
+Somalia,2005,12904.0
+Somalia,2006,11864.0
+Somalia,2007,11130.0
+Somalia,2008,12481.0
+Somalia,2009,11075.0
+Somalia,2010,10139.0
+Somalia,2011,11653.0
+Somalia,2012,11975.0
+Somalia,2013,12994.0
+Somalia,2014,12903.0
+Somalia,2015,13982.0
+Somalia,2016,14170.0
+Somalia,2017,16485.0
+Somalia,2018,16614.0
+South Africa,1980,55310.0
+South Africa,1981,59943.0
+South Africa,1982,64115.0
+South Africa,1983,62556.0
+South Africa,1984,62717.0
+South Africa,1985,59349.0
+South Africa,1986,55013.0
+South Africa,1987,57406.0
+South Africa,1988,61486.0
+South Africa,1989,68075.0
+South Africa,1990,80400.0
+South Africa,1991,77652.0
+South Africa,1992,82539.0
+South Africa,1993,89786.0
+South Africa,1994,90292.0
+South Africa,1995,73917.0
+South Africa,1996,109328.0
+South Africa,1997,125913.0
+South Africa,1998,142281.0
+South Africa,1999,148164.0
+South Africa,2000,151239.0
+South Africa,2001,148257.0
+South Africa,2002,215120.0
+South Africa,2003,227320.0
+South Africa,2004,267290.0
+South Africa,2005,270178.0
+South Africa,2006,303114.0
+South Africa,2007,315315.0
+South Africa,2008,348241.0
+South Africa,2009,360183.0
+South Africa,2010,354786.0
+South Africa,2011,362453.0
+South Africa,2012,323664.0
+South Africa,2013,312380.0
+South Africa,2014,306166.0
+South Africa,2015,287224.0
+South Africa,2016,237045.0
+South Africa,2017,243297.0
+South Africa,2018,227999.0
+South Korea,1980,89803.0
+South Korea,1981,98532.0
+South Korea,1982,100878.0
+South Korea,1983,91572.0
+South Korea,1984,85669.0
+South Korea,1985,87169.0
+South Korea,1986,88789.0
+South Korea,1987,87419.0
+South Korea,1988,74460.0
+South Korea,1989,70012.0
+South Korea,1990,63904.0
+South Korea,1991,57864.0
+South Korea,1992,48070.0
+South Korea,1993,46999.0
+South Korea,1994,38155.0
+South Korea,1995,42117.0
+South Korea,1996,39315.0
+South Korea,1997,33215.0
+South Korea,1998,34661.0
+South Korea,1999,32075.0
+South Korea,2000,21782.0
+South Korea,2001,37268.0
+South Korea,2002,34967.0
+South Korea,2003,36891.0
+South Korea,2004,34707.0
+South Korea,2005,42892.0
+South Korea,2006,42082.0
+South Korea,2007,41858.0
+South Korea,2008,40554.0
+South Korea,2009,43318.0
+South Korea,2010,44063.0
+South Korea,2011,46253.0
+South Korea,2012,43702.0
+South Korea,2013,41579.0
+South Korea,2014,40190.0
+South Korea,2015,37541.0
+South Korea,2016,36435.0
+South Korea,2017,33467.0
+South Korea,2018,31534.0
+South Sudan,2011,7217.0
+South Sudan,2012,8403.0
+South Sudan,2013,6422.0
+South Sudan,2014,8335.0
+South Sudan,2015,9657.0
+South Sudan,2016,10770.0
+South Sudan,2017,10220.0
+South Sudan,2018,14603.0
+Spain,1980,4853.0
+Spain,1981,5552.0
+Spain,1982,7961.0
+Spain,1983,8987.0
+Spain,1984,10078.0
+Spain,1985,10749.0
+Spain,1986,13755.0
+Spain,1987,9468.0
+Spain,1988,8497.0
+Spain,1989,8058.0
+Spain,1990,7600.0
+Spain,1991,9007.0
+Spain,1992,9703.0
+Spain,1993,9441.0
+Spain,1995,8764.0
+Spain,1996,8331.0
+Spain,1997,9347.0
+Spain,1998,8927.0
+Spain,1999,8393.0
+Spain,2000,7993.0
+Spain,2001,6851.0
+Spain,2002,7283.0
+Spain,2003,9886.0
+Spain,2004,6015.0
+Spain,2005,7281.0
+Spain,2006,7815.0
+Spain,2007,7347.0
+Spain,2008,7753.0
+Spain,2009,7191.0
+Spain,2010,6888.0
+Spain,2011,6410.0
+Spain,2012,5677.0
+Spain,2013,5244.0
+Spain,2014,4818.0
+Spain,2015,4026.0
+Spain,2016,4734.0
+Spain,2017,4379.0
+Spain,2018,4500.0
+Sri Lanka,1980,6212.0
+Sri Lanka,1981,6288.0
+Sri Lanka,1982,7334.0
+Sri Lanka,1983,6666.0
+Sri Lanka,1984,6376.0
+Sri Lanka,1985,5889.0
+Sri Lanka,1986,6596.0
+Sri Lanka,1987,6411.0
+Sri Lanka,1988,6092.0
+Sri Lanka,1989,6429.0
+Sri Lanka,1990,6666.0
+Sri Lanka,1991,6174.0
+Sri Lanka,1992,6802.0
+Sri Lanka,1993,6809.0
+Sri Lanka,1994,6132.0
+Sri Lanka,1995,5956.0
+Sri Lanka,1996,5366.0
+Sri Lanka,1997,6542.0
+Sri Lanka,1998,6925.0
+Sri Lanka,1999,7157.0
+Sri Lanka,2000,8413.0
+Sri Lanka,2001,7499.0
+Sri Lanka,2002,8939.0
+Sri Lanka,2003,9269.0
+Sri Lanka,2004,8742.0
+Sri Lanka,2005,9451.0
+Sri Lanka,2006,8738.0
+Sri Lanka,2007,8938.0
+Sri Lanka,2008,9422.0
+Sri Lanka,2009,9575.0
+Sri Lanka,2010,9934.0
+Sri Lanka,2011,10181.0
+Sri Lanka,2012,9155.0
+Sri Lanka,2013,9331.0
+Sri Lanka,2014,9305.0
+Sri Lanka,2015,9305.0
+Sri Lanka,2016,8664.0
+Sri Lanka,2017,8328.0
+Sri Lanka,2018,8620.0
+Sudan,1980,32971.0
+Sudan,1981,47431.0
+Sudan,1985,1509.0
+Sudan,1986,2460.0
+Sudan,1987,800.0
+Sudan,1988,693.0
+Sudan,1989,701.0
+Sudan,1990,212.0
+Sudan,1991,16423.0
+Sudan,1992,19503.0
+Sudan,1993,37516.0
+Sudan,1994,23178.0
+Sudan,1995,14320.0
+Sudan,1996,20230.0
+Sudan,1997,20894.0
+Sudan,1998,22318.0
+Sudan,1999,26875.0
+Sudan,2000,24807.0
+Sudan,2001,23997.0
+Sudan,2002,24554.0
+Sudan,2003,25105.0
+Sudan,2004,26567.0
+Sudan,2005,27562.0
+Sudan,2006,28937.0
+Sudan,2007,29270.0
+Sudan,2008,24281.0
+Sudan,2009,26001.0
+Sudan,2010,26131.0
+Sudan,2011,19348.0
+Sudan,2012,18775.0
+Sudan,2013,19056.0
+Sudan,2014,19266.0
+Sudan,2015,18762.0
+Sudan,2016,20477.0
+Sudan,2017,20438.0
+Sudan,2018,20117.0
+Suriname,1980,78.0
+Suriname,1981,81.0
+Suriname,1982,56.0
+Suriname,1983,78.0
+Suriname,1984,76.0
+Suriname,1985,50.0
+Suriname,1986,60.0
+Suriname,1987,77.0
+Suriname,1988,77.0
+Suriname,1989,70.0
+Suriname,1990,82.0
+Suriname,1991,47.0
+Suriname,1992,58.0
+Suriname,1993,45.0
+Suriname,1994,53.0
+Suriname,1996,53.0
+Suriname,1997,76.0
+Suriname,1998,85.0
+Suriname,1999,95.0
+Suriname,2000,89.0
+Suriname,2001,75.0
+Suriname,2002,97.0
+Suriname,2003,105.0
+Suriname,2004,97.0
+Suriname,2005,117.0
+Suriname,2006,129.0
+Suriname,2008,108.0
+Suriname,2009,178.0
+Suriname,2010,194.0
+Suriname,2011,125.0
+Suriname,2012,128.0
+Suriname,2013,141.0
+Suriname,2014,146.0
+Suriname,2015,144.0
+Suriname,2016,114.0
+Suriname,2017,129.0
+Suriname,2018,174.0
+Swaziland,1981,143.0
+Swaziland,1982,3059.0
+Swaziland,1983,1955.0
+Swaziland,1987,1098.0
+Swaziland,1988,1352.0
+Swaziland,1989,1394.0
+Swaziland,1991,1531.0
+Swaziland,1993,1458.0
+Swaziland,1995,2050.0
+Swaziland,1996,2364.0
+Swaziland,1997,3022.0
+Swaziland,1998,3653.0
+Swaziland,1999,4167.0
+Swaziland,2000,5877.0
+Swaziland,2001,6118.0
+Swaziland,2002,6748.0
+Swaziland,2003,7749.0
+Swaziland,2004,8071.0
+Swaziland,2005,8705.0
+Swaziland,2006,9018.0
+Swaziland,2007,8888.0
+Swaziland,2008,8685.0
+Swaziland,2009,10038.0
+Swaziland,2010,10101.0
+Swaziland,2011,8337.0
+Swaziland,2012,7165.0
+Swaziland,2013,6641.0
+Swaziland,2014,5583.0
+Swaziland,2015,4266.0
+Swaziland,2016,3567.0
+Swaziland,2017,3367.0
+Swaziland,2018,2987.0
+Sweden,1980,926.0
+Sweden,1981,875.0
+Sweden,1982,784.0
+Sweden,1983,832.0
+Sweden,1984,754.0
+Sweden,1985,702.0
+Sweden,1986,640.0
+Sweden,1987,545.0
+Sweden,1988,536.0
+Sweden,1989,595.0
+Sweden,1990,557.0
+Sweden,1991,521.0
+Sweden,1992,610.0
+Sweden,1993,616.0
+Sweden,1994,537.0
+Sweden,1995,564.0
+Sweden,1996,497.0
+Sweden,1997,456.0
+Sweden,1998,446.0
+Sweden,1999,479.0
+Sweden,2000,417.0
+Sweden,2001,394.0
+Sweden,2002,375.0
+Sweden,2003,396.0
+Sweden,2004,429.0
+Sweden,2005,539.0
+Sweden,2006,490.0
+Sweden,2007,460.0
+Sweden,2008,515.0
+Sweden,2009,572.0
+Sweden,2010,615.0
+Sweden,2011,538.0
+Sweden,2012,593.0
+Sweden,2013,610.0
+Sweden,2014,635.0
+Sweden,2015,782.0
+Sweden,2016,702.0
+Sweden,2017,488.0
+Sweden,2018,477.0
+Switzerland,1980,1160.0
+Switzerland,1981,1193.0
+Switzerland,1982,1167.0
+Switzerland,1983,1097.0
+Switzerland,1984,946.0
+Switzerland,1985,961.0
+Switzerland,1986,881.0
+Switzerland,1987,1018.0
+Switzerland,1988,1201.0
+Switzerland,1989,1104.0
+Switzerland,1990,1278.0
+Switzerland,1991,1134.0
+Switzerland,1992,987.0
+Switzerland,1993,930.0
+Switzerland,1994,924.0
+Switzerland,1995,830.0
+Switzerland,1996,765.0
+Switzerland,1997,747.0
+Switzerland,1998,750.0
+Switzerland,1999,724.0
+Switzerland,2000,577.0
+Switzerland,2001,549.0
+Switzerland,2002,594.0
+Switzerland,2003,572.0
+Switzerland,2004,551.0
+Switzerland,2005,514.0
+Switzerland,2006,473.0
+Switzerland,2007,420.0
+Switzerland,2008,463.0
+Switzerland,2009,503.0
+Switzerland,2010,508.0
+Switzerland,2011,524.0
+Switzerland,2012,416.0
+Switzerland,2013,466.0
+Switzerland,2014,423.0
+Switzerland,2015,531.0
+Switzerland,2016,573.0
+Switzerland,2017,529.0
+Switzerland,2018,473.0
+Syria,1980,1689.0
+Syria,1981,1908.0
+Syria,1982,1838.0
+Syria,1983,1867.0
+Syria,1984,2111.0
+Syria,1985,2163.0
+Syria,1986,3942.0
+Syria,1987,4290.0
+Syria,1988,4952.0
+Syria,1989,5504.0
+Syria,1990,6018.0
+Syria,1991,5651.0
+Syria,1992,5437.0
+Syria,1994,5127.0
+Syria,1995,4404.0
+Syria,1996,5200.0
+Syria,1997,4972.0
+Syria,1998,5417.0
+Syria,1999,5447.0
+Syria,2000,5090.0
+Syria,2001,4997.0
+Syria,2002,4766.0
+Syria,2003,4820.0
+Syria,2004,4588.0
+Syria,2005,4310.0
+Syria,2006,3931.0
+Syria,2007,4218.0
+Syria,2008,3724.0
+Syria,2009,4050.0
+Syria,2010,3666.0
+Syria,2011,3620.0
+Syria,2012,3003.0
+Syria,2013,2735.0
+Syria,2014,3481.0
+Syria,2015,2908.0
+Syria,2016,3064.0
+Syria,2017,2745.0
+Syria,2018,2631.0
+Tajikistan,1980,2647.0
+Tajikistan,1981,2631.0
+Tajikistan,1982,2628.0
+Tajikistan,1983,2509.0
+Tajikistan,1984,2427.0
+Tajikistan,1985,2485.0
+Tajikistan,1986,2610.0
+Tajikistan,1987,2727.0
+Tajikistan,1988,2474.0
+Tajikistan,1989,2621.0
+Tajikistan,1990,2460.0
+Tajikistan,1991,2116.0
+Tajikistan,1992,1671.0
+Tajikistan,1993,652.0
+Tajikistan,1994,892.0
+Tajikistan,1995,2029.0
+Tajikistan,1996,1647.0
+Tajikistan,1997,2143.0
+Tajikistan,1998,2448.0
+Tajikistan,1999,2553.0
+Tajikistan,2000,2779.0
+Tajikistan,2001,3508.0
+Tajikistan,2002,4052.0
+Tajikistan,2003,8741.0
+Tajikistan,2004,4529.0
+Tajikistan,2005,5460.0
+Tajikistan,2006,5365.0
+Tajikistan,2007,6297.0
+Tajikistan,2008,6396.0
+Tajikistan,2009,7210.0
+Tajikistan,2010,6994.0
+Tajikistan,2011,7035.0
+Tajikistan,2012,6508.0
+Tajikistan,2013,5576.0
+Tajikistan,2014,5807.0
+Tajikistan,2015,5894.0
+Tajikistan,2016,5965.0
+Tajikistan,2017,5895.0
+Tajikistan,2018,5726.0
+Tanzania,1980,11483.0
+Tanzania,1981,12122.0
+Tanzania,1982,11748.0
+Tanzania,1983,11753.0
+Tanzania,1984,12092.0
+Tanzania,1985,13698.0
+Tanzania,1986,15452.0
+Tanzania,1987,16920.0
+Tanzania,1988,18206.0
+Tanzania,1989,19262.0
+Tanzania,1990,22249.0
+Tanzania,1991,25210.0
+Tanzania,1992,28462.0
+Tanzania,1993,31460.0
+Tanzania,1994,34799.0
+Tanzania,1995,39847.0
+Tanzania,1996,44416.0
+Tanzania,1997,46433.0
+Tanzania,1998,51231.0
+Tanzania,1999,52437.0
+Tanzania,2000,54442.0
+Tanzania,2001,61603.0
+Tanzania,2002,60306.0
+Tanzania,2003,64287.0
+Tanzania,2004,62512.0
+Tanzania,2005,61022.0
+Tanzania,2006,59282.0
+Tanzania,2007,59371.0
+Tanzania,2008,60490.0
+Tanzania,2009,61537.0
+Tanzania,2010,61098.0
+Tanzania,2011,59357.0
+Tanzania,2012,62479.0
+Tanzania,2013,64053.0
+Tanzania,2014,61571.0
+Tanzania,2015,60895.0
+Tanzania,2016,64609.0
+Tanzania,2017,68273.0
+Tanzania,2018,74692.0
+Thailand,1980,45704.0
+Thailand,1981,49452.0
+Thailand,1982,48553.0
+Thailand,1983,65413.0
+Thailand,1984,69240.0
+Thailand,1985,77611.0
+Thailand,1986,52152.0
+Thailand,1987,51835.0
+Thailand,1988,50021.0
+Thailand,1989,44553.0
+Thailand,1990,46510.0
+Thailand,1991,43858.0
+Thailand,1992,47697.0
+Thailand,1993,49668.0
+Thailand,1994,47767.0
+Thailand,1995,45428.0
+Thailand,1996,39871.0
+Thailand,1997,30262.0
+Thailand,1998,15850.0
+Thailand,1999,29413.0
+Thailand,2000,34187.0
+Thailand,2001,49656.0
+Thailand,2002,49581.0
+Thailand,2003,54504.0
+Thailand,2004,55306.0
+Thailand,2005,57895.0
+Thailand,2006,57391.0
+Thailand,2007,54793.0
+Thailand,2008,55252.0
+Thailand,2009,63975.0
+Thailand,2010,67128.0
+Thailand,2011,65824.0
+Thailand,2012,60304.0
+Thailand,2013,63541.0
+Thailand,2014,67722.0
+Thailand,2015,62135.0
+Thailand,2016,70114.0
+Thailand,2017,80160.0
+Thailand,2018,85029.0
+Timor,2002,2760.0
+Timor,2003,3191.0
+Timor,2004,3716.0
+Timor,2005,3767.0
+Timor,2006,3586.0
+Timor,2007,3255.0
+Timor,2008,3285.0
+Timor,2009,4748.0
+Timor,2011,4386.0
+Timor,2012,3828.0
+Timor,2013,3757.0
+Timor,2014,3657.0
+Timor,2015,3337.0
+Timor,2016,3607.0
+Timor,2017,3470.0
+Timor,2018,3782.0
+Togo,1980,208.0
+Togo,1981,126.0
+Togo,1982,204.0
+Togo,1983,174.0
+Togo,1984,343.0
+Togo,1985,745.0
+Togo,1986,596.0
+Togo,1987,1184.0
+Togo,1988,1071.0
+Togo,1989,940.0
+Togo,1990,1324.0
+Togo,1991,1243.0
+Togo,1992,1223.0
+Togo,1993,1005.0
+Togo,1994,1137.0
+Togo,1995,1520.0
+Togo,1996,1654.0
+Togo,1997,1623.0
+Togo,1998,1250.0
+Togo,1999,1249.0
+Togo,2000,1409.0
+Togo,2002,1645.0
+Togo,2003,1815.0
+Togo,2004,2217.0
+Togo,2005,2541.0
+Togo,2006,2819.0
+Togo,2007,2436.0
+Togo,2008,2967.0
+Togo,2009,2986.0
+Togo,2010,2791.0
+Togo,2011,2888.0
+Togo,2012,2843.0
+Togo,2013,2600.0
+Togo,2014,2525.0
+Togo,2015,2613.0
+Togo,2016,2755.0
+Togo,2017,2544.0
+Togo,2018,2413.0
+Tokelau,1981,1.0
+Tokelau,1985,2.0
+Tokelau,1987,9.0
+Tokelau,1988,1.0
+Tokelau,1990,1.0
+Tokelau,1991,1.0
+Tokelau,1992,1.0
+Tokelau,1995,2.0
+Tokelau,2015,2.0
+Tonga,1980,64.0
+Tonga,1981,49.0
+Tonga,1982,45.0
+Tonga,1983,50.0
+Tonga,1984,54.0
+Tonga,1985,49.0
+Tonga,1986,35.0
+Tonga,1987,24.0
+Tonga,1988,14.0
+Tonga,1989,36.0
+Tonga,1990,23.0
+Tonga,1991,20.0
+Tonga,1992,29.0
+Tonga,1993,33.0
+Tonga,1994,23.0
+Tonga,1995,20.0
+Tonga,1996,22.0
+Tonga,1997,21.0
+Tonga,1998,30.0
+Tonga,1999,22.0
+Tonga,2000,24.0
+Tonga,2001,12.0
+Tonga,2002,29.0
+Tonga,2003,16.0
+Tonga,2004,12.0
+Tonga,2005,18.0
+Tonga,2006,18.0
+Tonga,2007,23.0
+Tonga,2008,13.0
+Tonga,2009,8.0
+Tonga,2010,11.0
+Tonga,2011,9.0
+Tonga,2012,11.0
+Tonga,2013,10.0
+Tonga,2014,13.0
+Tonga,2015,14.0
+Tonga,2016,8.0
+Tonga,2017,11.0
+Tonga,2018,9.0
+Trinidad and Tobago,1980,80.0
+Trinidad and Tobago,1981,82.0
+Trinidad and Tobago,1982,62.0
+Trinidad and Tobago,1983,112.0
+Trinidad and Tobago,1984,108.0
+Trinidad and Tobago,1985,112.0
+Trinidad and Tobago,1986,119.0
+Trinidad and Tobago,1987,122.0
+Trinidad and Tobago,1988,108.0
+Trinidad and Tobago,1989,124.0
+Trinidad and Tobago,1990,120.0
+Trinidad and Tobago,1991,141.0
+Trinidad and Tobago,1992,142.0
+Trinidad and Tobago,1993,112.0
+Trinidad and Tobago,1994,129.0
+Trinidad and Tobago,1995,166.0
+Trinidad and Tobago,1996,204.0
+Trinidad and Tobago,1997,260.0
+Trinidad and Tobago,1998,199.0
+Trinidad and Tobago,1999,159.0
+Trinidad and Tobago,2000,198.0
+Trinidad and Tobago,2001,206.0
+Trinidad and Tobago,2002,133.0
+Trinidad and Tobago,2003,147.0
+Trinidad and Tobago,2004,178.0
+Trinidad and Tobago,2005,166.0
+Trinidad and Tobago,2006,232.0
+Trinidad and Tobago,2007,218.0
+Trinidad and Tobago,2008,279.0
+Trinidad and Tobago,2009,272.0
+Trinidad and Tobago,2010,219.0
+Trinidad and Tobago,2011,224.0
+Trinidad and Tobago,2012,274.0
+Trinidad and Tobago,2013,250.0
+Trinidad and Tobago,2014,251.0
+Trinidad and Tobago,2015,196.0
+Trinidad and Tobago,2016,214.0
+Trinidad and Tobago,2017,200.0
+Trinidad and Tobago,2018,253.0
+Tunisia,1980,2504.0
+Tunisia,1981,2316.0
+Tunisia,1982,2554.0
+Tunisia,1983,3062.0
+Tunisia,1984,2501.0
+Tunisia,1985,2510.0
+Tunisia,1986,2487.0
+Tunisia,1987,2272.0
+Tunisia,1988,2309.0
+Tunisia,1989,2403.0
+Tunisia,1990,2054.0
+Tunisia,1991,2064.0
+Tunisia,1992,2164.0
+Tunisia,1993,2565.0
+Tunisia,1994,2376.0
+Tunisia,1995,2383.0
+Tunisia,1996,2387.0
+Tunisia,1998,2211.0
+Tunisia,1999,2158.0
+Tunisia,2000,2038.0
+Tunisia,2001,1945.0
+Tunisia,2002,1885.0
+Tunisia,2003,1965.0
+Tunisia,2004,1994.0
+Tunisia,2005,2079.0
+Tunisia,2006,2131.0
+Tunisia,2007,2282.0
+Tunisia,2008,2280.0
+Tunisia,2009,2155.0
+Tunisia,2010,2368.0
+Tunisia,2011,3015.0
+Tunisia,2012,3239.0
+Tunisia,2013,3035.0
+Tunisia,2014,3134.0
+Tunisia,2015,3416.0
+Tunisia,2016,3428.0
+Tunisia,2017,3122.0
+Tunisia,2018,3202.0
+Turkey,1980,36716.0
+Turkey,1981,39992.0
+Turkey,1982,26457.0
+Turkey,1983,28634.0
+Turkey,1984,27589.0
+Turkey,1985,30960.0
+Turkey,1986,31029.0
+Turkey,1987,30531.0
+Turkey,1988,27884.0
+Turkey,1989,26669.0
+Turkey,1990,24468.0
+Turkey,1991,25166.0
+Turkey,1992,25455.0
+Turkey,1995,22981.0
+Turkey,1996,20212.0
+Turkey,1997,25685.0
+Turkey,1998,25501.0
+Turkey,1999,22088.0
+Turkey,2000,18038.0
+Turkey,2001,17263.0
+Turkey,2002,18043.0
+Turkey,2003,17923.0
+Turkey,2004,17543.0
+Turkey,2005,19744.0
+Turkey,2006,19629.0
+Turkey,2007,18878.0
+Turkey,2008,17603.0
+Turkey,2009,16771.0
+Turkey,2010,15879.0
+Turkey,2011,15054.0
+Turkey,2012,14139.0
+Turkey,2013,13170.0
+Turkey,2014,13108.0
+Turkey,2015,12550.0
+Turkey,2016,12186.0
+Turkey,2017,11821.0
+Turkey,2018,11576.0
+Turkmenistan,1980,1677.0
+Turkmenistan,1981,1625.0
+Turkmenistan,1982,1559.0
+Turkmenistan,1983,1541.0
+Turkmenistan,1984,1604.0
+Turkmenistan,1985,1607.0
+Turkmenistan,1986,1614.0
+Turkmenistan,1987,1956.0
+Turkmenistan,1988,1904.0
+Turkmenistan,1989,2169.0
+Turkmenistan,1990,2325.0
+Turkmenistan,1991,2358.0
+Turkmenistan,1992,2074.0
+Turkmenistan,1993,2751.0
+Turkmenistan,1995,1939.0
+Turkmenistan,1996,2072.0
+Turkmenistan,1997,3438.0
+Turkmenistan,1998,3839.0
+Turkmenistan,1999,4092.0
+Turkmenistan,2000,4038.0
+Turkmenistan,2001,3948.0
+Turkmenistan,2002,3671.0
+Turkmenistan,2003,4329.0
+Turkmenistan,2004,3382.0
+Turkmenistan,2005,3191.0
+Turkmenistan,2006,3223.0
+Turkmenistan,2007,3428.0
+Turkmenistan,2008,3757.0
+Turkmenistan,2009,3157.0
+Turkmenistan,2010,3230.0
+Turkmenistan,2011,2731.0
+Turkmenistan,2012,2937.0
+Turkmenistan,2013,3047.0
+Turkmenistan,2014,2537.0
+Turkmenistan,2015,2191.0
+Turkmenistan,2016,2068.0
+Turkmenistan,2017,1968.0
+Turkmenistan,2018,2157.0
+Turks and Caicos Islands,1980,2.0
+Turks and Caicos Islands,1982,2.0
+Turks and Caicos Islands,1983,5.0
+Turks and Caicos Islands,1985,4.0
+Turks and Caicos Islands,1986,2.0
+Turks and Caicos Islands,1987,12.0
+Turks and Caicos Islands,1999,17.0
+Turks and Caicos Islands,2001,3.0
+Turks and Caicos Islands,2002,3.0
+Turks and Caicos Islands,2003,6.0
+Turks and Caicos Islands,2006,7.0
+Turks and Caicos Islands,2010,6.0
+Turks and Caicos Islands,2011,9.0
+Turks and Caicos Islands,2012,8.0
+Turks and Caicos Islands,2013,2.0
+Turks and Caicos Islands,2014,1.0
+Turks and Caicos Islands,2015,2.0
+Turks and Caicos Islands,2016,2.0
+Turks and Caicos Islands,2017,4.0
+Turks and Caicos Islands,2018,2.0
+Tuvalu,1980,33.0
+Tuvalu,1981,18.0
+Tuvalu,1982,12.0
+Tuvalu,1983,23.0
+Tuvalu,1984,9.0
+Tuvalu,1985,32.0
+Tuvalu,1986,27.0
+Tuvalu,1987,22.0
+Tuvalu,1988,24.0
+Tuvalu,1989,26.0
+Tuvalu,1990,23.0
+Tuvalu,1991,30.0
+Tuvalu,1992,30.0
+Tuvalu,1993,28.0
+Tuvalu,1994,19.0
+Tuvalu,1995,36.0
+Tuvalu,1998,18.0
+Tuvalu,1999,14.0
+Tuvalu,2000,16.0
+Tuvalu,2001,16.0
+Tuvalu,2002,13.0
+Tuvalu,2003,31.0
+Tuvalu,2005,12.0
+Tuvalu,2006,9.0
+Tuvalu,2007,18.0
+Tuvalu,2008,17.0
+Tuvalu,2009,18.0
+Tuvalu,2010,14.0
+Tuvalu,2011,12.0
+Tuvalu,2012,19.0
+Tuvalu,2013,18.0
+Tuvalu,2014,15.0
+Tuvalu,2015,20.0
+Tuvalu,2016,20.0
+Tuvalu,2017,23.0
+Tuvalu,2018,27.0
+Uganda,1980,1058.0
+Uganda,1981,1170.0
+Uganda,1982,497.0
+Uganda,1983,2029.0
+Uganda,1986,1392.0
+Uganda,1987,1464.0
+Uganda,1988,3066.0
+Uganda,1989,1045.0
+Uganda,1990,14740.0
+Uganda,1991,19016.0
+Uganda,1992,20662.0
+Uganda,1993,21579.0
+Uganda,1994,26994.0
+Uganda,1995,25316.0
+Uganda,1996,27196.0
+Uganda,1997,28349.0
+Uganda,1998,29228.0
+Uganda,1999,31597.0
+Uganda,2000,30372.0
+Uganda,2001,36829.0
+Uganda,2002,40695.0
+Uganda,2003,42891.0
+Uganda,2004,43721.0
+Uganda,2005,41040.0
+Uganda,2006,40782.0
+Uganda,2007,40909.0
+Uganda,2008,42178.0
+Uganda,2009,41703.0
+Uganda,2010,42885.0
+Uganda,2011,46306.0
+Uganda,2012,44663.0
+Uganda,2013,45549.0
+Uganda,2014,44187.0
+Uganda,2015,41912.0
+Uganda,2016,43413.0
+Uganda,2017,45794.0
+Uganda,2018,55835.0
+Ukraine,1980,26095.0
+Ukraine,1981,25646.0
+Ukraine,1982,24710.0
+Ukraine,1983,24216.0
+Ukraine,1984,24356.0
+Ukraine,1985,24058.0
+Ukraine,1986,22946.0
+Ukraine,1987,22145.0
+Ukraine,1988,20744.0
+Ukraine,1989,20182.0
+Ukraine,1990,16465.0
+Ukraine,1991,16713.0
+Ukraine,1992,18140.0
+Ukraine,1993,19964.0
+Ukraine,1994,20622.0
+Ukraine,1995,21459.0
+Ukraine,1996,23414.0
+Ukraine,1997,28344.0
+Ukraine,1998,27763.0
+Ukraine,1999,32879.0
+Ukraine,2000,32945.0
+Ukraine,2001,36784.0
+Ukraine,2002,40175.0
+Ukraine,2003,77702.0
+Ukraine,2005,39608.0
+Ukraine,2006,41265.0
+Ukraine,2007,37517.0
+Ukraine,2008,37832.0
+Ukraine,2009,36075.0
+Ukraine,2010,33857.0
+Ukraine,2011,34237.0
+Ukraine,2012,40990.0
+Ukraine,2013,36510.0
+Ukraine,2014,31701.0
+Ukraine,2015,30151.0
+Ukraine,2016,29052.0
+Ukraine,2017,27229.0
+Ukraine,2018,26512.0
+United Arab Emirates,1980,522.0
+United Arab Emirates,1981,638.0
+United Arab Emirates,1982,597.0
+United Arab Emirates,1983,507.0
+United Arab Emirates,1984,534.0
+United Arab Emirates,1985,568.0
+United Arab Emirates,1986,464.0
+United Arab Emirates,1987,818.0
+United Arab Emirates,1988,339.0
+United Arab Emirates,1989,308.0
+United Arab Emirates,1990,285.0
+United Arab Emirates,1991,234.0
+United Arab Emirates,1992,227.0
+United Arab Emirates,1994,426.0
+United Arab Emirates,1996,507.0
+United Arab Emirates,1998,773.0
+United Arab Emirates,1999,66.0
+United Arab Emirates,2000,115.0
+United Arab Emirates,2001,74.0
+United Arab Emirates,2002,90.0
+United Arab Emirates,2003,117.0
+United Arab Emirates,2004,92.0
+United Arab Emirates,2005,103.0
+United Arab Emirates,2006,90.0
+United Arab Emirates,2007,97.0
+United Arab Emirates,2008,93.0
+United Arab Emirates,2009,116.0
+United Arab Emirates,2010,131.0
+United Arab Emirates,2011,103.0
+United Arab Emirates,2012,79.0
+United Arab Emirates,2013,82.0
+United Arab Emirates,2014,60.0
+United Arab Emirates,2015,63.0
+United Arab Emirates,2016,64.0
+United Arab Emirates,2017,66.0
+United Arab Emirates,2018,86.0
+United Kingdom,1980,10488.0
+United Kingdom,1981,9290.0
+United Kingdom,1982,8436.0
+United Kingdom,1983,7814.0
+United Kingdom,1984,7026.0
+United Kingdom,1985,6666.0
+United Kingdom,1986,6841.0
+United Kingdom,1987,5732.0
+United Kingdom,1988,5793.0
+United Kingdom,1989,6059.0
+United Kingdom,1990,5908.0
+United Kingdom,1991,6088.0
+United Kingdom,1992,6411.0
+United Kingdom,1993,6481.0
+United Kingdom,1994,6196.0
+United Kingdom,1995,6176.0
+United Kingdom,1996,6238.0
+United Kingdom,1997,6355.0
+United Kingdom,1998,6176.0
+United Kingdom,1999,6183.0
+United Kingdom,2000,6220.0
+United Kingdom,2001,6027.0
+United Kingdom,2002,6889.0
+United Kingdom,2003,7128.0
+United Kingdom,2004,7039.0
+United Kingdom,2005,8173.0
+United Kingdom,2006,8261.0
+United Kingdom,2007,7981.0
+United Kingdom,2008,8242.0
+United Kingdom,2009,8101.0
+United Kingdom,2010,7822.0
+United Kingdom,2011,8407.0
+United Kingdom,2012,8269.0
+United Kingdom,2013,7384.0
+United Kingdom,2014,6622.0
+United Kingdom,2015,5854.0
+United Kingdom,2016,5793.0
+United Kingdom,2017,5248.0
+United Kingdom,2018,4775.0
+United States,1980,27749.0
+United States,1981,27373.0
+United States,1982,25520.0
+United States,1983,23846.0
+United States,1984,22255.0
+United States,1985,22201.0
+United States,1986,22768.0
+United States,1987,22517.0
+United States,1988,22436.0
+United States,1989,23495.0
+United States,1990,25701.0
+United States,1991,26283.0
+United States,1992,26673.0
+United States,1993,25107.0
+United States,1994,24205.0
+United States,1995,22728.0
+United States,1996,21210.0
+United States,1997,19751.0
+United States,1998,18287.0
+United States,1999,17501.0
+United States,2000,16310.0
+United States,2001,15945.0
+United States,2002,15056.0
+United States,2003,14838.0
+United States,2004,14502.0
+United States,2005,14080.0
+United States,2006,13779.0
+United States,2007,13299.0
+United States,2008,12904.0
+United States,2009,11545.0
+United States,2010,11181.0
+United States,2011,10521.0
+United States,2012,9945.0
+United States,2013,9115.0
+United States,2014,8949.0
+United States,2015,9058.0
+United States,2016,8814.0
+United States,2017,8662.0
+United States,2018,8561.0
+Uruguay,1980,1874.0
+Uruguay,1981,1699.0
+Uruguay,1982,1450.0
+Uruguay,1983,1359.0
+Uruguay,1984,1389.0
+Uruguay,1985,1201.0
+Uruguay,1986,1082.0
+Uruguay,1987,1023.0
+Uruguay,1988,951.0
+Uruguay,1989,987.0
+Uruguay,1990,886.0
+Uruguay,1991,759.0
+Uruguay,1992,699.0
+Uruguay,1993,689.0
+Uruguay,1994,666.0
+Uruguay,1995,625.0
+Uruguay,1996,701.0
+Uruguay,1997,708.0
+Uruguay,1998,668.0
+Uruguay,1999,627.0
+Uruguay,2000,645.0
+Uruguay,2001,689.0
+Uruguay,2002,536.0
+Uruguay,2003,643.0
+Uruguay,2004,727.0
+Uruguay,2005,622.0
+Uruguay,2006,557.0
+Uruguay,2007,607.0
+Uruguay,2008,686.0
+Uruguay,2009,704.0
+Uruguay,2010,699.0
+Uruguay,2011,817.0
+Uruguay,2012,808.0
+Uruguay,2013,881.0
+Uruguay,2014,862.0
+Uruguay,2015,900.0
+Uruguay,2016,879.0
+Uruguay,2017,933.0
+Uruguay,2018,1002.0
+Uzbekistan,1980,9163.0
+Uzbekistan,1981,9682.0
+Uzbekistan,1982,8697.0
+Uzbekistan,1983,8817.0
+Uzbekistan,1984,8544.0
+Uzbekistan,1985,8717.0
+Uzbekistan,1986,9427.0
+Uzbekistan,1987,9794.0
+Uzbekistan,1988,10134.0
+Uzbekistan,1989,10632.0
+Uzbekistan,1990,9414.0
+Uzbekistan,1992,9370.0
+Uzbekistan,1993,9774.0
+Uzbekistan,1994,14890.0
+Uzbekistan,1995,9866.0
+Uzbekistan,1996,11919.0
+Uzbekistan,1997,13352.0
+Uzbekistan,1998,14558.0
+Uzbekistan,1999,15080.0
+Uzbekistan,2000,15750.0
+Uzbekistan,2001,17391.0
+Uzbekistan,2002,20588.0
+Uzbekistan,2003,24185.0
+Uzbekistan,2004,20289.0
+Uzbekistan,2005,21513.0
+Uzbekistan,2006,23900.0
+Uzbekistan,2007,19779.0
+Uzbekistan,2008,17176.0
+Uzbekistan,2009,19973.0
+Uzbekistan,2010,16883.0
+Uzbekistan,2011,15345.0
+Uzbekistan,2012,14832.0
+Uzbekistan,2013,20812.0
+Uzbekistan,2014,18345.0
+Uzbekistan,2015,16315.0
+Uzbekistan,2016,16050.0
+Uzbekistan,2017,16842.0
+Uzbekistan,2018,16413.0
+Vanuatu,1980,178.0
+Vanuatu,1981,92.0
+Vanuatu,1982,173.0
+Vanuatu,1983,196.0
+Vanuatu,1984,188.0
+Vanuatu,1985,124.0
+Vanuatu,1986,131.0
+Vanuatu,1987,90.0
+Vanuatu,1988,118.0
+Vanuatu,1989,144.0
+Vanuatu,1990,140.0
+Vanuatu,1991,230.0
+Vanuatu,1992,193.0
+Vanuatu,1993,114.0
+Vanuatu,1994,152.0
+Vanuatu,1995,79.0
+Vanuatu,1996,126.0
+Vanuatu,1997,184.0
+Vanuatu,1998,178.0
+Vanuatu,1999,120.0
+Vanuatu,2000,152.0
+Vanuatu,2001,175.0
+Vanuatu,2002,101.0
+Vanuatu,2003,105.0
+Vanuatu,2004,115.0
+Vanuatu,2005,76.0
+Vanuatu,2006,130.0
+Vanuatu,2007,122.0
+Vanuatu,2008,103.0
+Vanuatu,2009,134.0
+Vanuatu,2010,116.0
+Vanuatu,2011,110.0
+Vanuatu,2012,125.0
+Vanuatu,2013,123.0
+Vanuatu,2014,112.0
+Vanuatu,2015,136.0
+Vanuatu,2016,100.0
+Vanuatu,2017,91.0
+Vanuatu,2018,90.0
+Venezuela,1980,4233.0
+Venezuela,1981,4093.0
+Venezuela,1982,4159.0
+Venezuela,1983,4266.0
+Venezuela,1984,4737.0
+Venezuela,1985,4822.0
+Venezuela,1986,4974.0
+Venezuela,1987,4954.0
+Venezuela,1988,4557.0
+Venezuela,1989,4524.0
+Venezuela,1990,5457.0
+Venezuela,1991,5216.0
+Venezuela,1992,5444.0
+Venezuela,1993,5169.0
+Venezuela,1994,4877.0
+Venezuela,1995,5578.0
+Venezuela,1996,5650.0
+Venezuela,1997,5984.0
+Venezuela,1998,6273.0
+Venezuela,1999,6598.0
+Venezuela,2000,6466.0
+Venezuela,2001,6251.0
+Venezuela,2002,6204.0
+Venezuela,2003,6734.0
+Venezuela,2004,6808.0
+Venezuela,2005,6847.0
+Venezuela,2006,6705.0
+Venezuela,2007,6456.0
+Venezuela,2008,6408.0
+Venezuela,2009,6474.0
+Venezuela,2010,6451.0
+Venezuela,2011,6282.0
+Venezuela,2012,6495.0
+Venezuela,2013,6555.0
+Venezuela,2014,6392.0
+Venezuela,2015,7136.0
+Venezuela,2016,8197.0
+Venezuela,2017,10647.0
+Venezuela,2018,11017.0
+Vietnam,1980,43062.0
+Vietnam,1981,43506.0
+Vietnam,1982,51206.0
+Vietnam,1983,43185.0
+Vietnam,1984,43875.0
+Vietnam,1985,46941.0
+Vietnam,1986,47557.0
+Vietnam,1987,55505.0
+Vietnam,1988,52463.0
+Vietnam,1989,52270.0
+Vietnam,1990,50203.0
+Vietnam,1991,59784.0
+Vietnam,1992,56594.0
+Vietnam,1993,52994.0
+Vietnam,1994,51763.0
+Vietnam,1995,55739.0
+Vietnam,1996,74711.0
+Vietnam,1997,77838.0
+Vietnam,1998,87468.0
+Vietnam,1999,88879.0
+Vietnam,2000,89792.0
+Vietnam,2001,90728.0
+Vietnam,2002,95711.0
+Vietnam,2003,92741.0
+Vietnam,2004,98173.0
+Vietnam,2005,94916.0
+Vietnam,2006,97363.0
+Vietnam,2007,97400.0
+Vietnam,2008,97772.0
+Vietnam,2009,96861.0
+Vietnam,2010,97448.0
+Vietnam,2011,98804.0
+Vietnam,2012,102112.0
+Vietnam,2013,100395.0
+Vietnam,2014,100349.0
+Vietnam,2015,100780.0
+Vietnam,2016,102097.0
+Vietnam,2017,102725.0
+Vietnam,2018,99658.0
+Wallis and Futuna,1980,23.0
+Wallis and Futuna,1981,24.0
+Wallis and Futuna,1982,5.0
+Wallis and Futuna,1983,17.0
+Wallis and Futuna,1984,14.0
+Wallis and Futuna,1985,14.0
+Wallis and Futuna,1987,34.0
+Wallis and Futuna,1988,1.0
+Wallis and Futuna,1989,30.0
+Wallis and Futuna,1991,22.0
+Wallis and Futuna,1992,4.0
+Wallis and Futuna,1993,11.0
+Wallis and Futuna,1994,11.0
+Wallis and Futuna,1995,6.0
+Wallis and Futuna,1996,8.0
+Wallis and Futuna,1997,14.0
+Wallis and Futuna,2001,1.0
+Wallis and Futuna,2002,19.0
+Wallis and Futuna,2003,17.0
+Wallis and Futuna,2005,7.0
+Wallis and Futuna,2007,2.0
+Wallis and Futuna,2009,9.0
+Wallis and Futuna,2011,2.0
+Wallis and Futuna,2013,2.0
+Yemen,1988,3446.0
+Yemen,1989,4913.0
+Yemen,1990,4650.0
+Yemen,1991,6844.0
+Yemen,1992,10113.0
+Yemen,1993,11076.0
+Yemen,1994,11510.0
+Yemen,1995,14428.0
+Yemen,1996,14364.0
+Yemen,1997,12013.0
+Yemen,1998,12383.0
+Yemen,1999,13085.0
+Yemen,2000,13651.0
+Yemen,2001,13029.0
+Yemen,2002,11677.0
+Yemen,2003,10413.0
+Yemen,2004,10016.0
+Yemen,2005,9063.0
+Yemen,2006,8468.0
+Yemen,2007,8427.0
+Yemen,2008,8290.0
+Yemen,2009,8562.0
+Yemen,2010,8916.0
+Yemen,2011,8636.0
+Yemen,2012,9867.0
+Yemen,2013,10325.0
+Yemen,2014,9628.0
+Yemen,2015,7654.0
+Yemen,2016,9412.0
+Yemen,2017,9693.0
+Yemen,2018,9743.0
+Zambia,1980,5321.0
+Zambia,1981,6162.0
+Zambia,1982,6525.0
+Zambia,1983,6860.0
+Zambia,1984,7272.0
+Zambia,1985,8246.0
+Zambia,1986,8716.0
+Zambia,1987,10025.0
+Zambia,1988,12876.0
+Zambia,1989,14266.0
+Zambia,1990,16863.0
+Zambia,1991,23373.0
+Zambia,1992,25448.0
+Zambia,1993,30496.0
+Zambia,1994,35222.0
+Zambia,1995,35958.0
+Zambia,1996,40417.0
+Zambia,1999,45240.0
+Zambia,2000,49806.0
+Zambia,2001,46259.0
+Zambia,2002,54220.0
+Zambia,2003,57601.0
+Zambia,2004,54106.0
+Zambia,2005,49576.0
+Zambia,2006,47790.0
+Zambia,2007,46320.0
+Zambia,2008,43686.0
+Zambia,2009,44879.0
+Zambia,2010,44154.0
+Zambia,2011,43583.0
+Zambia,2012,40726.0
+Zambia,2013,40638.0
+Zambia,2014,37931.0
+Zambia,2015,36741.0
+Zambia,2016,38326.0
+Zambia,2017,36010.0
+Zambia,2018,35071.0
+Zimbabwe,1980,4057.0
+Zimbabwe,1981,4051.0
+Zimbabwe,1982,4577.0
+Zimbabwe,1983,3881.0
+Zimbabwe,1984,5694.0
+Zimbabwe,1985,4759.0
+Zimbabwe,1986,5233.0
+Zimbabwe,1987,5848.0
+Zimbabwe,1988,6002.0
+Zimbabwe,1989,6822.0
+Zimbabwe,1990,9132.0
+Zimbabwe,1991,11710.0
+Zimbabwe,1992,16237.0
+Zimbabwe,1993,20125.0
+Zimbabwe,1994,23959.0
+Zimbabwe,1995,30831.0
+Zimbabwe,1996,35735.0
+Zimbabwe,1997,43762.0
+Zimbabwe,1998,47077.0
+Zimbabwe,1999,50138.0
+Zimbabwe,2000,50855.0
+Zimbabwe,2001,56222.0
+Zimbabwe,2002,59170.0
+Zimbabwe,2003,57117.0
+Zimbabwe,2004,56162.0
+Zimbabwe,2005,50454.0
+Zimbabwe,2006,44328.0
+Zimbabwe,2007,40277.0
+Zimbabwe,2008,36650.0
+Zimbabwe,2009,42971.0
+Zimbabwe,2010,44209.0
+Zimbabwe,2011,38404.0
+Zimbabwe,2012,35760.0
+Zimbabwe,2013,32899.0
+Zimbabwe,2014,29653.0
+Zimbabwe,2015,26990.0
+Zimbabwe,2016,26618.0
+Zimbabwe,2017,25848.0
+Zimbabwe,2018,25204.0

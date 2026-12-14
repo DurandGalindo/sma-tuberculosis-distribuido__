@@ -1,0 +1,99 @@
+# Ejecutar desde la carpeta raíz del proyecto:
+# docker compose -f distribuido/docker-compose.yml up --build -d
+
+x-entorno: &entorno
+  RABBIT_URL: amqp://sma:sma@rabbitmq:5672/%2F
+  DATABASE_URL: postgresql+psycopg2://sma:sma@postgres:5432/sma_tb
+  S3_ENDPOINT: http://minio:9000
+  S3_BUCKET: modelos
+  S3_ACCESS_KEY: sma-admin
+  S3_SECRET_KEY: sma-secreto-123
+  DATOS_DIR: /datos
+
+x-servicio: &servicio
+  build:
+    context: ..
+    dockerfile: distribuido/Dockerfile
+  image: sma-tb:latest
+  environment: *entorno
+  restart: unless-stopped
+  depends_on:
+    rabbitmq: {condition: service_healthy}
+    postgres: {condition: service_healthy}
+    minio: {condition: service_healthy}
+
+x-salud-api: &salud-api
+  test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+  interval: 15s
+  timeout: 5s
+  retries: 5
+  start_period: 30s
+
+services:
+  rabbitmq:
+    image: rabbitmq:3.13-management
+    environment: {RABBITMQ_DEFAULT_USER: sma, RABBITMQ_DEFAULT_PASS: sma}
+    ports: ["15672:15672"]
+    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"], interval: 10s, retries: 10}
+
+  postgres:
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: sma, POSTGRES_PASSWORD: sma, POSTGRES_DB: sma_tb}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U sma -d sma_tb"], interval: 5s, retries: 10}
+
+  minio:
+    image: dappros/minio:RELEASE.2025-09-07T16-13-09Z
+    command: server /data --console-address ":9001"
+    environment: {MINIO_ROOT_USER: sma-admin, MINIO_ROOT_PASSWORD: sma-secreto-123}
+    ports: ["9001:9001"]
+    volumes: [minio:/data]
+    healthcheck: {test: ["CMD", "mc", "ready", "local"], interval: 5s, retries: 10}
+
+  inferencia:
+    <<: *servicio
+    command: uvicorn servicios.inferencia.app:app --host 0.0.0.0 --port 8000
+    healthcheck: *salud-api
+    deploy: {replicas: 2}
+
+  xai:
+    <<: *servicio
+    command: uvicorn servicios.xai.app:app --host 0.0.0.0 --port 8000
+    healthcheck: *salud-api
+
+  monitoreo:
+    <<: *servicio
+    command: uvicorn servicios.monitoreo.app:app --host 0.0.0.0 --port 8000
+    healthcheck: *salud-api
+
+  ingesta:
+    <<: *servicio
+    command: uvicorn servicios.ingesta.app:app --host 0.0.0.0 --port 8000
+    healthcheck: *salud-api
+    volumes: [datos:/datos]
+
+  worker:
+    <<: *servicio
+    command: python -m servicios.worker.worker
+    volumes: [datos:/datos]
+
+  frontend:
+    <<: *servicio
+    command: >
+      sh -c "python -m servicios.comun.sincronizar --loop &
+             sleep 5 && streamlit run /app/app_streamlit_tbc.py --server.port 8501 --server.address 0.0.0.0
+             --server.enableCORS false --server.enableXsrfProtection false"
+    environment:
+      <<: *entorno
+      SMA_OUT: /tmp/sma-cache/actual
+
+  gateway:
+    image: nginx:1.27-alpine
+    ports: ["8080:80"]
+    volumes: ["./gateway/nginx.conf:/etc/nginx/conf.d/default.conf:ro"]
+    depends_on: [inferencia, xai, monitoreo, ingesta, frontend]
+
+volumes:
+  pgdata:
+  minio:
+  datos:

@@ -1,0 +1,4 @@
+Modelo,MAE_promedio,RMSE_promedio,R2_promedio
+Ridge Regression,3950.44,14131.67,0.953
+Extra Trees Regressor,9118.49,41531.16,0.7949
+AdaBoost Regressor,12120.46,31325.63,0.7875

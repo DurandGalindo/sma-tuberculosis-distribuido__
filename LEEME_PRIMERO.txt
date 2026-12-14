@@ -1,0 +1,68 @@
+============================================================
+  SISTEMA MULTIAGENTE - TUBERCULOSIS (WHO 2019)
+  UNMSM - FISI - Grupo 6
+  ==> LÉEME PRIMERO  (versión para entrenar EN VIVO) <==
+============================================================
+
+Este paquete está pensado para que ENTRENES el pipeline en vivo
+y luego abras la app. Son DOS pasos, en orden.
+
+REQUISITO: tener Python instalado.
+  Descárgalo de https://www.python.org/downloads/  y al instalar
+  MARCA la casilla "Add Python to PATH".
+
+
+------------------------------------------------------------
+  PASO 1 · ENTRENAR EL PIPELINE (los 6 agentes en vivo)
+------------------------------------------------------------
+  Windows  : doble clic en  1_ENTRENAR_pipeline_Windows.bat
+  Mac/Linux: en terminal     bash 1_entrenar_pipeline_Mac_Linux.sh
+
+  Verás a cada agente trabajar en pantalla (Recolección,
+  Preprocesamiento, Núcleo, Inferencia, XAI, Dashboard) y al
+  final se crea la carpeta "salidas_sma" con los resultados.
+
+  -> No necesitas escribir el nombre del CSV: el sistema lo
+     detecta solo dentro de esta carpeta.
+
+
+------------------------------------------------------------
+  PASO 2 · ABRIR LA APP INTERACTIVA
+------------------------------------------------------------
+  Windows  : doble clic en  2_ABRIR_app_Windows.bat
+  Mac/Linux: en terminal     bash 2_abrir_app_Mac_Linux.sh
+
+  Se abre el dashboard en el navegador. Allí podrás:
+    * Predictor en vivo: elegir país y año y PREDECIR casos.
+    * Comparar los 3 modelos (Ridge, Extra Trees, AdaBoost).
+    * Ver la explicabilidad SHAP.
+    * Filtrar y descargar predicciones.
+
+  Para cerrar la app: vuelve a la ventana negra y Ctrl + C.
+
+
+------------------------------------------------------------
+  SI PREFIERES COMANDOS MANUALES (PowerShell)
+------------------------------------------------------------
+  pip install -r requirements.txt
+  python sma_tuberculosis.py
+  streamlit run app_streamlit_tbc.py
+
+
+CONTENIDO
+------------------------------------------------------------
+  sma_tuberculosis.py ........ pipeline de los 6 agentes
+  app_streamlit_tbc.py ....... app interactiva (Agente 6)
+  dashboard_builder.py ....... genera el dashboard HTML
+  requirements.txt ........... dependencias
+  README.md .................. documentación completa
+  Global_Tuberculosis_..._2019_.csv  datos de la OMS
+  1_ENTRENAR_pipeline_Windows.bat / .sh
+  2_ABRIR_app_Windows.bat / .sh
+
+  (La carpeta "salidas_sma" se CREA al ejecutar el Paso 1.)
+
+------------------------------------------------------------
+  Nota académica: sistema estrictamente académico y
+  experimental. No reemplaza el criterio médico.
+============================================================

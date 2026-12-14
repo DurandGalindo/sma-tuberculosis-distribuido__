@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SMA Tuberculosis · Consola de vigilancia · WHO 2019</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root{
+  --paper:#F7F6F2; --panel:#FFFFFF; --ink:#13211F; --ink-soft:#34403E;
+  --teal:#0E6E6E; --teal-deep:#0A4F4F; --teal-wash:#0e6e6e1a;
+  --amber:#B45309; --coral:#B91C1C; --moss:#6B7A78; --moss-200:#A9B7B3;
+  --hair:#E4E2DA; --hair-strong:#D2CFC4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:'Inter',system-ui,sans-serif; font-size:15px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.mono{font-family:'JetBrains Mono',monospace}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+
+/* ---------- top bar ---------- */
+.masthead{border-bottom:1.5px solid var(--ink);background:var(--paper)}
+.masthead .wrap{display:flex;align-items:baseline;justify-content:space-between;
+  padding:14px 28px;gap:16px;flex-wrap:wrap}
+.brand{font-family:'Space Grotesk','Inter',sans-serif;font-weight:700;letter-spacing:-.02em;font-size:15px}
+.brand b{color:var(--teal-deep)}
+.masthead .meta{font-family:'JetBrains Mono';font-size:11.5px;color:var(--moss);
+  text-transform:uppercase;letter-spacing:.08em}
+
+/* ---------- hero ---------- */
+.hero{padding:46px 0 30px;border-bottom:1px solid var(--hair-strong)}
+.eyebrow{font-family:'JetBrains Mono';font-size:12px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--teal-deep);margin:0 0 14px}
+.hero h1{font-family:'Space Grotesk','Inter',sans-serif;font-weight:700;letter-spacing:-.025em;
+  font-size:clamp(30px,5vw,52px);line-height:1.04;margin:0 0 18px;max-width:18ch}
+.hero p.lede{font-size:17px;color:var(--ink-soft);max-width:62ch;margin:0 0 26px}
+.hero .source{font-family:'JetBrains Mono';font-size:12px;color:var(--moss);
+  display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid var(--hair);
+  padding-top:16px;margin-top:4px}
+.hero .source b{color:var(--ink)}
+
+/* ---------- agent flow strip (signature) ---------- */
+.flow{background:var(--ink);color:var(--paper);padding:22px 0}
+.flow .wrap{display:flex;align-items:stretch;gap:0;overflow-x:auto}
+.node{flex:1;min-width:118px;padding:4px 14px;position:relative}
+.node:not(:last-child)::after{content:"";position:absolute;right:-1px;top:50%;
+  width:14px;height:14px;border-top:1.5px solid var(--moss-200);
+  border-right:1.5px solid var(--moss-200);transform:translateY(-50%) rotate(45deg)}
+.node .n{font-family:'JetBrains Mono';font-size:11px;color:var(--moss-200);
+  letter-spacing:.1em}
+.node .t{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;font-size:13.5px;
+  margin-top:4px;line-height:1.25}
+.node .d{font-size:11.5px;color:#B7C4C0;margin-top:3px;line-height:1.3}
+.node.core{background:#0d2b29;border-radius:6px}
+
+/* ---------- sections ---------- */
+section{padding:48px 0;border-bottom:1px solid var(--hair-strong)}
+.shead{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.shead .num{font-family:'JetBrains Mono';font-size:13px;color:var(--teal-deep);
+  font-weight:600}
+.shead h2{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;letter-spacing:-.02em;
+  font-size:25px;margin:0}
+.snote{color:var(--moss);font-size:14px;max-width:64ch;margin:0 0 26px}
+
+/* ---------- KPI row ---------- */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:30px}
+.kpi{background:var(--panel);border:1px solid var(--hair-strong);border-radius:10px;
+  padding:18px 18px 16px}
+.kpi .k{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--moss)}
+.kpi .v{font-family:'Space Grotesk','Inter',sans-serif;font-weight:700;font-size:30px;
+  color:var(--teal-deep);margin-top:6px;letter-spacing:-.02em}
+.kpi .s{font-size:12px;color:var(--moss);margin-top:2px}
+
+/* ---------- model cards ---------- */
+.models{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mcard{background:var(--panel);border:1px solid var(--hair-strong);border-radius:12px;
+  padding:20px;position:relative}
+.mcard.best{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal),
+  0 10px 30px -16px var(--teal-deep)}
+.mcard h4{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;font-size:17px;margin:0 0 2px}
+.mcard .tipo{font-family:'JetBrains Mono';font-size:11.5px;color:var(--moss);
+  margin:0 0 16px;text-transform:uppercase;letter-spacing:.06em}
+.mcard dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;margin:0}
+.mcard dt{font-size:11px;color:var(--moss);text-transform:uppercase;letter-spacing:.05em}
+.mcard dd{margin:2px 0 0;font-size:19px;font-weight:600;color:var(--ink)}
+.ribbon{position:absolute;top:14px;right:14px;background:var(--teal);color:#fff;
+  font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.12em;
+  padding:4px 8px;border-radius:4px;font-weight:600}
+
+/* ---------- chart grid ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--hair-strong);border-radius:12px;
+  padding:22px}
+.card h3{font-family:'Space Grotesk','Inter',sans-serif;font-weight:600;font-size:16px;margin:0 0 4px}
+.card .ch-note{font-size:12.5px;color:var(--moss);margin:0 0 16px}
+.chart{width:100%;height:auto;overflow:visible}
+.chart .lbl{font-family:'Inter';font-size:13px;font-weight:500;fill:var(--ink)}
+.chart .lbl.mono{font-family:'JetBrains Mono';font-size:12px}
+.chart .sub{font-family:'JetBrains Mono';font-size:10.5px;fill:var(--moss)}
+.chart .val{font-family:'JetBrains Mono';font-size:12px;font-weight:600;fill:var(--ink)}
+.chart .axis{font-family:'JetBrains Mono';font-size:10px;fill:var(--moss)}
+.chart .grid{stroke:var(--hair);stroke-width:1}
+
+/* ---------- predictions table ---------- */
+.filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.fbtn{font-family:'JetBrains Mono';font-size:11.5px;letter-spacing:.04em;
+  border:1px solid var(--hair-strong);background:var(--panel);color:var(--ink-soft);
+  padding:6px 12px;border-radius:20px;cursor:pointer;transition:.15s}
+.fbtn:hover{border-color:var(--teal)}
+.fbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tablewrap{background:var(--panel);border:1px solid var(--hair-strong);
+  border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+thead th{text-align:left;font-family:'JetBrains Mono';font-size:10.5px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--moss);
+  padding:13px 16px;border-bottom:1.5px solid var(--ink);background:var(--paper)}
+tbody td{padding:11px 16px;border-bottom:1px solid var(--hair)}
+tbody tr:hover{background:#0e6e6e0a}
+td.num{text-align:right}
+.pill{font-family:'JetBrains Mono';font-size:10px;font-weight:600;
+  padding:3px 9px;border-radius:20px;letter-spacing:.05em}
+.p-CRITICO{background:#fde7e7;color:var(--coral)}
+.p-ALTO{background:#fdeede;color:var(--amber)}
+.p-MEDIO{background:#e9f1ea;color:#2f6b46}
+.p-BAJO{background:#eef0f0;color:var(--moss)}
+
+/* ---------- xai banner ---------- */
+.xai{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start}
+.xai .blurb{background:var(--ink);color:var(--paper);border-radius:12px;padding:24px}
+.xai .blurb h3{font-family:'Space Grotesk','Inter',sans-serif;font-size:18px;margin:0 0 10px;color:#fff}
+.xai .blurb p{font-size:13.5px;color:#C3CFCB;margin:0 0 12px}
+.xai .blurb code{font-family:'JetBrains Mono';font-size:12px;background:#0d2b29;
+  padding:2px 7px;border-radius:5px;color:#7fded0}
+
+/* ---------- footer ---------- */
+footer{padding:40px 0 60px;color:var(--moss);font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.note{background:#fdeede;border:1px solid #f0d4b0;border-radius:10px;padding:16px 18px;
+  font-size:13px;color:#6b4317;margin-top:24px}
+
+@media(max-width:880px){
+  .kpis{grid-template-columns:1fr 1fr}
+  .models,.grid2,.xai{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference){
+  .node{animation:fade .5s ease both}
+  .node:nth-child(2){animation-delay:.06s}.node:nth-child(3){animation-delay:.12s}
+  .node:nth-child(4){animation-delay:.18s}.node:nth-child(5){animation-delay:.24s}
+  .node:nth-child(6){animation-delay:.30s}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="brand">SMA&middot;TB <b>/ Consola de vigilancia epidemiologica</b></div>
+    <div class="meta">UNMSM &middot; FISI &middot; Grupo 6 &middot; WHO 2019</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Sistema multiagente &middot; Machine Learning de regresion</p>
+    <h1>Estimacion cuantitativa de casos nuevos de tuberculosis</h1>
+    <p class="lede">Seis agentes especializados recolectan, depuran, modelan, deciden,
+    explican y visualizan las notificaciones historicas de TB de la OMS para estimar la
+    variable <b>c_newinc</b> &mdash; el total de casos nuevos, recaidas y casos con
+    historial de tratamiento previo desconocido.</p>
+    <div class="source">
+      <span><b>Dataset</b> Global Tuberculosis Report &middot; WHO 2019</span>
+      <span><b>Entidades</b> 217 paises</span>
+      <span><b>Periodo</b> 1980&ndash;2018</span>
+      <span><b>Registros</b> 7,645</span>
+      <span><b>Particion</b> 6,052 train / 1,514 test</span>
+    </div>
+  </div>
+</div>
+
+<!-- FIRMA: franja de flujo de agentes -->
+<div class="flow">
+  <div class="wrap">
+    <div class="node"><div class="n">01</div><div class="t">Recoleccion</div><div class="d">Carga e integra WHO 2019</div></div>
+    <div class="node"><div class="n">02</div><div class="t">Preprocesamiento</div><div class="d">Limpieza, anti-fuga, 80/20</div></div>
+    <div class="node core"><div class="n">3a&middot;3b&middot;3c</div><div class="t">Nucleo multiagente</div><div class="d">Regresion + espacial + temporal</div></div>
+    <div class="node"><div class="n">04</div><div class="t">Inferencia</div><div class="d">Selecciona y decide alertas</div></div>
+    <div class="node"><div class="n">05</div><div class="t">XAI / SHAP</div><div class="d">Explica las variables</div></div>
+    <div class="node"><div class="n">06</div><div class="t">Dashboard</div><div class="d">Este reporte interactivo</div></div>
+  </div>
+</div>
+
+<!-- RESULTADOS -->
+<section id="resultados">
+  <div class="wrap">
+    <div class="shead"><span class="num">01</span><h2>Modelo recomendado e indicadores</h2></div>
+    <p class="snote">El Agente 4 selecciona <b>Extra Trees Regressor</b> por presentar el menor RMSE
+    sobre el conjunto de prueba (20% no visto), con validacion cruzada K=5 sobre el
+    entrenamiento.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="k">R&sup2; prueba</div><div class="v">0.991</div><div class="s">varianza explicada</div></div>
+      <div class="kpi"><div class="k">CV-R&sup2; K=5</div><div class="v">0.980</div><div class="s">validacion cruzada</div></div>
+      <div class="kpi"><div class="k">RMSE</div><div class="v mono">10,892</div><div class="s">casos &middot; menor es mejor</div></div>
+      <div class="kpi"><div class="k">MAE</div><div class="v mono">1,994</div><div class="s">error absoluto medio</div></div>
+    </div>
+    <div class="models">
+        <article class="mcard ">
+          
+          <h4>Ridge Regression</h4>
+          <p class="tipo">Caja blanca</p>
+          <dl>
+            <div><dt>R&sup2;</dt><dd class="mono">0.973</dd></div>
+            <div><dt>CV-R&sup2;</dt><dd class="mono">0.972</dd></div>
+            <div><dt>RMSE</dt><dd class="mono">18,844</dd></div>
+            <div><dt>MAE</dt><dd class="mono">2,971</dd></div>
+          </dl>
+        </article>
+        <article class="mcard best">
+          <span class='ribbon'>RECOMENDADO</span>
+          <h4>Extra Trees Regressor</h4>
+          <p class="tipo">Caja negra</p>
+          <dl>
+            <div><dt>R&sup2;</dt><dd class="mono">0.991</dd></div>
+            <div><dt>CV-R&sup2;</dt><dd class="mono">0.980</dd></div>
+            <div><dt>RMSE</dt><dd class="mono">10,892</dd></div>
+            <div><dt>MAE</dt><dd class="mono">1,994</dd></div>
+          </dl>
+        </article>
+        <article class="mcard ">
+          
+          <h4>AdaBoost Regressor</h4>
+          <p class="tipo">Caja negra</p>
+          <dl>
+            <div><dt>R&sup2;</dt><dd class="mono">0.958</dd></div>
+            <div><dt>CV-R&sup2;</dt><dd class="mono">0.950</dd></div>
+            <div><dt>RMSE</dt><dd class="mono">23,638</dd></div>
+            <div><dt>MAE</dt><dd class="mono">10,045</dd></div>
+          </dl>
+        </article></div>
+  </div>
+</section>
+
+<!-- COMPARATIVA -->
+<section id="comparativa">
+  <div class="wrap">
+    <div class="shead"><span class="num">02</span><h2>Comparativa de modelos</h2></div>
+    <p class="snote">Tres modelos con distinto grado de interpretabilidad: Ridge como
+    linea base de caja blanca; Extra Trees y AdaBoost como ensambles de caja negra.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Coeficiente de determinacion R&sup2;</h3>
+        <p class="ch-note">Proporcion de varianza de c_newinc explicada (mayor es mejor).</p>
+        <svg viewBox="0 0 520 190" class="chart" role="img" aria-label="R2 por modelo">
+        <g transform="translate(0,14)">
+          <text x="0" y="20" class="lbl" fill="var(--ink)">Ridge Regression</text>
+          <text x="0" y="38" class="sub">Caja blanca</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="282.3" height="26" rx="4" fill="var(--moss-200)"/>
+          <text x="490.3" y="24" class="val">0.973</text>
+        </g>
+        <g transform="translate(0,68)">
+          <text x="0" y="20" class="lbl" fill="var(--teal-deep)">Extra Trees Regressor &#9733;</text>
+          <text x="0" y="38" class="sub">Caja negra</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="287.4" height="26" rx="4" fill="var(--teal)"/>
+          <text x="495.4" y="24" class="val">0.991</text>
+        </g>
+        <g transform="translate(0,122)">
+          <text x="0" y="20" class="lbl" fill="var(--ink)">AdaBoost Regressor</text>
+          <text x="0" y="38" class="sub">Caja negra</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="277.8" height="26" rx="4" fill="var(--moss-200)"/>
+          <text x="485.8" y="24" class="val">0.958</text>
+        </g></svg>
+      </div>
+      <div class="card">
+        <h3>Error cuadratico medio RMSE</h3>
+        <p class="ch-note">En unidades de casos (menor es mejor).</p>
+        <svg viewBox="0 0 520 190" class="chart" role="img" aria-label="RMSE por modelo">
+        <g transform="translate(0,14)">
+          <text x="0" y="20" class="lbl">Ridge Regression</text>
+          <text x="0" y="38" class="sub">RMSE en casos</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="231.2" height="26" rx="4" fill="var(--moss-200)"/>
+          <text x="439.2" y="24" class="val">18,844</text>
+        </g>
+        <g transform="translate(0,68)">
+          <text x="0" y="20" class="lbl">Extra Trees Regressor</text>
+          <text x="0" y="38" class="sub">RMSE en casos</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="133.6" height="26" rx="4" fill="var(--teal)"/>
+          <text x="341.6" y="24" class="val">10,892</text>
+        </g>
+        <g transform="translate(0,122)">
+          <text x="0" y="20" class="lbl">AdaBoost Regressor</text>
+          <text x="0" y="38" class="sub">RMSE en casos</text>
+          <rect x="200" y="6" width="290" height="26" rx="4" fill="var(--hair)"/>
+          <rect x="200" y="6" width="290.0" height="26" rx="4" fill="var(--moss-200)"/>
+          <text x="498.0" y="24" class="val">23,638</text>
+        </g></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESPACIAL + TEMPORAL -->
+<section id="agentes">
+  <div class="wrap">
+    <div class="shead"><span class="num">03</span><h2>Monitoreo espacial y propagacion temporal</h2></div>
+    <p class="snote">Salidas de los agentes 3b (agregacion territorial de la carga estimada)
+    y 3c (tendencia agregada de notificaciones a lo largo del tiempo).</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Carga estimada por pais &middot; Agente 3b</h3>
+        <p class="ch-note">Suma de casos estimados en el conjunto de prueba (top 8).</p>
+        <svg viewBox="0 0 560 280" class="chart" role="img" aria-label="Carga por pais">
+        <g transform="translate(0,12)">
+          <text x="0" y="16" class="lbl">India</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="310.0" height="16" rx="3" fill="var(--teal)"/>
+          <text x="518.0" y="15" class="val">11,274,037</text>
+        </g>
+        <g transform="translate(0,44)">
+          <text x="0" y="16" class="lbl">China</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="151.0" height="16" rx="3" fill="var(--teal)"/>
+          <text x="359.0" y="15" class="val">5,492,034</text>
+        </g>
+        <g transform="translate(0,76)">
+          <text x="0" y="16" class="lbl">Philippines</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="50.3" height="16" rx="3" fill="var(--teal)"/>
+          <text x="258.3" y="15" class="val">1,829,664</text>
+        </g>
+        <g transform="translate(0,108)">
+          <text x="0" y="16" class="lbl">South Africa</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="38.3" height="16" rx="3" fill="var(--teal)"/>
+          <text x="246.3" y="15" class="val">1,391,288</text>
+        </g>
+        <g transform="translate(0,140)">
+          <text x="0" y="16" class="lbl">Bangladesh</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="32.4" height="16" rx="3" fill="var(--teal)"/>
+          <text x="240.4" y="15" class="val">1,177,485</text>
+        </g>
+        <g transform="translate(0,172)">
+          <text x="0" y="16" class="lbl">Pakistan</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="23.4" height="16" rx="3" fill="var(--teal)"/>
+          <text x="231.4" y="15" class="val">851,880</text>
+        </g>
+        <g transform="translate(0,204)">
+          <text x="0" y="16" class="lbl">Vietnam</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="21.3" height="16" rx="3" fill="var(--teal)"/>
+          <text x="229.3" y="15" class="val">776,296</text>
+        </g>
+        <g transform="translate(0,236)">
+          <text x="0" y="16" class="lbl">Indonesia</text>
+          <rect x="200" y="3" width="310" height="16" rx="3" fill="var(--hair)"/>
+          <rect x="200" y="3" width="18.9" height="16" rx="3" fill="var(--teal)"/>
+          <text x="226.9" y="15" class="val">685,966</text>
+        </g></svg>
+      </div>
+      <div class="card">
+        <h3>Notificaciones por anio &middot; Agente 3c</h3>
+        <p class="ch-note">Total mundial de c_newinc agregado por anio.</p>
+        <svg viewBox="0 0 560 240" class="chart" role="img" aria-label="Serie temporal">
+      <line x1="56" y1="206.0" x2="544" y2="206.0" class="grid"/><text x="48" y="210.0" class="axis" text-anchor="end">0.0M</text><line x1="56" y1="159.0" x2="544" y2="159.0" class="grid"/><text x="48" y="163.0" class="axis" text-anchor="end">1.8M</text><line x1="56" y1="112.0" x2="544" y2="112.0" class="grid"/><text x="48" y="116.0" class="axis" text-anchor="end">3.7M</text><line x1="56" y1="65.0" x2="544" y2="65.0" class="grid"/><text x="48" y="69.0" class="axis" text-anchor="end">5.5M</text><line x1="56" y1="18.0" x2="544" y2="18.0" class="grid"/><text x="48" y="22.0" class="axis" text-anchor="end">7.3M</text><text x="56.0" y="224" class="axis" text-anchor="middle">1980</text><text x="120.2" y="224" class="axis" text-anchor="middle">1985</text><text x="184.4" y="224" class="axis" text-anchor="middle">1990</text><text x="248.6" y="224" class="axis" text-anchor="middle">1995</text><text x="312.8" y="224" class="axis" text-anchor="middle">2000</text><text x="377.1" y="224" class="axis" text-anchor="middle">2005</text><text x="441.3" y="224" class="axis" text-anchor="middle">2010</text><text x="505.5" y="224" class="axis" text-anchor="middle">2015</text>
+      <polygon points="56,206 56.0,141.4 68.8,139.0 81.7,134.7 94.5,135.1 107.4,134.3 120.2,130.2 133.1,125.6 145.9,120.6 158.7,114.5 171.6,113.1 184.4,109.8 197.3,110.3 210.1,125.7 222.9,127.9 235.8,124.3 248.6,118.5 261.5,112.0 274.3,115.4 287.2,112.1 300.0,107.7 312.8,109.6 325.7,107.0 338.5,100.5 351.4,89.6 364.2,81.9 377.1,73.6 389.9,66.7 402.7,62.1 415.6,58.3 428.4,55.5 441.3,57.0 454.1,55.9 466.9,57.0 479.8,58.6 492.6,50.0 505.5,47.6 518.3,42.5 531.2,42.7 544.0,27.0 544.0,206" fill="var(--teal-wash)"/>
+      <polyline points="56.0,141.4 68.8,139.0 81.7,134.7 94.5,135.1 107.4,134.3 120.2,130.2 133.1,125.6 145.9,120.6 158.7,114.5 171.6,113.1 184.4,109.8 197.3,110.3 210.1,125.7 222.9,127.9 235.8,124.3 248.6,118.5 261.5,112.0 274.3,115.4 287.2,112.1 300.0,107.7 312.8,109.6 325.7,107.0 338.5,100.5 351.4,89.6 364.2,81.9 377.1,73.6 389.9,66.7 402.7,62.1 415.6,58.3 428.4,55.5 441.3,57.0 454.1,55.9 466.9,57.0 479.8,58.6 492.6,50.0 505.5,47.6 518.3,42.5 531.2,42.7 544.0,27.0" fill="none" stroke="var(--teal-deep)" stroke-width="2.4"/>
+      <circle cx="56.0" cy="141.4" r="2.4" fill="var(--teal-deep)"/> <circle cx="68.8" cy="139.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="81.7" cy="134.7" r="2.4" fill="var(--teal-deep)"/> <circle cx="94.5" cy="135.1" r="2.4" fill="var(--teal-deep)"/> <circle cx="107.4" cy="134.3" r="2.4" fill="var(--teal-deep)"/> <circle cx="120.2" cy="130.2" r="2.4" fill="var(--teal-deep)"/> <circle cx="133.1" cy="125.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="145.9" cy="120.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="158.7" cy="114.5" r="2.4" fill="var(--teal-deep)"/> <circle cx="171.6" cy="113.1" r="2.4" fill="var(--teal-deep)"/> <circle cx="184.4" cy="109.8" r="2.4" fill="var(--teal-deep)"/> <circle cx="197.3" cy="110.3" r="2.4" fill="var(--teal-deep)"/> <circle cx="210.1" cy="125.7" r="2.4" fill="var(--teal-deep)"/> <circle cx="222.9" cy="127.9" r="2.4" fill="var(--teal-deep)"/> <circle cx="235.8" cy="124.3" r="2.4" fill="var(--teal-deep)"/> <circle cx="248.6" cy="118.5" r="2.4" fill="var(--teal-deep)"/> <circle cx="261.5" cy="112.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="274.3" cy="115.4" r="2.4" fill="var(--teal-deep)"/> <circle cx="287.2" cy="112.1" r="2.4" fill="var(--teal-deep)"/> <circle cx="300.0" cy="107.7" r="2.4" fill="var(--teal-deep)"/> <circle cx="312.8" cy="109.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="325.7" cy="107.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="338.5" cy="100.5" r="2.4" fill="var(--teal-deep)"/> <circle cx="351.4" cy="89.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="364.2" cy="81.9" r="2.4" fill="var(--teal-deep)"/> <circle cx="377.1" cy="73.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="389.9" cy="66.7" r="2.4" fill="var(--teal-deep)"/> <circle cx="402.7" cy="62.1" r="2.4" fill="var(--teal-deep)"/> <circle cx="415.6" cy="58.3" r="2.4" fill="var(--teal-deep)"/> <circle cx="428.4" cy="55.5" r="2.4" fill="var(--teal-deep)"/> <circle cx="441.3" cy="57.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="454.1" cy="55.9" r="2.4" fill="var(--teal-deep)"/> <circle cx="466.9" cy="57.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="479.8" cy="58.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="492.6" cy="50.0" r="2.4" fill="var(--teal-deep)"/> <circle cx="505.5" cy="47.6" r="2.4" fill="var(--teal-deep)"/> <circle cx="518.3" cy="42.5" r="2.4" fill="var(--teal-deep)"/> <circle cx="531.2" cy="42.7" r="2.4" fill="var(--teal-deep)"/> <circle cx="544.0" cy="27.0" r="2.4" fill="var(--teal-deep)"/>
+    </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- XAI -->
+<section id="xai">
+  <div class="wrap">
+    <div class="shead"><span class="num">04</span><h2>Explicabilidad XAI</h2></div>
+    <p class="snote">El Agente 5 traduce las predicciones del modelo de caja negra en
+    contribuciones por variable, abriendo la caja para la sustentacion academica.</p>
+    <div class="xai">
+      <div class="card">
+        <h3>Importancia de variables</h3>
+        <p class="ch-note">Metodo: SHAP (TreeExplainer) &middot; archivo importancia_variables.csv</p>
+        <svg viewBox="0 0 520 328" class="chart" role="img" aria-label="Importancia de variables">
+        <g transform="translate(0,12)">
+          <text x="0" y="18" class="lbl mono">c_newinc_lag1</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="310.0" height="18" rx="3" fill="var(--amber)"/>
+          <text x="478.0" y="17" class="val">59.2%</text>
+        </g>
+        <g transform="translate(0,50)">
+          <text x="0" y="18" class="lbl mono">Entity_id</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="182.2" height="18" rx="3" fill="var(--amber)"/>
+          <text x="350.2" y="17" class="val">34.8%</text>
+        </g>
+        <g transform="translate(0,88)">
+          <text x="0" y="18" class="lbl mono">Year</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="11.8" height="18" rx="3" fill="var(--amber)"/>
+          <text x="179.8" y="17" class="val">2.3%</text>
+        </g>
+        <g transform="translate(0,126)">
+          <text x="0" y="18" class="lbl mono">Entity_freq</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="9.6" height="18" rx="3" fill="var(--amber)"/>
+          <text x="177.6" y="17" class="val">1.8%</text>
+        </g>
+        <g transform="translate(0,164)">
+          <text x="0" y="18" class="lbl mono">rdst_new</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="2.8" height="18" rx="3" fill="var(--amber)"/>
+          <text x="170.8" y="17" class="val">0.5%</text>
+        </g>
+        <g transform="translate(0,202)">
+          <text x="0" y="18" class="lbl mono">ret_nrel</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="1.8" height="18" rx="3" fill="var(--amber)"/>
+          <text x="169.8" y="17" class="val">0.3%</text>
+        </g>
+        <g transform="translate(0,240)">
+          <text x="0" y="18" class="lbl mono">ret_oth</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="1.1" height="18" rx="3" fill="var(--amber)"/>
+          <text x="169.1" y="17" class="val">0.2%</text>
+        </g>
+        <g transform="translate(0,278)">
+          <text x="0" y="18" class="lbl mono">ret_taf</text>
+          <rect x="160" y="4" width="310" height="18" rx="3" fill="var(--hair)"/>
+          <rect x="160" y="4" width="1.0" height="18" rx="3" fill="var(--amber)"/>
+          <text x="169.0" y="17" class="val">0.2%</text>
+        </g></svg>
+      </div>
+      <div class="blurb">
+        <h3>De caja negra a decision explicable</h3>
+        <p>Los ensambles como <b>Extra Trees Regressor</b> predicen con alta precision pero no
+        revelan directamente por que. SHAP asigna a cada variable su contribucion
+        marginal a la estimacion de <code>c_newinc</code>.</p>
+        <p>Esto permite responder en la defensa: que variable pesa mas, en que direccion
+        y si es coherente con el conocimiento epidemiologico de la TB.</p>
+        <p style="margin:0;color:#7fded0;font-family:'JetBrains Mono';font-size:12px">
+        Predictores usados: hivtest, hivtest_pos, ret_tad, ret_oth, ret_taf, conf_mdr, notif_foreign, hiv_art…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREDICCIONES -->
+<section id="predicciones">
+  <div class="wrap">
+    <div class="shead"><span class="num">05</span><h2>Predicciones y niveles de alerta</h2></div>
+    <p class="snote">Salida del Agente 4 (predicciones_test.csv). Cada registro recibe un
+    nivel de alerta cuantitativo segun la magnitud estimada. Filtra por nivel:</p>
+    <div class="filters"><button class="fbtn on" data-f="TODOS">TODOS</button><button class="fbtn " data-f="CRITICO">CRITICO</button><button class="fbtn " data-f="ALTO">ALTO</button><button class="fbtn " data-f="MEDIO">MEDIO</button><button class="fbtn " data-f="BAJO">BAJO</button></div>
+    <div class="tablewrap">
+      <table id="ptab">
+        <thead><tr>
+          <th>Pais</th><th>Anio</th><th>Real</th><th>Estimado</th>
+          <th>Error abs.</th><th>Alerta</th>
+        </tr></thead>
+        <tbody><tr data-nivel="CRITICO"><td>India</td><td class="mono">2017</td><td class="mono num">1,649,694</td><td class="mono num">1,820,544</td><td class="mono num">170,850</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">2015</td><td class="mono num">1,667,136</td><td class="mono num">1,748,003</td><td class="mono num">80,867</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">2014</td><td class="mono num">1,609,547</td><td class="mono num">1,432,384</td><td class="mono num">177,163</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">1992</td><td class="mono num">1,121,120</td><td class="mono num">1,366,090</td><td class="mono num">244,970</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">1987</td><td class="mono num">1,403,122</td><td class="mono num">1,327,445</td><td class="mono num">75,677</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">2007</td><td class="mono num">1,295,943</td><td class="mono num">1,281,817</td><td class="mono num">14,126</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">1986</td><td class="mono num">1,279,536</td><td class="mono num">1,228,473</td><td class="mono num">51,063</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>India</td><td class="mono">1984</td><td class="mono num">1,109,310</td><td class="mono num">1,069,281</td><td class="mono num">40,029</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">2009</td><td class="mono num">965,257</td><td class="mono num">956,234</td><td class="mono num">9,023</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">2011</td><td class="mono num">899,669</td><td class="mono num">903,600</td><td class="mono num">3,931</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">2003</td><td class="mono num">615,868</td><td class="mono num">547,180</td><td class="mono num">68,688</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">2002</td><td class="mono num">462,609</td><td class="mono num">494,421</td><td class="mono num">31,812</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1999</td><td class="mono num">449,518</td><td class="mono num">466,240</td><td class="mono num">16,722</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1998</td><td class="mono num">445,704</td><td class="mono num">438,377</td><td class="mono num">7,327</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1994</td><td class="mono num">363,804</td><td class="mono num">398,096</td><td class="mono num">34,292</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Pakistan</td><td class="mono">2017</td><td class="mono num">359,224</td><td class="mono num">375,316</td><td class="mono num">16,092</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1992</td><td class="mono num">320,426</td><td class="mono num">362,710</td><td class="mono num">42,284</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">2017</td><td class="mono num">317,266</td><td class="mono num">362,268</td><td class="mono num">45,002</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>South Africa</td><td class="mono">2009</td><td class="mono num">360,183</td><td class="mono num">353,267</td><td class="mono num">6,916</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1993</td><td class="mono num">344,218</td><td class="mono num">351,850</td><td class="mono num">7,632</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>South Africa</td><td class="mono">2015</td><td class="mono num">287,224</td><td class="mono num">327,803</td><td class="mono num">40,579</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>South Africa</td><td class="mono">2014</td><td class="mono num">306,166</td><td class="mono num">312,096</td><td class="mono num">5,930</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">2016</td><td class="mono num">332,941</td><td class="mono num">289,176</td><td class="mono num">43,765</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1987</td><td class="mono num">251,600</td><td class="mono num">274,825</td><td class="mono num">23,225</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Indonesia</td><td class="mono">2006</td><td class="mono num">277,589</td><td class="mono num">270,512</td><td class="mono num">7,077</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Pakistan</td><td class="mono">2009</td><td class="mono num">264,248</td><td class="mono num">254,380</td><td class="mono num">9,868</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Indonesia</td><td class="mono">2005</td><td class="mono num">254,601</td><td class="mono num">233,772</td><td class="mono num">20,830</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Bangladesh</td><td class="mono">2014</td><td class="mono num">191,166</td><td class="mono num">196,977</td><td class="mono num">5,811</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>China</td><td class="mono">1985</td><td class="mono num">226,899</td><td class="mono num">180,558</td><td class="mono num">46,341</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Bangladesh</td><td class="mono">2010</td><td class="mono num">153,892</td><td class="mono num">169,048</td><td class="mono num">15,156</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Bangladesh</td><td class="mono">2009</td><td class="mono num">160,875</td><td class="mono num">160,957</td><td class="mono num">82</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">1994</td><td class="mono num">180,044</td><td class="mono num">158,044</td><td class="mono num">22,000</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Bangladesh</td><td class="mono">2008</td><td class="mono num">151,062</td><td class="mono num">152,552</td><td class="mono num">1,490</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">1987</td><td class="mono num">163,740</td><td class="mono num">146,522</td><td class="mono num">17,218</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Bangladesh</td><td class="mono">2007</td><td class="mono num">147,342</td><td class="mono num">143,062</td><td class="mono num">4,280</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">2004</td><td class="mono num">130,530</td><td class="mono num">137,654</td><td class="mono num">7,124</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">2001</td><td class="mono num">107,133</td><td class="mono num">137,020</td><td class="mono num">29,888</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">1986</td><td class="mono num">153,129</td><td class="mono num">136,572</td><td class="mono num">16,557</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Myanmar</td><td class="mono">2011</td><td class="mono num">136,737</td><td class="mono num">136,149</td><td class="mono num">588</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr><tr data-nivel="CRITICO"><td>Philippines</td><td class="mono">2003</td><td class="mono num">132,759</td><td class="mono num">134,392</td><td class="mono num">1,633</td><td><span class="pill p-CRITICO">CRITICO</span></td></tr></tbody>
+      </table>
+    </div>
+    <div class="note"><b>Alcance academico.</b> Sistema estrictamente academico y
+    experimental. No reemplaza el criterio medico ni constituye una herramienta sanitaria
+    oficial; la georreferenciacion es una representacion analitica con fines ilustrativos.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Sistema Multiagente para la prediccion cuantitativa de tuberculosis &middot;
+    Ridge / Extra Trees / AdaBoost + SHAP</span>
+    <span class="mono">UNMSM &middot; FISI &middot; Grupo 6 &middot; WHO 2019</span>
+  </div>
+</footer>
+
+<script>
+// Filtro de la tabla por nivel de alerta
+const botones = document.querySelectorAll('.fbtn');
+const filas = document.querySelectorAll('#ptab tbody tr');
+botones.forEach(b => b.addEventListener('click', () => {
+  botones.forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  const f = b.dataset.f;
+  filas.forEach(tr => {
+    tr.style.display = (f === 'TODOS' || tr.dataset.nivel === f) ? '' : 'none';
+  });
+}));
+</script>
+</body>
+</html>

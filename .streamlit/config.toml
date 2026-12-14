@@ -1,0 +1,11 @@
+# Fuerza el tema CLARO para que el texto siempre se vea,
+# sin importar si la PC del usuario esta en modo oscuro.
+[theme]
+base = "light"
+backgroundColor = "#F7F6F2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#13211F"
+primaryColor = "#0E6E6E"
+
+[browser]
+gatherUsageStats = false
